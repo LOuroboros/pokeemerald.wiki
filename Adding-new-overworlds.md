@@ -109,7 +109,7 @@ const struct EventObjectGraphicsInfo gEventObjectGraphicsInfo_Example = {
 - `.size` refers to the size in bytes of 1 frame of your overworld. It can be calculated by multiplying the width by height by bit depth (in this case 32x32x4) to get the size in bits, then divide by 8 to convert it into bytes.
 - `.width` is the width in pixels of one frame of your sprite sheet.
 - `.height` is the height in pixels of one frame of your sprite sheet.
-- `.paletteSlot`: There are 16 available palette slots, slot 0 is used by the main character your play as, slot 10 is used by special NPCs such as the cable car or invisible keckleon. Note that whilst slot 0 is used by the main character there are duplicate entries for your rival which uses slot 10 instead, so as not to load the wrong palette when both Brendan and May are on screen.
+- `.paletteSlot`: There are 16 available palette slots, slot 0 is used by the main character you play as, slot 10 is used by special NPCs such as the cable car or invisible keckleon. Note that whilst slot 0 is used by the main character there are duplicate EventObjectGraphicsInfo entries for your rival, which uses slot 10 instead so as not to load the wrong palette when both Brendan and May are on screen.
 - `.inanimate` If set to TRUE then your overworld won't be animated, used for NPCs such as the dolls or cushions.
 
 - `.tracks` determines what tracks, if any are left when moving through sand or similar tiles.
