@@ -61,7 +61,7 @@ Next, we need to update a few checks in the function for calculating the base da
 ```c
 s32 CalculateBaseDamage(struct BattlePokemon *attacker, struct BattlePokemon *defender, u32 move, u16 sideStatus, u16 powerOverride, u8 typeOverride, u8 battlerIdAtk, u8 battlerIdDef)
 ```
-First, we need to look at the block of code that begins like
+First, we need to look at the block of code that begins like:
 ```c
 for (i = 0; i < ARRAY_COUNT(sHoldEffectToType); i++)
     {
