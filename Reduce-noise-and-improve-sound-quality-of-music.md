@@ -2,7 +2,7 @@ Many thanks to ipatix and Kurausukun. Without them, none of this would be possib
 
 Anyway, these changes will allow the game to have reduced noise and output sound at a higher base frequency.
 
-In asm/m4a_1.s, everything in that file with:
+In asm/m4a_1.s, replace everything in that file with:
 
 ```asm
 	.include "asm/macros.inc"
