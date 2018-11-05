@@ -4,3 +4,4 @@ Welcome to the pokeemerald wiki!
 - **[Add Physical Special Split](add-physical-special-split)**
 - **[Adding new overworlds](Adding-new-overworlds)**
 - **[Dynamic overworld palette system](Dynamic-overworld-palette-system)**
+- **[Reduce Noise and Improve Sound Quality of Music](Reduce-noise-and-improve-sound-quality-of-music)**
