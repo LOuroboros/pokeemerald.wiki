@@ -8,4 +8,4 @@ Welcome to the pokeemerald wiki!
 - **[Change Starter Pokémon](Change-Starter-Pokémon)**
 - **[Dynamic overworld palette system](Dynamic-overworld-palette-system)**
 - **[Reduce Noise and Improve Sound Quality (Implementing a New Mixer)](Reduce-Noise-and-Improve-Sound-Quality-(Implementing-a-New-Mixer))**
-- **[Change initial PC items](Change-initial-PC-items)
+- **[Change initial PC items](Change-initial-PC-items)**
