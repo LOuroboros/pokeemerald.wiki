@@ -1,6 +1,6 @@
 A very popular modification of the Pokémon games is the change of the starter Pokémon due to personal preferences or to create a special challenge (Magikarp only, etc.). In this tutorial, we will learn how to change the starter Pokémon in the pokeemerald dissasembly.
 ### Change the Species
-Open `src/starter_choose.c`. You will find the following lines:
+Open [src/starter_choose.c](../blob/master/src/starter_choose.c). You will find the following lines:
 ```c
 static const u16 sStarterMon[STARTER_MON_COUNT] =
 {
@@ -9,7 +9,7 @@ static const u16 sStarterMon[STARTER_MON_COUNT] =
     SPECIES_MUDKIP,
 };
 ```
-Let us edit the species of the starter Pokémons, so you can beat Pokémon Emerald with the starters of the second generation. In most cases, the constant identifier of the species is obtained by putting `SPECIES_` in front of the name of the Pokémon. But if you are not sure, for example if the name contains special characters, you can look it up in `src/data/text/species_names.h`.
+Let us edit the species of the starter Pokémons, so you can beat Pokémon Emerald with the starters of the second generation. In most cases, the constant identifier of the species is obtained by putting `SPECIES_` in front of the name of the Pokémon. But if you are not sure, for example if the name contains special characters, you can look it up in [src/data/text/species_names.h](../blob/master/src/data/text/species_names.h).
 ```c
 static const u16 sStarterMon[STARTER_MON_COUNT] =
 {
@@ -20,7 +20,7 @@ static const u16 sStarterMon[STARTER_MON_COUNT] =
 ```
 That is basically it!
 ### Change the Level
-Additionally, let's change the level of the starter Pokémon to 3 to increase the challenge a bit. Open `src/battle_setup.c` and look at:
+Additionally, let's change the level of the starter Pokémon to 3 to increase the challenge a bit. Open [src/battle_setup.c](../blob/master/src/battle_setup.c) and look at:
 ```c
 static void CB2_GiveStarter(void)
 {
