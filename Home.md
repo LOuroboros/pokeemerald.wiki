@@ -7,5 +7,6 @@ Welcome to the pokeemerald wiki!
 - **[Adding new overworlds](Adding-new-overworlds)**
 - **[Change Starter Pokémon](Change-Starter-Pokémon)**
 - **[Dynamic overworld palette system](Dynamic-overworld-palette-system)**
+- **[How to add a new Pokémon species](How-to-add-a-new-Pokémon-species)**
 - **[Reduce Noise and Improve Sound Quality (Implementing a New Mixer)](Reduce-Noise-and-Improve-Sound-Quality-(Implementing-a-New-Mixer))**
 - **[Change initial PC items](Change-initial-PC-items)**
