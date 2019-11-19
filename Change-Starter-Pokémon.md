@@ -35,7 +35,7 @@ static void CB2_GiveStarter(void)
     BattleTransition_Start(B_TRANSITION_BLUR);
 }
 ```
-Interesting for us is the line `ScriptGiveMon(starterMon, 5, 0, 0, 0, 0);`.
+Interesting for us is the line `ScriptGiveMon(starterMon, 5, ITEM_NONE, 0, 0, 0);`.
 ```c
 u8 ScriptGiveMon(u16 species, u8 level, u16 item, u32 unused1, u32 unused2, u8 unused3)
 ```
