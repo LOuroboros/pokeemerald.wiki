@@ -24,7 +24,7 @@ const u32 gEventObjectPic_Example[] = INCBIN_U32("graphics/event_objects/pics/pe
 ```
 If you want your new overworld to use a new palette then add that too. The palette can be generated from the .png so you don’t need to have a separate .pal file.
 ```c
-const u16 gEventObjectPalette_Example[] = INCBIN_U16("graphics/event_objects/pic/people/example.gbapal");
+const u16 gEventObjectPalette_Example[] = INCBIN_U16("graphics/event_objects/pics/people/example.gbapal");
 ```
 Next you need to specify the build rules for the sprite sheet within **spritesheet_rules.mk**.
 
