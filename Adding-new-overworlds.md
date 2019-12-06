@@ -20,7 +20,7 @@ The overworld, or event object graphics are located in **graphics/event_objects/
 Within **src/data/field_event_obj/event_object_graphics.h** add a label for your image:
 
 ```c
-const u32 gEventObjectPic_Example[] = INCBIN_U32("graphics/event_objects/pic/people/example.4bpp");
+const u32 gEventObjectPic_Example[] = INCBIN_U32("graphics/event_objects/pics/people/example.4bpp");
 ```
 If you want your new overworld to use a new palette then add that too. The palette can be generated from the .png so you don’t need to have a separate .pal file.
 ```c
