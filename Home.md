@@ -10,3 +10,4 @@ Welcome to the pokeemerald wiki!
 - **[How to add a new Pokémon species](How-to-add-a-new-Pokémon-species)**
 - **[Reduce Noise and Improve Sound Quality (Implementing a New Mixer)](Reduce-Noise-and-Improve-Sound-Quality-(Implementing-a-New-Mixer))**
 - **[Change initial PC items](Change-initial-PC-items)**
+- **[Triple-layer blocks](Triple-layer-blocks)
