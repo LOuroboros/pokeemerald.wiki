@@ -1,6 +1,6 @@
 Welcome to the pokeemerald wiki!
 
-- **[Why should I use this over binary hacking?](Why-should-I-use-this-over-binary-hacking%3F)**
+- **[Why should I use this over binary hacking?](Why-should-I-use-this-over-binary-hacking)**
 
 ## Tutorials
 - **[Add Physical Special Split](add-physical-special-split)**
