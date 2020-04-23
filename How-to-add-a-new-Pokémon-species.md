@@ -343,7 +343,7 @@ Edit [src/data/text/species_names.h](../blob/master/src/data/text/species_names.
 +    [SPECIES_MEWTHREE] = _("MEWTHREE"),
  };
 ```
-Apparently, the `_()` underscore function is from GNU gettext to translate the text into the system language, but since the translation files seem to be missing, I am not quite sure what it really does.
+The `_()` underscore function doesn't really exist - it's a convention borrowed from GNU gettext to let `preproc` know this is text to be converted to the custom encoding used by the Gen 3 Pokemon games.
 
 ## 3. Define its Pokédex entry
 First, we will need to add new index constants for its Pokédex entry. The index constants are divided into the Hoenn Pokédex, which contains all Pokémon native to the Hoenn region, and the national Pokédex containing all known Pokémon, which can be received after entering the hall of fame for the first time.
