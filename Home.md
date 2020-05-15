@@ -11,4 +11,4 @@ Welcome to the pokeemerald wiki!
 - **[Reduce Noise and Improve Sound Quality (Implementing a New Mixer)](Reduce-Noise-and-Improve-Sound-Quality-(Implementing-a-New-Mixer))**
 - **[Change initial PC items](Change-initial-PC-items)**
 - **[Triple-layer blocks](Triple-layer-blocks)**
-- **[Add a Debug Mode](Add-a-Debug-Mode)**
+- **[Add a debug menu](Add-a-debug-menu)**
