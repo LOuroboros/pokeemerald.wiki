@@ -214,7 +214,7 @@ void Debug_ShowMainMenu(void) {
 
     // create window
     HideMapNamePopUpWindow();
-    sub_81973A4();
+    LoadMessageBoxAndBorderGfx();
     windowId = AddWindow(&sDebugMenuWindowTemplate);
     DrawStdWindowFrame(windowId, FALSE);
 
@@ -362,7 +362,7 @@ void Debug_ShowMainMenu(void) {
 
     // create window
     HideMapNamePopUpWindow();
-    sub_81973A4();
+    LoadMessageBoxAndBorderGfx();
     windowId = AddWindow(&sDebugMenuWindowTemplate);
     DrawStdWindowFrame(windowId, FALSE);
 
