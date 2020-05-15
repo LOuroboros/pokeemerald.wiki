@@ -142,6 +142,7 @@ Now create a source file `src/debug.c` and populate it as follows.
 #include "global.h"
 #include "list_menu.h"
 #include "main.h"
+#include "map_name_popup.h"
 #include "menu.h"
 #include "script.h"
 #include "sound.h"
