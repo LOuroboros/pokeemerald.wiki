@@ -58,3 +58,5 @@ And that's it!
 ![](https://i.imgur.com/KwzzUSm.png)
 
 Notes: Pokemon will replenish their PP if a TM move is forgotten and relearned.
+
+Alternatively, see [this commit](https://github.com/LOuroboros/pokeemerald/commit/6f69765770a52c1a7d6608a117112b78a2afcc22) for an implementation by Karathan that turns TMs and HMs into a bitfield, freeing up some saveblock space. This saves space, but is slightly more complex.
