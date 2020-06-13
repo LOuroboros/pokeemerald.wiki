@@ -12,3 +12,12 @@ Welcome to the pokeemerald wiki!
 - **[Change initial PC items](Change-initial-PC-items)**
 - **[Triple-layer blocks](Triple-layer-blocks)**
 - **[Add a debug menu](Add-a-debug-menu)**
+- **[Allow running indoors](Allow-running-indoors)**
+- **[Increase money limit](Increase-money-limit)**
+- **[Infinite TM usage](Infinite-TM-usage)**
+- **[Prompt for reusing Repels](Prompt-for-reusing-Repels)**
+- **[Remove badge boosts](Remove-badge-boosts)**
+
+## To do
+- organize tutorials
+- transfer the rest of the simple modifications from the [Pokecommunity thread](www.pokecommunity.com/showthread.php?p=9986048)
