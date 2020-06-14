@@ -18,7 +18,7 @@ Welcome to the pokeemerald wiki!
 - **[How to add a new Pokémon species](How-to-add-a-new-Pokémon-species)**
 - **[Prompt for reusing Repels](Prompt-for-reusing-Repels)**
 - **[Add a debug menu](Add-a-debug-menu)**
-- **[Colored stats by tutorial in summary screen](Colored-stats-by-tutorial-in-summary-screen)**
+- **[Colored stats by nature in summary screen](Colored-stats-by-nature-in-summary-screen)**
 
 ### Advanced
 - **[Reduce Noise and Improve Sound Quality (Implementing a New Mixer)](Reduce-Noise-and-Improve-Sound-Quality-(Implementing-a-New-Mixer))**
