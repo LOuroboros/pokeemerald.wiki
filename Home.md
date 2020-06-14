@@ -10,6 +10,7 @@ Welcome to the pokeemerald wiki!
 - **[Remove badge boosts](Remove-badge-boosts)**
 - **[Infinite TM usage](Infinite-TM-usage)**
 - **[Increase money limit](Increase-money-limit)**
+- **[Trainer Class-Based Poké Balls](Trainer-Class-Based-Poké-Balls)**
 
 ### Intermediate
 - **[How to add a new ability](How-to-add-a-new-ability)**
