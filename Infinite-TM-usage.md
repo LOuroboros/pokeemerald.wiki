@@ -62,7 +62,7 @@ If you were to see what determines if an item can be sold, you will find that an
 In order to avoid this, we will need to modify the logic that checks for whether an item can be sold. All we need to do is check if the item ID is a TM. Edit the `Task_ItemContext_Sell` function of [src/item_menu.c](../blob/master/src/item_menu.c):
 ```diff
 -    if (ItemId_GetPrice(gSpecialVar_ItemId) == 0)
-+    if (ItemId_GetPrice(gSpecialVar_ItemId) == 0)
++    if (ItemId_GetPrice(gSpecialVar_ItemId) == 0 || ItemId_GetPocket(gSpecialVar_ItemId) == POCKET_TM_HM)
      {
          CopyItemName(gSpecialVar_ItemId, gStringVar2);
          StringExpandPlaceholders(gStringVar4, gText_CantBuyKeyItem);
