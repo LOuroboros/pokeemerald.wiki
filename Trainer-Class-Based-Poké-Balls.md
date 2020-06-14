@@ -1,6 +1,6 @@
 Credit to Buffel Saft for posting this in the Simple Modifications Pokecommunity Thread.
 
-This feature will implement different trainer classes sending out their Pokemon in different Poke Balls, just like in Gen 7.
+This tutorial will implement different trainer classes sending out their Pokemon in different Poke Balls, just like in Gen 7.
 
 First, this will require a new struct to be made in [include/battle_main.h](../blob/master/include/battle_main.h):
 ```c
