@@ -1,4 +1,4 @@
-Credit to paccy for this tutorial in the Simple Modifications Pokecommunity thread.
+Credit to paccy for this tutorial in the Simple Modifications Pokecommunity thread. The tutorial was modified by ExpoSeed.
 
 This tutorial will make all TMs infinitely reusable, unholdable by Pokemon, unsellable to shops, and also removes the number from appearing in the Bag.
 
