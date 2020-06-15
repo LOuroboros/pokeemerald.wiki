@@ -11,6 +11,7 @@ Welcome to the pokeemerald wiki!
 - **[Infinite TM usage](Infinite-TM-usage)**
 - **[Increase money limit](Increase-money-limit)**
 - **[Trainer Class-Based Poké Balls](Trainer-Class-Based-Poké-Balls)**
+- **[Learn moves upon evolution](Learn-moves-upon-evolution)**
 
 ### Intermediate
 - **[How to add a new ability](How-to-add-a-new-ability)**
