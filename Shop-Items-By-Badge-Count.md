@@ -1,5 +1,7 @@
 ## Shop Items By Badge Count
 
+Credit to ghoulslash
+
 Pokemart/Shop Items have been determined by the player's badge count for some time. So let's add this feature with Generation VIII items!
 
 ### Add the item lists
