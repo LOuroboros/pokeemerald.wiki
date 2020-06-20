@@ -12,6 +12,7 @@ Welcome to the pokeemerald wiki!
 - **[Increase money limit](Increase-money-limit)**
 - **[Trainer Class-Based Poké Balls](Trainer-Class-Based-Poké-Balls)**
 - **[Learn moves upon evolution](Learn-moves-upon-evolution)**
+- **[Shop Items by Badge Count](Shop-Items-By-Badge-Count)**
 
 ### Intermediate
 - **[How to add a new ability](How-to-add-a-new-ability)**
