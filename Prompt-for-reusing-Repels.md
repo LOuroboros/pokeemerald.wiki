@@ -10,7 +10,7 @@ This tutorial will ask the player, upon a Repel running out, if they want to use
 
 The tricky part of implementing this is that the game does not actually store which repel is used. It only changes `VAR_REPEL_STEP_COUNT`. In order to remedy this, we must store the repel used. 
 
-We can use any of the unused vars to do this. This tutorial will use `VAR_UNUSED_0x404E`. Edit [src/include/constants/vars.h](../blob/master/include/constants/vars.h):
+We can use any of the unused vars to do this. This tutorial will use `VAR_UNUSED_0x404E`, but you can use whatever you like. Edit [src/include/constants/vars.h](../blob/master/include/constants/vars.h):
 ```diff
 -#define VAR_UNUSED_0x404E                    0x404E // Unused Var
 +#define VAR_REPEL_LAST_USED                  0x404E
