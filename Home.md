@@ -13,13 +13,13 @@ Welcome to the pokeemerald wiki!
 - **[Trainer Class-Based Poké Balls](Trainer-Class-Based-Poké-Balls)**
 - **[Learn moves upon evolution](Learn-moves-upon-evolution)**
 - **[Shop Items by Badge Count](Shop-Items-By-Badge-Count)**
+- **[Prompt for reusing Repels](Prompt-for-reusing-Repels)**
 
 ### Intermediate
 - **[How to add a new ability](How-to-add-a-new-ability)**
 - **[Adding new overworlds](Adding-new-overworlds)**
 - **[Add Physical Special Split](add-physical-special-split)**
 - **[How to add a new Pokémon species](How-to-add-a-new-Pokémon-species)**
-- **[Prompt for reusing Repels](Prompt-for-reusing-Repels)**
 - **[Add a debug menu](Add-a-debug-menu)**
 - **[Colored stats by nature in summary screen](Colored-stats-by-nature-in-summary-screen)**
 
