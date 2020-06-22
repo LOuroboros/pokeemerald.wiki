@@ -29,4 +29,4 @@ Welcome to the pokeemerald wiki!
 - **[Dynamic overworld palette system](Dynamic-overworld-palette-system)**
 
 ## To do
-- transfer the rest of the simple modifications from the [Pokecommunity thread](www.pokecommunity.com/showthread.php?p=9986048)
+- transfer the rest of the simple modifications from the [Pokecommunity thread](https://www.pokecommunity.com/showthread.php?p=9986048)
