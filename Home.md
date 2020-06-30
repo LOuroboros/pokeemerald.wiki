@@ -25,7 +25,7 @@ Welcome to the pokeemerald wiki!
 
 ### Advanced
 - **[Reduce Noise and Improve Sound Quality (Implementing a New Mixer)](Reduce-Noise-and-Improve-Sound-Quality-(Implementing-a-New-Mixer))**
-- **[Triple-layer blocks](Triple-layer-blocks)**
+- **[Triple-layer metatiles](Triple-layer-metatiles)**
 - **[Dynamic overworld palette system](Dynamic-overworld-palette-system)**
 
 ## To do
