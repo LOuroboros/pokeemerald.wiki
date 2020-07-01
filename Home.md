@@ -15,6 +15,7 @@ Welcome to the pokeemerald wiki!
 - **[Shop Items by Badge Count](Shop-Items-By-Badge-Count)**
 - **[Prompt for reusing Repels](Prompt-for-reusing-Repels)**
 - **[Toggle trainer sight](Toggle-Trainer-Sight)**
+- **[Pural giveitem](Plural-Giveitem)**
 
 ### Intermediate
 - **[How to add a new ability](How-to-add-a-new-ability)**
