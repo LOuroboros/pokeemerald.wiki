@@ -1,5 +1,7 @@
 ## Proper Plural "giveitem" Command
 
+Credit to ghoulslash
+
 Currently, receiving multiple of a given item does not take into account the plurality unless it is a Poke Ball or a Berry. This small change will result in proper messages for such instances.
 
 ### Copy the new string
