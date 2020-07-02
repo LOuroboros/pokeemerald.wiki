@@ -17,6 +17,7 @@ Welcome to the pokeemerald wiki!
 - **[Toggling Trainers "Seeing" You](Toggle-Trainer-Sight)**
 - **[Proper Plural "giveitem" Command](Plural-Giveitem)**
 - **[Not showing dex entries until getting the Pokédex](Not-showing-dex-entries-until-getting-the-Pokédex)**
+- **[Pokecenters disregard eggs](Pokecenters-Disregard-Eggs)**
 
 
 ### Intermediate
