@@ -14,8 +14,8 @@ Welcome to the pokeemerald wiki!
 - **[Learn moves upon evolution](Learn-moves-upon-evolution)**
 - **[Shop Items by Badge Count](Shop-Items-By-Badge-Count)**
 - **[Prompt for reusing Repels](Prompt-for-reusing-Repels)**
-- **[Toggle trainer sight](Toggle-Trainer-Sight)**
-- **[Pural giveitem](Plural-Giveitem)**
+- **[Toggling Trainers "Seeing" You](Toggle-Trainer-Sight)**
+- **[Proper Plural "giveitem" Command](Plural-Giveitem)**
 - **[Not showing dex entries until getting the Pokédex](Not-showing-dex-entries-until-getting-the-Pokédex)**
 
 
