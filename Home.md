@@ -16,6 +16,8 @@ Welcome to the pokeemerald wiki!
 - **[Prompt for reusing Repels](Prompt-for-reusing-Repels)**
 - **[Toggle trainer sight](Toggle-Trainer-Sight)**
 - **[Pural giveitem](Plural-Giveitem)**
+- **[Not showing dex entries until getting the Pokédex](Not-showing-dex-entries-until-getting-the-Pokédex)**
+
 
 ### Intermediate
 - **[How to add a new ability](How-to-add-a-new-ability)**
