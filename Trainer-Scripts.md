@@ -1,6 +1,6 @@
 ## Run Script On Trainer Sight
 
-Credit to ghoulslash.
+Credit to ghoulslash. You can pull from the [repo](https://github.com/ghoulslash/pokeemerald/tree/trainer_see_scripts) or follow the tutorial below. The bottom of the page has set up instructions.
 
 Default Pokemon Trainers require the first script command to be trainerbattle to function correctly. This feature allows you to run any script while including the "trainer spotting" effect. Here's an example:
 
