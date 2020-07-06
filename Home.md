@@ -19,6 +19,7 @@ Welcome to the pokeemerald wiki!
 - **[Not showing dex entries until getting the Pokédex](Not-showing-dex-entries-until-getting-the-Pokédex)**
 - **[Pokecenters disregard eggs](Pokecenters-Disregard-Eggs)**
 - **[Gen VIII Style Bonus Premier Balls](Gen-VIII-Style-Bonus-Premier-Balls)**
+- **[Change Time-Based Evolution Times](Change-Time-Based-Evolution-Times)**
 
 ### Intermediate
 - **[How to add a new ability](How-to-add-a-new-ability)**
