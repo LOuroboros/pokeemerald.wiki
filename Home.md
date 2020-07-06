@@ -18,7 +18,7 @@ Welcome to the pokeemerald wiki!
 - **[Proper Plural "giveitem" Command](Plural-Giveitem)**
 - **[Not showing dex entries until getting the Pokédex](Not-showing-dex-entries-until-getting-the-Pokédex)**
 - **[Pokecenters disregard eggs](Pokecenters-Disregard-Eggs)**
-
+- **[Gen VIII Style Bonus Premier Balls](Gen-VIII-Style-Bonus-Premier-Balls)**
 
 ### Intermediate
 - **[How to add a new ability](How-to-add-a-new-ability)**
