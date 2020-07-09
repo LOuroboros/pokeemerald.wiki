@@ -20,6 +20,7 @@ Welcome to the pokeemerald wiki!
 - **[Pokecenters disregard eggs](Pokecenters-Disregard-Eggs)**
 - **[Gen VIII Style Bonus Premier Balls](Gen-VIII-Style-Bonus-Premier-Balls)**
 - **[Change Time-Based Evolution Times](Change-Time-Based-Evolution-Times)**
+- **[Capping Effort Values to 252](Capping-EV-gain-to-252.)**
 
 ### Intermediate
 - **[How to add a new ability](How-to-add-a-new-ability)**
