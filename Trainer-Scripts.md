@@ -154,7 +154,7 @@ static u8 CheckTrainer(u8 objectEventId)
 }
 ```
 
-**3. Make the trainers only see in 1 direction
+**3. Make the trainers only see in 1 direction**
 Find the function `GetTrainerApproachDistance`. Replace the line:
 ```c
 if (trainerObj->trainerType == TRAINER_TYPE_NORMAL)
