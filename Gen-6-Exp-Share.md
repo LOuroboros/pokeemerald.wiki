@@ -39,7 +39,8 @@ Now that out of battle strings are taken care of, let's work on the item propert
      {
          .name = _("EXP. SHARE"),
          .itemId = ITEM_EXP_SHARE,
-         .price = 3000,
+-        .price = 3000,
++        .price = 0,
          .holdEffect = HOLD_EFFECT_EXP_SHARE,
          .description = sExpShareDesc,
 -        .pocket = POCKET_ITEMS,
