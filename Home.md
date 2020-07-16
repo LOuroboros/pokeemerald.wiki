@@ -21,6 +21,7 @@ Welcome to the pokeemerald wiki!
 - **[Gen VIII Style Bonus Premier Balls](Gen-VIII-Style-Bonus-Premier-Balls)**
 - **[Change Time-Based Evolution Times](Change-Time-Based-Evolution-Times)**
 - **[Capping Effort Values to 252](Capping-EV-gain-to-252.)**
+- **[Fix snow weather](Fix-Snow-Weather)**
 
 ### Intermediate
 - **[How to add a new ability](How-to-add-a-new-ability)**
