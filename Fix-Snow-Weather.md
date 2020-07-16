@@ -1,5 +1,7 @@
 ## Fix Snow Weather
 
+Credit to daniilS for the binary implementation this is based off of
+
 In vanilla emerald (and Fire Red!) the WEATHER_SNOW is broken and will only emit a few snowflakes before stopping. Let's fix it!
 
 **BUG:** entering/closing a menu sometimes causes snow to isolate to specific x coordinates
