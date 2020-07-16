@@ -4,8 +4,6 @@ Credit to daniilS for the binary implementation this is based off of
 
 In vanilla emerald (and Fire Red!) the WEATHER_SNOW is broken and will only emit a few snowflakes before stopping. Let's fix it!
 
-**BUG:** entering/closing a menu sometimes causes snow to isolate to specific x coordinates
-
 For starters, open [src/field_weather_effects.c](../blob/master/src/field_weather_effect.c)
 
 ### Increase the number of snowflakes (optional)
@@ -40,3 +38,9 @@ Find the function `UpdateSnowflakeSprite`, and delete the following code (lines 
         sprite->callback = WaitSnowflakeSprite;
     }
 ```
+
+### Fix snow spawning upon returning to the overworld
+The snow is spawned based on gSpriteCoordOffsetX/Y, which is not updated until after the weather is initialized. To fix this, open [src/field_weather.c](../blob/master/src/field_weather.c).
+
+1. First, add `#include "field_camera.h"` to the top of the file somewhere.
+2. Next, add `UpdateCameraPanning();` before `sWeatherFuncs[gWeatherPtr->currWeather].initAll();` in `Task_WeatherInit`
