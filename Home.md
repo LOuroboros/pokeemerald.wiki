@@ -18,7 +18,7 @@ Welcome to the pokeemerald wiki!
 - **[Proper Plural "giveitem" Command](Plural-Giveitem)**
 - **[Not showing dex entries until getting the Pokédex](Not-showing-dex-entries-until-getting-the-Pokédex)**
 - **[Pokecenters disregard eggs](Pokecenters-Disregard-Eggs)**
-- **[Gen VIII Style Bonus Premier Balls](Gen-VIII-Style-Bonus-Premier-Balls)**
+- **[LGPE-Style Bonus Premier Balls](LGPE-Style-Bonus-Premier-Balls)**
 - **[Change Time-Based Evolution Times](Change-Time-Based-Evolution-Times)**
 - **[Capping Effort Values to 252](Capping-EV-gain-to-252.)**
 - **[Fix snow weather](Fix-Snow-Weather)**
