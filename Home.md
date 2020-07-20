@@ -36,6 +36,7 @@ Welcome to the pokeemerald wiki!
 - **[Triple-layer metatiles](Triple-layer-metatiles)**
 - **[Dynamic overworld palette system](Dynamic-overworld-palette-system)**
 - **[Run Custom Scripts on Trainer Sight](Trainer-Scripts)**
+- **[Stair Warps](Stair-Warps)**
 
 ## To do
 - transfer the rest of the simple modifications from the [Pokecommunity thread](https://www.pokecommunity.com/showthread.php?p=9986048)
