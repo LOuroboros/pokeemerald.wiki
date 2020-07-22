@@ -23,6 +23,7 @@ Welcome to the pokeemerald wiki!
 - **[Capping Effort Values to 252](Capping-EV-gain-to-252.)**
 - **[Fix snow weather](Fix-Snow-Weather)**
 - **[Disable Bag use In Battle](Disable-Bag-Use-In-Battle)**
+- **[Disable Catching Pokemon](Disable-Catching-Pokemon)**
 
 ### Intermediate
 - **[How to add a new ability](How-to-add-a-new-ability)**
