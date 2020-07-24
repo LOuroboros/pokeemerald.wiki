@@ -25,6 +25,7 @@ Welcome to the pokeemerald wiki!
 - **[Disable Bag use In Battle](Disable-Bag-Use-In-Battle)**
 - **[Disable Catching Pokemon](Disable-Catching-Pokemon)**
 - **[Surf Dismount Ground Effects](Surfing-Dismount-Ground-Effects)**
+- **[Backsprite Editing](Trainer-Backsprite-Editing)**
 
 ### Intermediate
 - **[How to add a new ability](How-to-add-a-new-ability)**
