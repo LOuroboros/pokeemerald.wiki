@@ -24,6 +24,7 @@ Welcome to the pokeemerald wiki!
 - **[Fix snow weather](Fix-Snow-Weather)**
 - **[Disable Bag use In Battle](Disable-Bag-Use-In-Battle)**
 - **[Disable Catching Pokemon](Disable-Catching-Pokemon)**
+- **[Surf Dismount Ground Effects](Surfing-Dismount-Ground-Effects)**
 
 ### Intermediate
 - **[How to add a new ability](How-to-add-a-new-ability)**
