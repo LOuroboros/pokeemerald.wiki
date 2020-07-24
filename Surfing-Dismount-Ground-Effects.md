@@ -10,7 +10,6 @@ In vanilla emerald, the ground effects are not updated at the end of the surf di
 This fix is very simple. Open [src/field_player_avatar.c](../blob/master/src/field_player_avatar.c) and find the function `Task_WaitStopSurfing`. Before the line `DestroyTask(taskId)`, add the following:
 ```c
 playerObjEvent->triggerGroundEffectsOnMove = TRUE;
-MovementType_Player(&gSprites[gPlayerAvatar.spriteId]);
 ```
 
 That's it!
