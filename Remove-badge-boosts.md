@@ -4,7 +4,7 @@ This tutorial will remove the stat boosts given from badges and replace them wit
 
 ## Contents
 1. [Remove badge boosts from damage calculations](#1-remove-badge-boosts-from-damage-calculations)
-2. [Remove badge boost from speed calculation](#2-remove-badge-boosts-from-speed-calculations)
+2. [Remove badge boost from speed calculation](#2-remove-badge-boost-from-speed-calculation)
 3. [Update obedience levels](#3-update-obedience-levels)
 
 ## 1. Remove badge boosts from damage calculations
