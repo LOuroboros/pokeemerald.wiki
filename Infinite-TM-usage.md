@@ -28,7 +28,7 @@ static void Task_LearnedMove(u8 taskId)
     StringCopy(gStringVar2, gMoveNames[move[0]]);
     StringExpandPlaceholders(gStringVar4, gText_PkmnLearnedMove3);
     DisplayPartyMenuMessage(gStringVar4, TRUE);
-    schedule_bg_copy_tilemap_to_vram(2);
+    ScheduleBgCopyTilemapToVram(2);
     gTasks[taskId].func = Task_DoLearnedMoveFanfareAfterText;
 }
 ```
@@ -83,7 +83,7 @@ We will first need to add a new string. Edit [include/strings.h](../blob/master/
  extern const u8 gText_SpaceForVar1Full[];
  extern const u8 gText_ThrowInPremierBall[];
 ```
-Edit [src/strings.c](..blob/master/src/strings.c):
+Edit [src/strings.c](../blob/master/src/strings.c):
 ```diff
  const u8 gText_ThanksIllSendItHome[] = _("Thanks!\nI'll send it to your PC at home.");
  const u8 gText_YouDontHaveMoney[] = _("You don't have enough money.{PAUSE_UNTIL_PRESS}");
