@@ -20,7 +20,6 @@ Welcome to the pokeemerald wiki!
 - **[Pokecenters disregard eggs](Pokecenters-Disregard-Eggs)**
 - **[LGPE-Style Bonus Premier Balls](LGPE-Style-Bonus-Premier-Balls)**
 - **[Change Time-Based Evolution Times](Change-Time-Based-Evolution-Times)**
-- **[Capping Effort Values to 252](Capping-EV-gain-to-252.)**
 - **[Fix snow weather](Fix-Snow-Weather)**
 - **[Disable Bag use In Battle](Disable-Bag-Use-In-Battle)**
 - **[Disable Catching Pokemon](Disable-Catching-Pokemon)**
