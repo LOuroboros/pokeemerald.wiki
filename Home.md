@@ -33,6 +33,7 @@ Welcome to the pokeemerald wiki!
 - **[How to add a new Pokémon species](How-to-add-a-new-Pokémon-species)**
 - **[Add a debug menu](Add-a-debug-menu)**
 - **[Colored stats by nature in summary screen](Colored-stats-by-nature-in-summary-screen)**
+- **[printf in mGBA](printf-in-mGBA)**
 
 ### Advanced
 - **[Reduce Noise and Improve Sound Quality (Implementing a New Mixer)](Reduce-Noise-and-Improve-Sound-Quality-(Implementing-a-New-Mixer))**
