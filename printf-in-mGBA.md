@@ -85,7 +85,6 @@ Make sure you include
 ```c
 #include "printf.h"
 #include "mgba.h"
-#include "gba/isagbprint.h"
 ```
 in whatever file you test with.
 You should aldo include `#include "../gflib/string_util.h"`, if you want to print ASCII strings.
