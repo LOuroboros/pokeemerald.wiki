@@ -40,7 +40,7 @@ In order to print human-readable strings, we need to add a utility function to `
 ...
 void ConvertInternationalString(u8 *s, u8 language);
 void StripExtCtrlCodes(u8 *str);
-char *ConvertToAscii(const u8 *str);
++char *ConvertToAscii(const u8 *str);
 
 #endif // GUARD_STRING_UTIL_H
 
