@@ -164,7 +164,8 @@ This will print out the species number for the wild Pokémon about to be encount
 **Note that any time you want to call `ConvertToAscii` you'll need to `#include "../gflib/string_util.h"`!**
 
 Now we'll change our `mgba_printf` call to the following:
-`mgba_printf(MGBA_LOG_DEBUG, "%d %s", species, ConvertToAscii(gSpeciesNames[species]));`.
+
+`mgba_printf(MGBA_LOG_DEBUG, "%d %s", species, ConvertToAscii(gSpeciesNames[species]));`
 
 ## 6. Viewing the logs
 In order to view our logs, we'll need to use the [mGBA](https://mgba.io/) emulator. Open the log viewer by going to the "Tools" menu and selecting "View Logs...". Make sure the "Debug" checkbox is checked and you should see a message like this one when you encounter a wild Pokémon: `[DEBUG] GBA Debug: 286 POOCHYENA`.
