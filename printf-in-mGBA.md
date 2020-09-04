@@ -155,7 +155,6 @@ Open `wild_encounter.c`. You'll need to add the following include statements at 
 ```c
 #include "printf.h"
 #include "mgba.h"
-#include "../gflib/string_util.h" // Only necessary if you want to print ASCII strings.
 ```
 **Note that you'll have to add those includes to any file you want to call `mgba_printf` from!**
 
