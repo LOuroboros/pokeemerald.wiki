@@ -21,7 +21,7 @@ bool8 CheckForTrainersWantingBattle(void)
 {
     u8 i;
     
-    if (FlagGet(FLAG_TOGGLE_TRAINER_BATTLES))
+    if (FlagGet(FLAG_SYS_TOGGLE_TRAINER_BATTLES))
         return FALSE;
     
     gNoOfApproachingTrainers = 0;
