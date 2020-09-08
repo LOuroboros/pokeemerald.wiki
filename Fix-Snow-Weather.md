@@ -4,7 +4,7 @@ Credit to daniilS for the binary implementation this is based off of
 
 In vanilla emerald (and Fire Red!) the WEATHER_SNOW is broken and will only emit a few snowflakes before stopping. Let's fix it!
 
-For starters, open [src/field_weather_effects.c](../blob/master/src/field_weather_effect.c)
+For starters, open [src/field_weather_effect.c](../blob/master/src/field_weather_effect.c)
 
 ### Increase the number of snowflakes (optional)
 If you want to have the snow be heavier (or lighter), find `Snow_InitVars` and edit the line `gWeatherPtr->targetSnowflakeSpriteCount = 16;` to a value of your choosing.
