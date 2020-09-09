@@ -25,6 +25,7 @@ Welcome to the pokeemerald wiki!
 - **[Disable Catching Pokemon](Disable-Catching-Pokemon)**
 - **[Surf Dismount Ground Effects](Surfing-Dismount-Ground-Effects)**
 - **[Backsprite Editing](Trainer-Backsprite-Editing)**
+- **[Repeated Medicine Use](Repeated-Field-Medicine-Use)**
 
 ### Intermediate
 - **[How to add a new ability](How-to-add-a-new-ability)**
