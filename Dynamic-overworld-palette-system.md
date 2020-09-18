@@ -1,3 +1,9 @@
+***NOTE: This tutorial is out of date:*** The most up to date code at time of writing can be found [on this fork by Xhyzi](https://github.com/pret/pokeemerald/compare/master...Xhyzi:dynamic-overworld-palettes). This code also fixes some of the problems with the below system, like broken reflections and berry trees.
+
+TODO: Update this tutorial.
+
+----
+
 For this tutorial we will be editing one function within `src/overworld.c` and three functions within `src/event_object_movement.c` to make it easier when adding new overworlds, with new palettes.
 
 The current implementation breaks the reflection palette system, though for ease of adding new overworlds that should be adapted so it is dynamic as well, rather than requiring explicit reflection palettes.
