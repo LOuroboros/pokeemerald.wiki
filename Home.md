@@ -27,11 +27,11 @@ These tutorials are simple changes that those with basic programming knowledge s
 - **[Pokecenters disregard eggs](Pokecenters-Disregard-Eggs)**
 - **[LGPE-Style Bonus Premier Balls](LGPE-Style-Bonus-Premier-Balls)**
 - **[Change Time-Based Evolution Times](Change-Time-Based-Evolution-Times)**
-- **[Fix snow weather](Fix-Snow-Weather)**
 - **[Disable Bag use In Battle](Disable-Bag-Use-In-Battle)**
 - **[Disable Catching Pokemon](Disable-Catching-Pokemon)**
 - **[Backsprite Editing](Trainer-Backsprite-Editing)**
 - **[Repeated Medicine Use](Repeated-Field-Medicine-Use)**
+- **[Disabling Union Room check when entering Pokémon Centers](Disabling-Union-Room-check-when-entering-Pokémon-Centers.)**
 
 ### Intermediate
 These tutorials require more work and programming knowledge.
