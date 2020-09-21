@@ -8,6 +8,7 @@ These tutorials explain how to fix some bugs in the vanilla version of the game.
 - **[Surf Dismount Ground Effects](Surfing-Dismount-Ground-Effects)**
 - **[Fix Snow Weather](Fix-Snow-Weather)**
 - **[Seeding the RNG properly on startup](https://www.pokecommunity.com/showpost.php?p=10127870&postcount=52)**
+- **[Keep the Camera from Making Waves](Keep-the-Camera-from-Making-Waves)**
 
 ### Basic
 These tutorials are simple changes that those with basic programming knowledge should be able to do.
