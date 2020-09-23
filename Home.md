@@ -63,6 +63,7 @@ The following branches maintained by contributors can be a good starting point f
 - **[Follow Me](https://github.com/ghoulslash/pokeemerald/tree/follow-me)**
 - **[Sideways Stairs](https://github.com/ghoulslash/pokeemerald/tree/sideways_stairs)**
 - **[More Bag Pockets](https://github.com/AsparagusEduardo/pokeemerald/tree/BetterBag)**
+- **[Overworld Expansion](https://github.com/ghoulslash/pokeemerald/tree/overworld-expansion)**
 
 ## To do
 - transfer the rest of the simple modifications from the [Pokecommunity thread](https://www.pokecommunity.com/showthread.php?p=9986048)
