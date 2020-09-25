@@ -4,7 +4,7 @@ Traded Pokemon are stored at gEnemyParty[0]. If you create a custom Pokemon to t
 
 credit: Zeturic's binary FR src
 
-### Open (src/trade.c)[../blob/master/src/trade.c]
+### Open [src/trade.c](../blob/master/src/trade.c)
 
 Find `BufferTradeSceneStrings` After the `else` statement, replace the following:
 ```c
