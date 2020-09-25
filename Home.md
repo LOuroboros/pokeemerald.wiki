@@ -33,6 +33,7 @@ These tutorials are simple changes that those with basic programming knowledge s
 - **[Backsprite Editing](Trainer-Backsprite-Editing)**
 - **[Repeated Medicine Use](Repeated-Field-Medicine-Use)**
 - **[Disabling Union Room check when entering Pokémon Centers](Disabling-Union-Room-check-when-entering-Pokémon-Centers.)**
+- **[Dynamic Trade Names](Dynamic-Trade-Names)**
 
 ### Intermediate
 These tutorials require more work and programming knowledge.
