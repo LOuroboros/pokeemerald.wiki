@@ -2,7 +2,7 @@ For this tutorial, we will be changing the battle music for generic trainers dep
  
 In `GetBattleBGM` in [pokemon.c](https://github.com/pret/pokeemerald/blob/master/src/pokemon.c), this is where the magic happens.
  
-First, we need to define the region map sections constants at the top of file:
+First, we need to define the region map sections constants at the top of the file:
  
 ```diff
 ...
