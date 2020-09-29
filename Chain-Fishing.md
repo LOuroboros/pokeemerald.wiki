@@ -33,7 +33,7 @@ void FishingWildEncounter(u8 rod)
         species = GenerateFishingWildMon(gWildMonHeaders[GetCurrentMapWildMonHeaderId()].fishingMonsInfo, rod);
     }
 
-+    if (species == sLastFishingSpecies && gChainFishingStreak < MAX_CHAIN_FISHING_STREAK)
++    if (species == sLastFishingSpecies && gChainFishingStreak < 20)
 +        gChainFishingStreak++;
 +    else
 +        gChainFishingStreak = 0;    //reeling in different species resets chain fish counter
