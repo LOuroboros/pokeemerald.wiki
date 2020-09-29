@@ -46,6 +46,7 @@ These tutorials require more work and programming knowledge.
 - **[printf in mGBA](printf-in-mGBA)**
 - **[Editing Battle Backgrounds](https://www.pokecommunity.com/showthread.php?t=419571)**
 - **[New Battle Transitions](https://www.pokecommunity.com/showpost.php?p=10085164&postcount=1)**
+- **[Custom Battle Transition Mugshots](Custom-Battle-Mugshots)**
 
 ### Advanced
 These tutorials overhaul systems, and may require advanced knowledge.
