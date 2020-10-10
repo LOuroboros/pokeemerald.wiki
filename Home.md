@@ -35,6 +35,7 @@ These tutorials are simple changes that those with basic programming knowledge s
 - **[Disabling Union Room check when entering Pokémon Centers](Disabling-Union-Room-check-when-entering-Pokémon-Centers.)**
 - **[Dynamic Trade Names](Dynamic-Trade-Names)**
 - **[Chain Fishing](Chain-Fishing)**
+- **[Update Sitrus Berry's effect to Gen 4 standard](Update-Sitrus-Berry's-effect-to-Gen-4-standard)**
 
 ### Intermediate
 These tutorials require more work and programming knowledge.
