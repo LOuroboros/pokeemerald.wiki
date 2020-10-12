@@ -62,7 +62,7 @@ static void DoGroundEffects_OnFinishStep(struct ObjectEvent *objEvent, struct Sp
 ```
 
 ### Alternate Solution
-If you some reason you still want other invisible objects to still do ground effects (maybe there's someone with a Cloak of Invisibility walking around, and that use of the ground effects is something you want to indicate where they are), instead of the above, you can check the localId of the object walking around. The camera spawned by `SpawnCameraObject` always has the localId `OBJ_EVENT_ID_CAMERA`, so we can check for that instead:
+If for some reason you still want other invisible objects to still do ground effects (maybe there's someone with a Cloak of Invisibility walking around, and that use of the ground effects is something you want to indicate where they are), instead of the above, you can check the localId of the object walking around. The camera spawned by `SpawnCameraObject` always has the localId `OBJ_EVENT_ID_CAMERA`, so we can check for that instead:
 
 ```diff
 -   if (objEvent->triggerGroundEffectsOnStop)
