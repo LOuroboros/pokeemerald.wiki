@@ -49,15 +49,15 @@ The snow is spawned based on gSpriteCoordOffsetX/Y, which is not updated until a
 Credit to Samu, To allow hail on when snow is present, go to **src/battle_util.c**
 Search for `switch (GetCurrentWeather())` (Around line 2908) and input these code below the `WEATHER_DROUGHT` code.
 ```c
-	case WEATHER_SNOW:
-	if (!(gBattleWeather & WEATHER_HAIL_ANY))
-	{
- 		gBattleWeather = WEATHER_HAIL_ANY;
- 		gBattleScripting.animArg1 = B_ANIM_HAIL_CONTINUES;
-		gBattleScripting.battler = battler;
-		effect++;
-	}
-	break;
+                case WEATHER_SNOW:
+                    if (!(gBattleWeather & WEATHER_HAIL_ANY))
+                    {
+                        gBattleWeather = WEATHER_HAIL_ANY;
+                        gBattleScripting.animArg1 = B_ANIM_HAIL_CONTINUES;
+                        gBattleScripting.battler = battler;
+                        effect++;
+                    }
+                    break;
 ```
 
 The only thing left to do is to change the text string assigned to the snowy weather when it's casted in battle.
