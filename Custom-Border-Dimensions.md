@@ -120,7 +120,7 @@ Then in `GetMapBorderIdAt`, make the following change.
      {
 ```
 
-## 3. Adding border dimension data
+## 3. Add border dimension data
 Now we need to specify what the border dimensions are for each map layout. Because Emerald's are all 2x2 by default, this can be done quickly with a **find and replace**. In [data/layouts/layouts.json](https://github.com/pret/pokeemerald/blob/master/data/layouts/layouts.json), make the following substitution.
 
 Find:
