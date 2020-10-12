@@ -49,6 +49,7 @@ These tutorials require more work and programming knowledge.
 - **[Editing Battle Backgrounds](https://www.pokecommunity.com/showthread.php?t=419571)**
 - **[New Battle Transitions](https://www.pokecommunity.com/showpost.php?p=10085164&postcount=1)**
 - **[Custom Battle Transition Mugshots](Custom-Battle-Mugshots)**
+- **[Custom Border Dimensions](Custom-Border-Dimensions)**
 
 ### Advanced
 These tutorials overhaul systems, and may require advanced knowledge.
