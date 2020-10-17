@@ -113,7 +113,7 @@ Marts are weird in vanilla. They try to move tiles from BG1 to the other 2 BGs i
 In `BuyMenuDrawMapBg`:
 
 ```diff
-         static void BuyMenuDrawMapBg(void)
+         for (i = 0; i < 15; i++)
          {
              metatile = MapGridGetMetatileIdAt(x + i, y + j);
              if (BuyMenuCheckForOverlapWithMenuBg(i, j) == TRUE)
