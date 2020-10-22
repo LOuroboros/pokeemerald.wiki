@@ -393,6 +393,7 @@ This guide is thanks to Ketsuban
 
 # Fully functional implementation of a debug menu with Flags, Vars, Items, Pokemon and more!
 This is my implementation of a debug menu based on this (Ketsuban's) tutorial and some code from Pyredrid, AsparagusEduardo and Ghoulslash.
+
 ![](https://i.imgur.com/Tc9Ydjz.gif)
 
 ## Features:
