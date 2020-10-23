@@ -452,6 +452,8 @@ make clean
 make DDEBUG=1
 ```
 
+or check out the commits of the repo yourself [LINK](https://github.com/TheXaman/pokeemerald/tree/tx_debug_system).
+
 **Access ingame:**
 From now one if you want the menu to show up you have to run your "make" command with the addition parameter: **DDEBUG=1** (yes 2 D's).
 To access ingame press **R + Start**.
