@@ -37,6 +37,7 @@ These tutorials are simple changes that those with basic programming knowledge s
 - **[Dynamic Trade Names](Dynamic-Trade-Names)**
 - **[Chain Fishing](Chain-Fishing)**
 - **[Update Sitrus Berry's effect to Gen 4 standard](Update-Sitrus-Berry's-effect-to-Gen-4-standard)**
+- **[Enable trade with FRLG without beating the game](Enable-trade-with-FRLG-without-beating-the-game)**
 
 ### Intermediate
 These tutorials require more work and programming knowledge.
