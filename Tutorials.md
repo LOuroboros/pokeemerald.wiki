@@ -16,7 +16,7 @@ Tutorials may use diff syntax to show edits:
 - **[Removing features](#removing-features)**
 - **[Features from other generations](#features-from-other-generations)**
 - **[Adding new content](#adding-new-content)**
-- **[Miscelaneous](#miscelaneous)**
+- **[Miscellaneous](#miscellaneous)**
 - **[Notable branches](#notable-branches)**
 - **[External links](#external-links)**
 
@@ -71,7 +71,7 @@ Tutorials may use diff syntax to show edits:
 - **[Custom Battle Transition Mugshots](Custom-Battle-Mugshots)**
 - **[Custom Border Dimensions](Custom-Border-Dimensions)**
 
-## Miscelaneous
+## Miscellaneous
 ### Basic
 - **[Toggling Trainers "Seeing" You](Toggle-Trainer-Sight)**
 - **[Disable Bag use In Battle](Disable-Bag-Use-In-Battle)**
