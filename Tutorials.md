@@ -57,6 +57,7 @@ Tutorials may use diff syntax to show edits:
 - **[Chain Fishing](Chain-Fishing)**
 - **[Update Sitrus Berry's effect to Gen 4 standard](Update-Sitrus-Berry's-effect-to-Gen-4-standard)**
 - **[Shop Items by Badge Count](Shop-Items-By-Badge-Count)**
+- **[Shuckle makes Berry Juice](Shuckle-makes-Berry-Juice)**
 ### Intermediate
 - **[Colored stats by nature in summary screen](Colored-stats-by-nature-in-summary-screen)**
 - **[Add Physical Special Split](add-physical-special-split)**
