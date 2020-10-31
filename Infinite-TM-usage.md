@@ -134,7 +134,8 @@ Next, we need to replace all of the checks to see if there is room with checks f
 +       goto_if_eq MauvilleCity_GameCorner_EventScript_YouAlreadyHaveThis
         removecoins TM13_COINS
         additem ITEM_TM13
-        updatecoinsbox 1, 1```
+        updatecoinsbox 1, 1
+```
 
 Repeat for each TM, and that's it!
 
