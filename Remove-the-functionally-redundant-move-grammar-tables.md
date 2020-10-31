@@ -1,11 +1,10 @@
-In the Japanese releases, there are five ways to say "POKéMON used MOVE!":
+In the Japanese releases, there are five ways to say "*POKéMON* used *MOVE*!":
 
-* "POKéMONの　MOVE　つかった！" ("POKéMON used MOVE!")
-* "POKéMONの　MOVEした！" ("POKéMON did MOVE!")
-* "POKéMONの　MOVE　した！" ("POKéMON did MOVE!" for long move names)
-* "POKéMONの　MOVE　こうげき！" ("POKéMON's MOVE attack!")
-* "POKéMONの　MOVE！" ("POKéMON's MOVE!")
-
+- "*POKéMON*の　*MOVE*　つかった！" ("*POKéMON* used *MOVE*!")
+- "*POKéMON*の　*MOVE*した！" ("*POKéMON* did *MOVE*!")
+- "*POKéMON*の　*MOVE*　した！" ("*POKéMON* did *MOVE*!" for long move names)
+- "*POKéMON*の　*MOVE*　こうげき！" ("*POKéMON*'s *MOVE* attack!")
+- "*POKéMON*の　*MOVE*！" ("*POKéMON*'s *MOVE*!")
 
 These are all redundant in the English localization and all the strings have been translated to just “!”.
 This tutorial will show you how to remove them, which saves space and simplifies the code.
