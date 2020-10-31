@@ -41,6 +41,7 @@ Tutorials may use diff syntax to show edits:
 ### Basic
 - **[Remove badge boosts](Remove-badge-boosts)**
 - **[Disabling Union Room check when entering Pokémon Centers](Disabling-Union-Room-check-when-entering-Pokémon-Centers.)**
+- **[Remove the functionally redundant move grammar tables](https://github.com/pret/pokeemerald/wiki/Remove-the-functionally-redundant-move-grammar-tables)**
 
 ## Features from other generations
 ### Basic
