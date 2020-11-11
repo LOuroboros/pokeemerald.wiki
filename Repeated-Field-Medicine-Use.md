@@ -70,3 +70,11 @@ You may also want to use this for Rare Candies, so all you have to do is find `P
     else
         gTasks[taskId].func = Task_ClosePartyMenuAfterText;
 ```
+
+And finally, when using a Rare Candy on a Level 100 Pokémon it would normally go back to the Bag menu. To avoid that, we search for `ItemUseCB_RareCandy` and replace `gTasks[taskId].func = task;` with: 
+```c
+    if (gPartyMenu.menuType == PARTY_MENU_TYPE_FIELD)
+        gTasks[taskId].func = Task_ReturnToChooseMonAfterText;
+    else
+        gTasks[taskId].func = task;
+```
