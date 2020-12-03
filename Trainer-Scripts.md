@@ -203,6 +203,7 @@ Open [src/script.c](../blob/master/src/script.c) and add the following function:
 bool8 LoadTrainerObjectScript(void)
 {
     sScriptContext1.scriptPtr = gApproachingTrainers[gNoOfApproachingTrainers - 1].trainerScriptPtr;
+    return TRUE;
 }
 ```
 
