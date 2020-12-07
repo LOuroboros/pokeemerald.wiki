@@ -26,3 +26,9 @@ Open [src/item_use.c](../blob/master/src/item_use.c). Navigate to the function, 
 ```
 
 When `FLAG_DISABLE_CATCHING` is set, the player will no longer be able to use a poke ball in battle.
+
+### Reset after Whiteout
+Open [src/overworld.c](../blob/master/src/overworld.c) and find the function `Overworld_ResetStateAfterWhiteOut`. Add the following alongside the other `FlagClear` functions:
+```
+FlagClear(FLAG_DISABLE_CATCHING);
+```
