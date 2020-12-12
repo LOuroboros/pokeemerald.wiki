@@ -34,7 +34,7 @@ Tutorials may use diff syntax to show edits:
 - **[Change initial PC items](Change-initial-PC-items)**
 - **[Change Time-Based Evolution Times](Change-Time-Based-Evolution-Times)**
 - **[Backsprite Editing](Trainer-Backsprite-Editing)**
-- **[FRLG/DP+ White Out Money Calculation](FRLG-DP--White-Out-Money-Calculation)**
+- **[FRLG/DP+ White Out Money Calculation](Better-White-Out-Money-Calculation)**
 ### Intermediate
 - **[Editing Battle Backgrounds](https://www.pokecommunity.com/showthread.php?t=419571)**
 
