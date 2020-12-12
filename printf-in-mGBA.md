@@ -1,4 +1,4 @@
-Credits to Petuh for this tutorial, and for Lunos for finding an archived version.  This feature may also be directly pulled from Pyredrid's [mgba_printf](https://github.com/Pyredrid/pokeemerald/tree/mgba_printf) branch.
+Credits to Petuh for this tutorial, and for Lunos for finding an archived version.  This feature and any updates should be directly pulled from Pyredrid's [mgba_printf](https://github.com/Pyredrid/pokeemerald/tree/mgba_printf) branch.  This tutorial is slightly out-of-date.
 
 TODO: rewrite to be in line with the standards of other tutorials. As of now, this is (almost) identical to Petuh's original post.
 
