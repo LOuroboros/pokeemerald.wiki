@@ -35,6 +35,7 @@ Tutorials may use diff syntax to show edits:
 - **[Change Time-Based Evolution Times](Change-Time-Based-Evolution-Times)**
 - **[Backsprite Editing](Trainer-Backsprite-Editing)**
 - **[FRLG/DP+ White Out Money Calculation](Better-White-Out-Money-Calculation)**
+- **[How to create a new regular trainer battle] (How to Add a New Regular Trainer Battle)**
 ### Intermediate
 - **[Editing Battle Backgrounds](https://www.pokecommunity.com/showthread.php?t=419571)**
 
