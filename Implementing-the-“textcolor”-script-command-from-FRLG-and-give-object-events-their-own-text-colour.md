@@ -1,8 +1,11 @@
 In FireRed and LeafGreen, there is a scripting command that allows text to be a different colour. When it was used, it also stored the value of the last text colour in `gSpecialVar_PrevTextColor` so the colour could be restored later on in the script. The script for the player obtaining an item used this so it could get the correct colour of the text before the obtain item script was executed. This method was also integrated into object event interaction in that the text colour would be blue if the player was interacting with any “male” pic like a Youngster, a Bug Catcher or Brock and red if the player was interacting with any “female” pic like a Lass, a Picnicker or Misty. Anything else was the default dark grey. This feature only allowed 3 possible text colours, which are blue, red and dark grey and used a look up table for getting the correct text colour for the object event.
 
-This tutorial will walk you through how to implement this into Emerald whilst also removing the restrictions it had. `NOTE:` this tutorial expects you to have dynamic overworld palettes as this uses bytes in the object event graphics info struct that got made redundant with the dynamic palette system.
+This tutorial will walk you through how to implement this into Emerald whilst also removing the restrictions it had.
+```NOTE: this tutorial expects you to have dynamic overworld palettes as this uses bytes in the object event graphics info struct that got made redundant with the dynamic palette system.```
 
-Firstly, open field_specials.c and add the following function:
+Without further adieu…
+
+Open field_specials.c and add the following function:
 ```c
 
 u8 ContextNpcGetTextColor(void)
