@@ -84,6 +84,7 @@ Tutorials may use diff syntax to show edits:
 - **[Enable trade with FRLG without beating the game](Enable-trade-with-FRLG-without-beating-the-game)**
 ### Intermediate
 - **[printf in mGBA](printf-in-mGBA)**
+- **[Implementing the “textcolor” script command from FRLG and give object events their own text colour](https://github.com/pret/pokeemerald/wiki/Implementing-the-“textcolor”-script-command-from-FRLG-and-give-object-events-their-own-text-colour)**
 ### Advanced
 - **[Reduce Noise and Improve Sound Quality (Implementing a New Mixer)](Reduce-Noise-and-Improve-Sound-Quality-(Implementing-a-New-Mixer))**
 - **[Triple-layer metatiles](Triple-layer-metatiles)**
