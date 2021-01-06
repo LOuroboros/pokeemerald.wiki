@@ -27,6 +27,7 @@ Tutorials may use diff syntax to show edits:
 - **[Keep the Camera from Making Waves](Keep-the-Camera-from-Making-Waves)**
 - **[Implement Missing Text Function `RESET_SIZE`](Implement-Missing-Text-Function-RESET_SIZE)**
 - **[Not showing dex entries until getting the Pokédex](Not-showing-dex-entries-until-getting-the-Pokédex)**
+- **[Improving the WaitForVBlank function](Improving-the-WaitForVBlank-function)**
 
 ## Editing content
 ### Basic
