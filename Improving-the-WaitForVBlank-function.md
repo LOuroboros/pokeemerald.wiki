@@ -1,10 +1,12 @@
 The credits for this tutorial belong to **[DizzyEggg](https://github.com/dizzyeggg)**.
 
-In both, Pokémon FireRed/LeafGreen and Pokémon Emerald, Game Freak modified the WaitForVBlank function present in Pokémon Ruby/Sapphire.
+In both, Pokémon FireRed/LeafGreen and Pokémon Emerald, Game Freak modified the `WaitForVBlank` function present in Pokémon Ruby/Sapphire.
 
-What this function normally does is to put the GBA's CPU in Sleep Mode each time a pixel has been drawn on the screen. While in that state, the CPU prioritizes saving its power over everything else.
+`WaitForVBlank` is used for what is called [vsyncing](https://www.coranac.com/tonc/text/video.htm#sec-vsync1). In short, VBlank is a short period of time in between each refresh of the screen, and it is used to keep the game processes in sync with the GBA's screen.
 
-By telling the CPU not to enter Sleep Mode, we make the GBA use its full power at all times.
+In Emerald, Gamefreak used a `while` loop that kept on checking for VBlank over and over again. However, this approach is very wasteful. The `while` loop is not doing anything, so all it does is waste CPU cycles, and burning CPU cycles like this burns battery power.
+
+The correct way to vsync is to use a [software interrupt/BIOS call](https://www.coranac.com/tonc/text/swi.htm#sec-vsync2). In short, we put the CPU in low power mode while we wait for the next VBlank, and on the next VBlank the CPU comes back to life.
 
 The easiest way to do so, is by copying and pasting the function directly from Ruby and Sapphire, which means modifying the function like this:
 
@@ -30,4 +32,4 @@ static void WaitForVBlank(void)
 }
 ```
 
-Save, build a ROM, and so the game will utilize the full power of the GBA's CPU in order to draw things on screen. The easiest way to notice this is while running the game on a GBA emulator with a FastForward feature implemented.
+Save, build a ROM, and so the game will utilize the full power of the GBA's CPU in order to draw things on screen. The easiest way to notice this is while running the game on a GBA emulator with a FastForward feature implemented, where implementing this fix will give you a 100-150% increase in speed.
