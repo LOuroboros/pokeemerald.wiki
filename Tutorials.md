@@ -28,6 +28,7 @@ Tutorials may use diff syntax to show edits:
 - **[Implement Missing Text Function `RESET_SIZE`](Implement-Missing-Text-Function-RESET_SIZE)**
 - **[Not showing dex entries until getting the Pokédex](Not-showing-dex-entries-until-getting-the-Pokédex)**
 - **[Improving the WaitForVBlank function](Improving-the-WaitForVBlank-function)**
+- **[Faster HP Drain](https://github.com/pret/pokeemerald/wiki/Faster-HP-Drain)**
 
 ## Editing content
 ### Basic
