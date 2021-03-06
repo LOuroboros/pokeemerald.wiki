@@ -118,7 +118,7 @@ static void Cmd_getmoneyreward(void)
 +        for (count = 0, i = 0; i < ARRAY_COUNT(sBadgeFlags); i++)
 +        {
 +            if (FlagGet(sBadgeFlags[i]) == TRUE)
-+                    ++count;
++                ++count;
 +        }
 +        money = sWhiteOutBadgeMoney[count] * gMaxPartyLevel;
 +        RemoveMoney(&gSaveBlock1Ptr->money, money);
