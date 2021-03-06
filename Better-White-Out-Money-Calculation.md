@@ -43,6 +43,7 @@ Let's put these new battle strings to use, shall we? To do that, we'll do some q
 
 ```diff
 BattleScript_LocalBattleLostPrintWhiteOut::
++	jumpifbattletype BATTLE_TYPE_TRAINER, BattleScript_LocalBattleLostEnd
 	printstring STRINGID_PLAYERWHITEOUT
 	waitmessage 0x40
 +	getmoneyreward
@@ -58,11 +59,20 @@ BattleScript_LocalBattleLostEnd::
 	end2
 ```
 
-Here we're setting up the BattleScript so the `Cmd_getmoneyreward` function will be triggered if the Player loses a battle, and we're also putting our new text strings to use.
+Now we'll tweak the text string linked to the constant `STRINGID_PLAYERWHITEOUT2` in order to inform the Player about the amount of money they're losing.
 
-Now, normally, `Cmd_getmoneyreward` is in charge of calculating the money you receive as a reward for winning and that alone.
+```diff
+-static const u8 sText_PlayerWhiteout2[] = _("{B_PLAYER_NAME} whited out!{PAUSE_UNTIL_PRESS}");
++static const u8 sText_PlayerWhiteout2[] = _("{B_PLAYER_NAME} panicked and lost ¥{B_BUFF1}…\p… … … …\p{B_PLAYER_NAME} whited out!{PAUSE_UNTIL_PRESS}");
+```
 
-You can guess what are we going to modify next, can't you?
+So, what are we doing here? Here we're telling the game to run the `BattleScript_LocalBattleLostEnd` if the Player has lost a trainer battle, in order to make use of the new text strings we inserted earlier. If the current battle type is not a trainerbattle though *(which outside of special battle facilities means we're losing a wildbattle)*, then the game will run `BattleScript_LocalBattleLostPrintWhiteOut` normally.
+
+Lastly, we're setting things up so the `Cmd_getmoneyreward` function will be triggered when the Player loses a battle.
+
+Now, you may be wondering; why are we doing that? Normally, `Cmd_getmoneyreward` is in charge of calculating the money you receive as a reward for winning and that alone after all.
+
+You can guess what are we going to change next, can't you?
 
 ## 3. Modifying the `Cmd_getmoneyreward` function
 
