@@ -411,7 +411,7 @@ Edit [src/pokemon.c](../blob/master/src/pokemon.c):
  };
  
  ...
- static const u8 sMonFrontAnimIdsTable[NUM_SPECIES] =
+ static const u8 sMonFrontAnimIdsTable[NUM_SPECIES - 1] =
  {
      [SPECIES_BULBASAUR - 1] = 0x06,
      ...
