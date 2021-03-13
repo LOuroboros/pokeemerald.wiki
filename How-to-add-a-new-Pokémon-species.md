@@ -66,7 +66,7 @@ Edit [src/data/graphics/pokemon.h](../blob/master/src/data/graphics/pokemon.h):
 ```
 
 The animated front picture is still missing.
-Edit [src/anim_mon_front_pics.c](../blob/master/src/anim_mon_front_pics.c):
+Edit [src/data/graphics/pokemon.h](../blob/master/src/data/graphics/pokemon.h):
 ```diff
  const u32 gMonFrontPic_Chimecho[] = INCBIN_U32("graphics/pokemon/chimecho/anim_front.4bpp.lz");
 +const u32 gMonFrontPic_Mewthree[] = INCBIN_U32("graphics/pokemon/mewthree/anim_front.4bpp.lz");
