@@ -703,7 +703,7 @@ And finally, edit [src/data/pokemon/cry_ids.h](../blob/master/src/data/pokemon/c
  };
 ```
 
-Please not that this step can be skipped when working with the [Battle Engine Upgrade](https://github.com/rh-hideout/pokeemerald-expansion/tree/battle_engine). [src/data/pokemon/cry_ids.h] doesn't exist there.
+Please not that this step can be skipped when working with the [Battle Engine Upgrade](https://github.com/rh-hideout/pokeemerald-expansion/tree/battle_engine). The file cry_ids.h doesn't exist there.
 
 Mon cries are 10512Hz. Make sure to put the aif file in the directory [sound/direct_sound_samples/cries](../blob/master/sound/direct_sound_samples/cries)
 
