@@ -384,7 +384,7 @@ Edit [include/constants/species.h](../blob/master/include/constants/species.h):
 
 Edit [src/pokemon.c](../blob/master/src/pokemon.c):
 ```diff
- const u16 gSpeciesToHoennPokedexNum[] = // Assigns all species to the Hoenn Dex Index (Summary No. for Hoenn Dex)
+ const u16 gSpeciesToHoennPokedexNum[NUM_SPECIES] = // Assigns all species to the Hoenn Dex Index (Summary No. for Hoenn Dex)
  {
      SPECIES_TO_HOENN(BULBASAUR),
      ...
@@ -392,14 +392,14 @@ Edit [src/pokemon.c](../blob/master/src/pokemon.c):
 +    SPECIES_TO_HOENN(MEWTHREE),
  };
 
- const u16 gSpeciesToNationalPokedexNum[] = // Assigns all species to the National Dex Index (Summary No. for National Dex)
+ const u16 gSpeciesToNationalPokedexNum[NUM_SPECIES] = // Assigns all species to the National Dex Index (Summary No. for National Dex)
  {
      SPECIES_TO_NATIONAL(BULBASAUR),
      ...
 +    SPECIES_TO_NATIONAL(MEWTHREE),
  };
 
- const u16 gHoennToNationalOrder[] = // Assigns Hoenn Dex Pokémon (Using National Dex Index)
+ const u16 gHoennToNationalOrder[NUM_SPECIES] = // Assigns Hoenn Dex Pokémon (Using National Dex Index)
  {
      HOENN_TO_NATIONAL(TREECKO),
      ...
@@ -411,7 +411,7 @@ Edit [src/pokemon.c](../blob/master/src/pokemon.c):
  };
  
  ...
- static const u8 sMonFrontAnimIdsTable[] =
+ static const u8 sMonFrontAnimIdsTable[NUM_SPECIES] =
  {
      [SPECIES_BULBASAUR - 1] = 0x06,
      ...
