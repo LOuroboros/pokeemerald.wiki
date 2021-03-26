@@ -84,6 +84,7 @@ Tutorials may use diff syntax to show edits:
 - **[Disable Catching Pokemon](Disable-Catching-Pokemon)**
 - **[Dynamic Trade Names](Dynamic-Trade-Names)**
 - **[Enable trade with FRLG without beating the game](Enable-trade-with-FRLG-without-beating-the-game)**
+- **[Extra save space with two lines of code](Extra-save-space-with-two-lines-of-code)**
 ### Intermediate
 - **[printf in mGBA](printf-in-mGBA)**
 - **[Implementing the “textcolor” script command from FRLG and give object events their own text colour](https://github.com/pret/pokeemerald/wiki/Implementing-the-“textcolor”-script-command-from-FRLG-and-give-object-events-their-own-text-colour)**
