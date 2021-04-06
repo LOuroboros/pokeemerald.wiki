@@ -40,6 +40,7 @@ Tutorials may use diff syntax to show edits:
 - **[How to Create a New Regular Trainer Battle](https://github.com/pret/pokeemerald/wiki/How-to-create-a-new-regular-trainer-battle)**
 ### Intermediate
 - **[Editing Battle Backgrounds](https://www.pokecommunity.com/showthread.php?t=419571)**
+- **[Omnidirectional Jump Behavior](Omnidirectional-Jump)**
 
 ## Removing content
 ### Basic
