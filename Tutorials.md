@@ -87,6 +87,7 @@ Tutorials may use diff syntax to show edits:
 - **[Extra save space with two lines of code](Extra-save-space-with-two-lines-of-code)**
 - **[Enable the Reset RTC Feature](Enable-the-Reset-RTC-Feature)**
 - **[Omnidirectional Jump Behavior](Omnidirectional-Jump)**
+- **[Uniquely Shuffle Arrays](Uniquely-Shuffle-Array)**
 ### Intermediate
 - **[printf in mGBA](printf-in-mGBA)**
 - **[Implementing the “textcolor” script command from FRLG and give object events their own text colour](https://github.com/pret/pokeemerald/wiki/Implementing-the-“textcolor”-script-command-from-FRLG-and-give-object-events-their-own-text-colour)**
