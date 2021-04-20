@@ -110,6 +110,7 @@ The following branches maintained by contributors can be a good starting point f
 - **[Overworld Expansion](https://github.com/ghoulslash/pokeemerald/tree/overworld-expansion)**
 - **[Saveblock "Expansion"](https://github.com/ghoulslash/pokeemerald/tree/free_saveblock)**
 - **[Simplified DexNav](https://github.com/ghoulslash/pokeemerald/tree/dexnav)**
+- **[Dynamic Overworld Palettes](https://github.com/ExpoSeed/pokeemerald/tree/dynamic-ow-pals)**
 
 ## External links
 - **[New Battle Transitions](https://www.pokecommunity.com/showpost.php?p=10085164&postcount=1)**
