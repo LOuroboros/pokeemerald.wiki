@@ -1,4 +1,4 @@
-***NOTE: This tutorial is out of date:*** The most up to date code at time of writing can be found [here](https://github.com/Demonheadge/pokeemerald/commit/8c67c3d57373f598b275040761f9d20d95213be1#).
+***NOTE: This tutorial is out of date:*** The most up to date code at time of writing can be found [here](https://github.com/ExpoSeed/pokeemerald/tree/dynamic-ow-pals).
 This also fixes some of the problems with the below system, like broken reflections and berry trees.
 
 TODO: Update this tutorial.
