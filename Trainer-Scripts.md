@@ -186,7 +186,7 @@ Open [data/scripts/trainer_script.inc](../blob/master/data/scripts/trainer_scrip
 ```c
 EventScript_ObjectApproachPlayer::
 	lock
-	special EndTrainerApproach
+	special DoTrainerApproach
 	waitstate
 	gotonative LoadTrainerObjectScript
 	end
