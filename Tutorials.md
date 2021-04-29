@@ -69,6 +69,7 @@ Tutorials may use diff syntax to show edits:
 ## Adding new content
 ### Basic
 - **[Proper Plural "giveitem" Command](Plural-Giveitem)**
+- **[Spawn an invisible Player](Spawn-Invisible-Player)**
 ### Intermediate
 - **[How to add a new ability](How-to-add-a-new-ability)**
 - **[Adding new overworlds](Adding-new-overworlds)**
