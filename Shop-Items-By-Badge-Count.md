@@ -196,7 +196,7 @@ static void SetShopItemsForSale(const u16 *items)
         sMartInfo.itemList = items;
 
     sMartInfo.itemCount = 0;
-    while (gMartInfo.itemList[i])
+    while (sMartInfo.itemList[i])
     {
         sMartInfo.itemCount++;
         i++;
