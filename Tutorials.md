@@ -77,6 +77,7 @@ Tutorials may use diff syntax to show edits:
 - **[Add a debug menu](Add-a-debug-menu)**
 - **[Custom Battle Transition Mugshots](Custom-Battle-Mugshots)**
 - **[Custom Border Dimensions](Custom-Border-Dimensions)**
+- **[Adding Multi-region Support](https://github.com/pret/pokeemerald/wiki/Adding-Multi-region-Support)**
 
 ## Miscellaneous
 ### Basic
