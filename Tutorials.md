@@ -70,6 +70,7 @@ Tutorials may use diff syntax to show edits:
 ### Basic
 - **[Proper Plural "giveitem" Command](Plural-Giveitem)**
 - **[Spawn an invisible Player](Spawn-Invisible-Player)**
+- **[Adding Multi-region Support](https://github.com/pret/pokeemerald/wiki/Adding-Multi-region-Support)**
 ### Intermediate
 - **[How to add a new ability](How-to-add-a-new-ability)**
 - **[Adding new overworlds](Adding-new-overworlds)**
@@ -77,7 +78,6 @@ Tutorials may use diff syntax to show edits:
 - **[Add a debug menu](Add-a-debug-menu)**
 - **[Custom Battle Transition Mugshots](Custom-Battle-Mugshots)**
 - **[Custom Border Dimensions](Custom-Border-Dimensions)**
-- **[Adding Multi-region Support](https://github.com/pret/pokeemerald/wiki/Adding-Multi-region-Support)**
 
 ## Miscellaneous
 ### Basic
