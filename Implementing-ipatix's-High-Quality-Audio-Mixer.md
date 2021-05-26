@@ -108,9 +108,9 @@ We can fix this very easily by using the `STMIA` instruction for DMA register wr
 -    dmaRegs[1] = (vu32)(dest);                    \
 -    dmaRegs[2] = (vu32)(control);                 \
 -    dmaRegs[2];                                   \
-+    register uint32_t r_src asm("r0") = (uint32_t)src;      \
-+    register uint32_t r_dst asm("r1") = (uint32_t)dest;     \
-+    register uint32_t r_ctl asm("r2") = (uint32_t)control;  \
++    register u32 r_src asm("r0") = (u32)src;      \
++    register u32 r_dst asm("r1") = (u32)dest;     \
++    register u32 r_ctl asm("r2") = (u32)control;  \
 +    asm volatile("stmia %0!, {%1, %2, %3}" : "+l" (dmaRegs) : "l" (r_src), "l" (r_dst), "l" (r_ctl) : "memory");  \
  }
 ```
