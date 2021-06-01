@@ -121,7 +121,7 @@ static u8 CheckTrainer(u8 objectEventId)
             {
                 // TRAINER_TYPE_RUN_SCRIPT
                 FlagSet(scriptFlag);
-                return 0xFF;
+                ret = 0xFF;
             }
             else
             {
