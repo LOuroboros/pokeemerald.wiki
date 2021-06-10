@@ -79,7 +79,7 @@ Combines `battle_engine`, `pokemon_expansion`, and `item_expansion` into a singl
 
 For more information see [pokeemerald Expansion's wiki](https://github.com/rh-hideout/pokeemerald-expansion/wiki).
 
-## [follow_me](https://github.com/ghoulslash/pokeemerald/tree/follow-me)
+## [follow_me](https://github.com/ghoulslash/pokeemerald/tree/follow_me)
 Maintainers: ghoulslash
 
 ![](https://i.imgur.com/TiFG6Zb.gif) ![](https://i.imgur.com/IhjXL3B.gif) ![](https://i.imgur.com/jRnha2N.gif) ![](https://i.imgur.com/sHoHjxh.mp4)
