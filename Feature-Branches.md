@@ -5,7 +5,7 @@ The following branches maintained by contributors can be a good starting point f
 - [battle_engine](#battle_engine)
 - [pokemon_expansion](#pokemon_expansion)
 - [item_expansion](#item_expansion)
-- [expansion master](#expansion-master)
+- [pokeemerald Expansion master](#pokeemerald-Expansion-master)
 - [follow_me](#follow_me)
 
 ## How to apply a feature branch
@@ -72,7 +72,7 @@ Items from future games backported to pokeemerald. Features include:
 
 For more information see [pokeemerald Expansion's wiki](https://github.com/rh-hideout/pokeemerald-expansion/wiki).
 
-## [expansion master](https://github.com/rh-hideout/pokeemerald-expansion/tree/master)
+## [pokeemerald Expansion master](https://github.com/rh-hideout/pokeemerald-expansion/tree/master)
 Maintainers: ROM Hacking Hideout
 
 Combines `battle_engine`, `pokemon_expansion`, and `item_expansion` into a single convenient branch, reducing the amount of character building merge conflicts you have to deal with.
