@@ -77,6 +77,8 @@ Maintainers: ROM Hacking Hideout
 
 Combines `battle_engine`, `pokemon_expansion`, and `item_expansion` into a single convenient branch, reducing the amount of character building merge conflicts you have to deal with.
 
+For more information see [pokeemerald Expansion's wiki](https://github.com/rh-hideout/pokeemerald-expansion/wiki).
+
 ## [follow_me](https://github.com/ghoulslash/pokeemerald/tree/follow-me)
 Maintainers: ghoulslash
 
