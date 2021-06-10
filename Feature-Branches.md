@@ -35,7 +35,7 @@ An overhaul and upgrade of pokeemerald's battle engine with newer gen features a
 - Custom multi-battles
 - And more!
 
-For more information see [rh-hideout/expansion's wiki](https://github.com/rh-hideout/pokeemerald-expansion/wiki).
+For more information see [pokeemerald Expansion's wiki](https://github.com/rh-hideout/pokeemerald-expansion/wiki).
 
 ## [pokemon_expansion](https://github.com/rh-hideout/pokeemerald-expansion/tree/pokemon_expansion)
 
@@ -55,7 +55,7 @@ Pokemon from future games backported to pokeemerald. Features include:
 - Some Forms
 - Configuration options
 
-For more information see [rh-hideout/expansion's wiki](https://github.com/rh-hideout/pokeemerald-expansion/wiki).
+For more information see [pokeemerald Expansion's wiki](https://github.com/rh-hideout/pokeemerald-expansion/wiki).
 
 ## [item_expansion](https://github.com/rh-hideout/pokeemerald-expansion/tree/item_expansion)
 Maintainers: ROM Hacking Hideout
@@ -70,7 +70,7 @@ Items from future games backported to pokeemerald. Features include:
 - Evolution stones and Gen 7 potions
 - Configuration options
 
-For more information see [rh-hideout/expansion's wiki](https://github.com/rh-hideout/pokeemerald-expansion/wiki).
+For more information see [pokeemerald Expansion's wiki](https://github.com/rh-hideout/pokeemerald-expansion/wiki).
 
 ## [expansion master](https://github.com/rh-hideout/pokeemerald-expansion/tree/master)
 Maintainers: ROM Hacking Hideout
