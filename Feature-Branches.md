@@ -11,6 +11,10 @@ Please visit each page, wiki, post, etc. to see information on how to credit eac
 - [follow_me](#follow_me)
 - [sideways_stairs](#sideways_stairs)
 - [BetterBag](#BetterBag)
+- [overworld-expansion](#overworld-expansion)
+- [free_saveblock](#free_saveblock)
+- [dexnav](#dexnav)
+- [dynamic-ow-pals](#dynamic-ow-pals)
 
 ## How to apply a feature branch
 
