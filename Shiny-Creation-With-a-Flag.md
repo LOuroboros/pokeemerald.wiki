@@ -1,5 +1,7 @@
 ## Create Shiny Pokemon with a Flag
 
+credits to ghoulslash
+
 ### 1. Create a flag
 
 Define a flag named `FLAG_SHINY_CREATION` in `include/constants/flags.h`
