@@ -71,6 +71,7 @@ Tutorials may use diff syntax to show edits:
 - **[Proper Plural "giveitem" Command](Plural-Giveitem)**
 - **[Spawn an invisible Player](Spawn-Invisible-Player)**
 - **[Adding Multi-region Support](https://github.com/pret/pokeemerald/wiki/Adding-Multi-region-Support)**
+- **[Create Shiny Pokemon with a Flag](Shiny-Creation-With-a-Flag)**
 ### Intermediate
 - **[How to add a new ability](How-to-add-a-new-ability)**
 - **[Adding new overworlds](Adding-new-overworlds)**
