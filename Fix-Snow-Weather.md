@@ -21,7 +21,7 @@ Find the function `WaitSnowflakeSprite` and alter it as follows:
          sprite->callback = UpdateSnowflakeSprite;
          sprite->pos1.y = 250 - (gSpriteCoordOffsetY + sprite->centerToCornerVecY);
          sprite->tPosY = sprite->pos1.y * 128;
-         gWeatherPtr->unknown_6E2 = 0;
+         gWeatherPtr->snowflakeTimer = 0;
      }
  }
 ```
