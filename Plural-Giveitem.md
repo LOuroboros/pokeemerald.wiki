@@ -57,3 +57,34 @@ VerdanturfTown_EventScript_TownSign::
     end
 ```
 <a href="https://imgur.com/1cDuh4f"><img src="https://i.imgur.com/1cDuh4f.gif" title="source: imgur.com" /></a>
+
+## Make them work with found items
+
+Credit to Jaizu
+
+### Change the found item message
+Add the following to [data/text/obtain_item.inc](../blob/master/data/text/obtain_item.inc):
+```c
+gText_PlayerFoundItems::
+    .string "{PLAYER} found {STR_VAR_1} {STR_VAR_2}!$"
+```
+
+### Change the found item script
+Open [data/scripts/obtain_item.inc](../blob/master/data/scripts/obtain_item.inc). Find `EventScript_ObtainedItem`, and modify it to the following:
+```c
+EventScript_FoundItem:: @ 8271C9B
+    compare VAR_0x8001, 1
+    goto_if_eq EventScript_FoundItemMessage
+    buffernumberstring 0, VAR_0x8001
+    message gText_PlayerFoundItems
+    return
+EventScript_FoundItemMessage::
+    message gText_PlayerFoundOneItem
+    return
+```
+
+### Result
+Please ignore the custom graphics, text color and item description, feel free to update the wiki with a vanilla screenshot.
+
+
+![](https://i.imgur.com/ZvlAIIB.png)
