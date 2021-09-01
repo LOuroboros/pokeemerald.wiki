@@ -121,7 +121,7 @@ For more info see this [Pokecommunity post](https://www.pokecommunity.com/showth
 
 Increases the number of maximum object events in the game from 255 to 65535. This is done by converting the ID from a `u8` to a `u16`.
 
-## [free_saveblock](https://github.com/ghoulslash/pokeemerald/tree/free_saveblock)
+## [free_saveblock](https://github.com/ghoulslash/pokeemerald/tree/saveblock)
 Maintainers: ghoulslash
 
 Free up some saveblock space by removing superfluous saveblock data.
