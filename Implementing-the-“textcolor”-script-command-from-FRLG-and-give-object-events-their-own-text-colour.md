@@ -13,7 +13,7 @@ u8 ContextNpcGetTextColor(void)
     if (gSpecialVar_TextColor != 0xFF)
         return gSpecialVar_TextColor;
     else if (gSelectedObjectEvent == 0)
-        gSpecialVar_TextColor = TEXT_COLOR_DARK_GREY;
+        gSpecialVar_TextColor = TEXT_COLOR_DARK_GRAY;
     else
     {
         gfxId = gObjectEvents[gSelectedObjectEvent].graphicsId;
