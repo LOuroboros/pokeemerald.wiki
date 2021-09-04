@@ -203,17 +203,3 @@ Lastly you will want to edit `data\event_scripts`
 ```
 
 And with that, you should have successfully reimplemented `textcolor` and gave object events their own text colour. 
-
-List of colors that can be used. 
-```
-{COLOR}{RED}RED
-{COLOR}{GREEN}GREEN
-{COLOR}{DARK_GRAY}
-{COLOR}{LIGHT_GRAY}
-{COLOR}{LIGHT_RED}
-{COLOR}{LIGHT_GREEN}
-{COLOR}{BLUE}
-{COLOR}{LIGHT_BLUE}
-
-
-```
