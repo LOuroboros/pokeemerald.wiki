@@ -83,6 +83,7 @@ Tutorials may use diff syntax to show edits:
 
 ## Miscellaneous
 ### Basic
+- **[Speedy Pokecenter Healing](https://github.com/pret/pokeemerald/wiki/Speedy-Nurse-Joy)**
 - **[Toggling Trainers "Seeing" You](Toggle-Trainer-Sight)**
 - **[Disable Bag use In Battle](Disable-Bag-Use-In-Battle)**
 - **[Disable Catching Pokemon](Disable-Catching-Pokemon)**
