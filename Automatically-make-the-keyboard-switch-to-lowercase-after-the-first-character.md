@@ -2,6 +2,7 @@ This wiki tutorial was sourced from Pokecommunity. Thanks to Jaizu for the origi
 
 Go to **[src/naming_screen.c](https://github.com/pret/pokeemerald/blob/master/src/naming_screen.c)** and edit the function ```static bool8 KeyboardKeyHandler_Character(u8 input)```. 
 
+```diff
 static bool8 KeyboardKeyHandler_Character(u8 input)
 {
     TryStartButtonFlash(BUTTON_COUNT, FALSE, FALSE);
@@ -30,6 +31,7 @@ static bool8 KeyboardKeyHandler_Page(u8 input)
     else
         return FALSE;
 }
+```
 
 
 
