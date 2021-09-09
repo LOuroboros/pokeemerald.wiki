@@ -62,7 +62,7 @@ Tutorials may use diff syntax to show edits:
 - **[Update Sitrus Berry's effect to Gen 4 standard](Update-Sitrus-Berry's-effect-to-Gen-4-standard)**
 - **[Shop Items by Badge Count](Shop-Items-By-Badge-Count)**
 - **[Shuckle makes Berry Juice](Shuckle-makes-Berry-Juice)**
-- **[Make the keyboard auto-switch to lowercase after the first character](/Automatically-make-the-keyboard-switch-to-lowercase-after-the-first-character/)**
+- **[Make the keyboard auto-switch to lowercase after the first character](https://github.com/pret/pokeemerald/wiki/Automatically-make-the-keyboard-switch-to-lowercase-after-the-first-character/)**
 ### Intermediate
 - **[Colored stats by nature in summary screen](Colored-stats-by-nature-in-summary-screen)**
 - **[Add Physical Special Split](add-physical-special-split)**
