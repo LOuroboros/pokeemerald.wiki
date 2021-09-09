@@ -62,6 +62,7 @@ Tutorials may use diff syntax to show edits:
 - **[Update Sitrus Berry's effect to Gen 4 standard](Update-Sitrus-Berry's-effect-to-Gen-4-standard)**
 - **[Shop Items by Badge Count](Shop-Items-By-Badge-Count)**
 - **[Shuckle makes Berry Juice](Shuckle-makes-Berry-Juice)**
+- **[Automatically switch to the lowercase keyboard after the first character(Automatically-make-the-keyboard-switch-to-lowercase-after-the-first-character)**
 ### Intermediate
 - **[Colored stats by nature in summary screen](Colored-stats-by-nature-in-summary-screen)**
 - **[Add Physical Special Split](add-physical-special-split)**
