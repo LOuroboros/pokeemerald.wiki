@@ -2,9 +2,14 @@ Every time the player enters a Pokémon Center, the game checks for players that
 
 However, this has the side effect of pausing the game mid-transition to do this. As there's currently no support for the GBA Wireless Adapter in emulators, we're gonna ommit this check to avoid having this awkward pause in the middle of the game.
 
-You first need to look every instance of the following line and comment it:
+First, go to [data/scripts/cable_club.inc](../blob/master/data/scripts/cable_club.inc) and comment out the following line:
 
-`map_script MAP_SCRIPT_ON_RESUME, CableClub_OnResume`
+```diff
+CableClub_OnResume:
+-	special InitUnionRoom
++	@ special InitUnionRoom
+	end
+```
 
 After that, go to [data/scripts/pkmn_center_nurse.inc](../blob/master/data/scripts/pkmn_center_nurse.inc) and change the following two scripts:
 
