@@ -1,6 +1,5 @@
 This tutorial edits the receptionist in the Pokemon Center so that you automatically get healed when you talk to her, and so that you face away from her afterwards. Thanks to TheXaman on Pokecommunity for the code!
 
-This code should also work for FR/LG/R/S
 
 In [data/scripts/pkmn_center_nurse.inc](https://github.com/pret/pokeemerald/blob/master/data/scripts/pkmn_center_nurse.inc):
 
