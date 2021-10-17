@@ -27,6 +27,7 @@ Tutorials may use diff syntax to show edits:
 - **[Implement Missing Text Function `RESET_SIZE`](Implement-Missing-Text-Function-RESET_SIZE)**
 - **[Not showing dex entries until getting the Pokédex](Not-showing-dex-entries-until-getting-the-Pokédex)**
 - **[Improving the WaitForVBlank function](Improving-the-WaitForVBlank-function)**
+- **[Make space for EWRAM Data for Summary screen(Make-space-for-EWRAM-Data-for-Summary-screen)]**
 
 ## Editing content
 ### Basic
