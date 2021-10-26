@@ -11,8 +11,8 @@ This tutorial will show you how to remove them, which saves space and simplifies
 
 Open [src/battle_message.c](https://github.com/pret/pokeemerald/blob/master/src/battle_message.c) and remove the following declarations:
 ```diff
-static void ChooseMoveUsedParticle
-static void ChooseTypeOfMoveUsedString
+- static void ChooseMoveUsedParticle
+- static void ChooseTypeOfMoveUsedString
 ```
 In the same file, look for the functions: `sGrammarMoveUsedTable`, `ChooseMoveUsedParticle` and `ChooseTypeOfMoveUsedString` and remove them completely.
 
