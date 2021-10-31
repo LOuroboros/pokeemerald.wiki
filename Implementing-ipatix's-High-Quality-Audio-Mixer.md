@@ -41,15 +41,15 @@ We have finished "inserting" the mixer, but DO NOT COMPILE YET. It will fail, an
 ### Making Room in RAM
 The one downside to the new mixer is that it does require more RAM than the default mixer due to the increased code size and additional mixing buffer. IWRAM is precious in GBA programming, but it is also incredibly limited (you only have 32KB). Luckily for us, there are structures that we can move from IWRAM to EWRAM without affecting the gameplay--this will allow us to make room for our new mixer.
 
-We will be moving two structs that store data related to the RFU--that is, the Wireless Adapter. These two structs are `Rfu` and `gf_rfu_REQ_api`, both located in [src/link_rfu_2.c](https://github.com/pret/pokeemerald/blob/master/src/link_rfu_2.c). If you head to that file, you will see these two lines starting at line 44:
+We will be moving two structs that store data related to the RFU--that is, the Wireless Adapter. These two structs are `gRfu` and `gRfuAPIBuffer`, both located in [src/link_rfu_2.c](https://github.com/pret/pokeemerald/blob/master/src/link_rfu_2.c). If you head to that file, you will see these two lines starting at line 44:
 ```c
-u32 gf_rfu_REQ_api[RFU_API_BUFF_SIZE_RAM / 4];
-struct GFRfuManager Rfu;
+u32 gRfuAPIBuffer[RFU_API_BUFF_SIZE_RAM / 4];
+struct RfuManager gRfu;
 ```
 To move these to EWRAM, change these two lines to:
 ```c
-EWRAM_DATA u32 gf_rfu_REQ_api[RFU_API_BUFF_SIZE_RAM / 4] = {};
-EWRAM_DATA struct GFRfuManager Rfu = {};
+EWRAM_DATA u32 gRfuAPIBuffer[RFU_API_BUFF_SIZE_RAM / 4] = {};
+EWRAM_DATA struct RfuManager gRfu = {};
 ```
 
 Next, we need to go to [librfu_rfu](https://github.com/pret/pokeemerald/blob/master/src/librfu_rfu.c) to make a small code change to allow the Wireless Adapter to function with these structs in EWRAM. Scrolling down to [line 134](https://github.com/pret/pokeemerald/blob/master/src/librfu_rfu.c#L134) will reveal there is actually a check to see if the structs are in EWRAM, and if the check returns true, it will send an error and not allow the usage of the Wireless Adapter. I have confirmed that this works on console, so I am not sure what the purpose of this check is, but all we need to do is comment out or delete the two lines:
