@@ -13,7 +13,7 @@ Tutorials may use diff syntax to show edits:
 ## Index
 - **[Fixes to vanilla code](#fixes-to-vanilla)**
 - **[Editing content](#editing-content)**
-- **[Removing features](#removing-features)**
+- **[Removing features](#removing-content)**
 - **[Features from other generations](#features-from-other-generations)**
 - **[Adding new content](#adding-new-content)**
 - **[Miscellaneous](#miscellaneous)**
