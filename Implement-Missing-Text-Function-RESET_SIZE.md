@@ -5,10 +5,10 @@ Go to [gflib/text.c](https://github.com/pret/pokeemerald/blob/master/gflib/text.
             case EXT_CTRL_CODE_SIZE:
                 subStruct->fontId = *textPrinter->printerTemplate.currentChar;
                 textPrinter->printerTemplate.currentChar++;
-                return 2;
+                return RENDER_REPEAT;
             case EXT_CTRL_CODE_RESET_SIZE:
 +               subStruct->fontId = textPrinter->printerTemplate.fontId;
-                return 2;
+                return RENDER_REPEAT;
 ```
 
 Further down the same file, find the function `GetStringWidth` and add the following as well:
