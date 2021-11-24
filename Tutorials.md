@@ -89,6 +89,7 @@ Tutorials may use diff syntax to show edits:
 - **[Disable Bag use In Battle](Disable-Bag-Use-In-Battle)**
 - **[Disable Catching Pokemon](Disable-Catching-Pokemon)**
 - **[Dynamic Trade Names](Dynamic-Trade-Names)**
+- **[Spinda Second Frame Spot Addition](https://github.com/pret/pokeemerald/wiki/Spinda-Second-Frame-Spot-Addition)**
 - **[Enable trade with FRLG without beating the game](Enable-trade-with-FRLG-without-beating-the-game)**
 - **[Extra save space with two lines of code](Extra-save-space-with-two-lines-of-code)**
 - **[Enable the Reset RTC Feature](Enable-the-Reset-RTC-Feature)**
