@@ -64,7 +64,7 @@ Tutorials may use diff syntax to show edits:
 - **[Shop Items by Badge Count](Shop-Items-By-Badge-Count)**
 - **[Shuckle makes Berry Juice](Shuckle-makes-Berry-Juice)**
 - **[Make the keyboard auto-switch to lowercase after the first character](https://github.com/pret/pokeemerald/wiki/Automatically-make-the-keyboard-switch-to-lowercase-after-the-first-character/)**
-- **[Allow the player to nickname their Pokémon from the party menu](https://github.com/pret/pokeemerald/wiki/Nickname-your-Pok%C3%A9mon-from-the-party-menu)
+- **[Allow the player to nickname their Pokémon from the party menu](https://github.com/pret/pokeemerald/wiki/Nickname-your-Pok%C3%A9mon-from-the-party-menu)**
 ### Intermediate
 - **[Colored stats by nature in summary screen](Colored-stats-by-nature-in-summary-screen)**
 - **[Add Physical Special Split](add-physical-special-split)**
