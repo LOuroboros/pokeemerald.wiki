@@ -179,7 +179,7 @@ Next, find the definition of `CopyTrainerCardData` and change it to the followin
 void CopyTrainerCardData(struct TrainerCard *dst, u16 *src, u8 gameVersion, u8 versionModifier);
 ```
 Okay, now we actually need to use that new byte! Open [src/trainer_card.c](https://github.com/pret/pokeemerald/blob/master/src/trainer_card.c) and find the functions `CopyTrainerCardData`, `TrainerCard_GenerateCardForLinkPlayer` and `TrainerCard_GenerateCardForPlayer`.
-In `CopyTrainerCardData, make the following changes:
+In `CopyTrainerCardData`, make the following changes:
 ```diff
 - void CopyTrainerCardData(struct TrainerCard *dst, u16 *src, u8 gameVersion)
 + void CopyTrainerCardData(struct TrainerCard *dst, u16 *src, u8 gameVersion, u8 versionModifier)
