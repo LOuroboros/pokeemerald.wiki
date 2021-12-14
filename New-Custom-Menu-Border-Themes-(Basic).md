@@ -65,5 +65,5 @@ Test in game (the file menu makes it easy to access), and it should look like th
 ![](https://i.imgur.com/Dc51lgt.png)
 
 Notes;
--The theoretical limit is 255 themes given this is a u8, so 235 at max can be added. I don't expect anyone to reach this limit
+-The theoretical limit is 31 themes given this is a u8 with 3 bits reserved for other functions, so 11 at max can be added
 -Tilemap editing can potentially allow more complex shapes, though that's far outside the scope of the tutorial
