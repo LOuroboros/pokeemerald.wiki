@@ -75,6 +75,7 @@ Tutorials may use diff syntax to show edits:
 - **[Spawn an invisible Player](Spawn-Invisible-Player)**
 - **[Adding Multi-region Support](https://github.com/pret/pokeemerald/wiki/Adding-Multi-region-Support)**
 - **[Create Shiny Pokemon with a Flag](Shiny-Creation-With-a-Flag)**
+- **[https://github.com/pret/pokeemerald/wiki/New-Custom-Menu-Border-Themes-(Basic)](Adding New Custom Text/Menu Border Themes)
 ### Intermediate
 - **[How to add a new ability](How-to-add-a-new-ability)**
 - **[Adding new overworlds](Adding-new-overworlds)**
