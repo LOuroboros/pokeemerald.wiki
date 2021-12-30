@@ -6,7 +6,7 @@ Remember how in Pokemon RGB, fighting the rival champion forced battle anims on,
 
 Despite this not appearing in later gens for some reason, we can add it back!
 
-First, make a new var (or recycle an unused on) to use for setting a value in [include/constants/vars.h](https://github.com/pret/pokeemerald/blob/master/include/constants/vars.h)
+First, make a new var (or recycle an unused one) to use for setting a value in [include/constants/vars.h](https://github.com/pret/pokeemerald/blob/master/include/constants/vars.h)
 
 ```diff
 #define VAR_ROXANNE_CALL_STEP_COUNTER        0x40F4
