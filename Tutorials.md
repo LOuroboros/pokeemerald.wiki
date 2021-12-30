@@ -98,6 +98,7 @@ Tutorials may use diff syntax to show edits:
 - **[Extra save space with two lines of code](Extra-save-space-with-two-lines-of-code)**
 - **[Enable the Reset RTC Feature](Enable-the-Reset-RTC-Feature)**
 - **[Omnidirectional Jump Behavior](Omnidirectional-Jump)**
+- **[Forcing Battle Anims for Major fights](https://github.com/pret/pokeemerald/wiki/Forcing-Battle-Animations-for-Major-Battles)**
 - **[Uniquely Shuffle Arrays](Uniquely-Shuffle-Array)**
 - **[Trigger Map Scripts By Flag](Trigger-Map-Scripts-By-Flag)**
 ### Intermediate
