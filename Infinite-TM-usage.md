@@ -167,7 +167,16 @@ To replicate this, open up `Task_PartyMenuReplaceMove` of [src/party_menu.c](../
      }
  }
 ```
-We remember the PP before replacing the move, and if it's lower than the new PP, we put the old PP back in the move slot.
+We remember the PP before replacing the move, and if it's lower than the new PP, we put the old PP back in the move slot. But one more change can be made: the text in-game still references old mechanics! Here's how to fix that:
+
+In `data/maps/RustboroCity_Gym/scripts.inc.`
+
+```diff
+-	.string "Remember, a TM can be used only once,\n"
+-	.string "so think before you use it.$"
++	.string "A TM can be used as many times as you'd\n"
++	.string "like, so please enjoy it.$"
+```
 
 And that's it! TMs are now reusable just like in Gen 5!
 
