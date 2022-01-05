@@ -54,5 +54,3 @@ VerdanturfTown_EventScript_Camper::
 ```
 
 The flag is cleared internally, so need to worry about that after warping!
-
-The flag is cleared internally
