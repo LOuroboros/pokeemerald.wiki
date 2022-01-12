@@ -48,7 +48,6 @@ void StripExtCtrlCodes(u8 *str);
 
 Now we need to add the implementation of `ConvertToAscii`. Open `gflib/string_util.c`. Add `#include "malloc.h"` to the top. Then, add the following C function to the end of the file:
 ```c
-
 char *ConvertToAscii(const u8 *str)
 {
     s32 i;
@@ -56,11 +55,11 @@ char *ConvertToAscii(const u8 *str)
     for (i = 0; *str != EOS; i++, str++)
     {
         char modifiedCode = '?';
-		if(*str >= CHAR_a && *str <= CHAR_z)
+		if (*str >= CHAR_a && *str <= CHAR_z)
         {
             modifiedCode = *str-(CHAR_a-'a'); // lower-case characters
         }
-        else if(*str >= CHAR_A && *str <= CHAR_Z)
+        else if (*str >= CHAR_A && *str <= CHAR_Z)
         {
             modifiedCode = *str-(CHAR_A-'A'); // upper-case characters
         }
@@ -84,11 +83,11 @@ char *ConvertToAscii(const u8 *str)
         {
             modifiedCode = '.'; // period
         }
-        else if (*str == CHAR_DBL_QUOT_LEFT || *str == CHAR_DBL_QUOT_RIGHT)
+        else if (*str == CHAR_DBL_QUOTE_LEFT || *str == CHAR_DBL_QUOTE_RIGHT)
         {
             modifiedCode = '"'; // double quote
         }
-        else if (*str == CHAR_SGL_QUOT_LEFT || *str == CHAR_SGL_QUOT_RIGHT)
+        else if (*str == CHAR_SGL_QUOTE_LEFT || *str == CHAR_SGL_QUOTE_RIGHT)
         {
             modifiedCode = '"'; // single quote
         }
