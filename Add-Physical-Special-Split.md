@@ -138,7 +138,7 @@ if (defender->ability == ABILITY_THICK_FAT && (type == TYPE_FIRE || type == TYPE
 
 The next thing we need to do is change the arguments passed to IS_TYPE_PHYSICAL and IS_TYPE_SPECIAL. Originally, they were passed a type argument, but now we want to pass a move argument. There are two instances of these functions in **src/pokemon.c**, three more in **src/battle_script_commands.c**, and two more in **src/battle_tv.c**.
 
-In **src/pokemon.c**, the first one originally reads like this:
+In **pokemon.c**, the first one originally reads like this:
 ```c
 IS_TYPE_PHYSICAL(type)
 ```
@@ -180,6 +180,12 @@ IS_TYPE_PHYSICAL(move)
 and
 ```c
 IS_TYPE_SPECIAL(move)
+```
+In order for the `move` variable to stay defined, we will also have to relocate the line `#undef move` in **battle_tv.c** to later in the same function. For simplicity, you can place it next to the other `#undef`'s. It would then look like this:
+```c
+#undef move
+#undef type
+#undef power
 ```
 
 ## 4. Adding the physicality byte to moves
