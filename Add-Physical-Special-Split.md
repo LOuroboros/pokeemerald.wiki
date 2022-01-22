@@ -146,7 +146,7 @@ IS_TYPE_PHYSICAL(gBattleMoves[gCurrentMove])
 ```
 The third one also needs to be changed; originally it reads:
 ```c
-!IS_TYPE_PHYSICAL(moveType)
+IS_TYPE_SPECIAL(moveType)
 ```
 We will change this to:
 ```c
