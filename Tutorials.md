@@ -50,6 +50,7 @@ Tutorials may use diff syntax to show edits:
 
 ## Features from other generations
 ### Basic
+- **[Remove the extra save confirmation](https://github.com/pret/pokeemerald/wiki/Remove-the-extra-save-confirmation)**
 - **[Allow running indoors](Allow-running-indoors)**
 - **[Increase money limit](Increase-money-limit)**
 - **[Infinite TM usage](Infinite-TM-usage)**
