@@ -61,7 +61,7 @@ The X value when printing money in shops also needs to be adjusted. Edit [src/sh
  }
 ```
 
-Finally, we need to adjust the function call in the trainer card. Edit [src/trainer_card.c](../blob/master/src/trainer_card.c):
+We need to adjust the function call in the trainer card. Edit [src/trainer_card.c](../blob/master/src/trainer_card.c):
 ```diff
  static void PrintMoneyOnCard(void)
  {
@@ -88,6 +88,19 @@ Finally, we need to adjust the function call in the trainer card. Edit [src/trai
      }
      AddTextPrinterParameterized3(1, FONT_NORMAL, xOffset, top, sTrainerCardTextColors, TEXT_SKIP_DRAW, gStringVar4);
  }
+```
+
+Finally, we need to adjust the x value in [src/item_menu.c](../blob/master/src/item_menu.c):
+
+```static void PrintItemSoldAmount(int windowId, int numSold, int moneyEarned)
+{
+    u8 numDigits = (gBagPosition.pocket == BERRIES_POCKET) ? BERRY_CAPACITY_DIGITS : BAG_ITEM_CAPACITY_DIGITS;
+    ConvertIntToDecimalStringN(gStringVar1, numSold, STR_CONV_MODE_LEADING_ZEROS, numDigits);
+    StringExpandPlaceholders(gStringVar4, gText_xVar1);
+    AddTextPrinterParameterized(windowId, FONT_NORMAL, gStringVar4, 0, 1, TEXT_SKIP_DRAW, 0);
+-   PrintMoneyAmount(windowId, 38, 1, moneyEarned, 0);
++   PrintMoneyAmount(windowId, 32, 1, moneyEarned, 0);
+}
 ```
 
 And that's it!
