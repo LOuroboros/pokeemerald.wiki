@@ -46,7 +46,7 @@ We also need to fix the printing of the money itself, as right now, it only supp
 Now that money prints properly, we need to update the places where they are used.
 
 ## 2. Fix usages of money
-The X value when printing money in shops also needs to be adjusted. Edit [src/shop.c](../blob/master/src/shop.c):
+The x value when printing money in shops also needs to be adjusted. Edit [src/shop.c](../blob/master/src/shop.c):
 ```diff
  static void BuyMenuPrintItemQuantityAndPrice(u8 taskId)
  {
