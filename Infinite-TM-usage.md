@@ -224,9 +224,8 @@ RustboroCity_CuttersHouse_Text_ExplainCut:
 	.string "chop down thin trees if the TRAINER\l"
 	.string "has earned the STONE BADGE.\p"
 -	.string "And, unlike a TM, an HM can be used\n"
--	.string "more than once.$"
 +	.string "And, like a TM, an HM can be used\n"
-+	.string "more than once.$"
+	.string "more than once.$"
 ```
 
 And that's it! TMs are now reusable just like in Gen 5!
