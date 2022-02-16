@@ -7,6 +7,7 @@ This tutorial will make all TMs infinitely reusable, unholdable by Pokemon, unse
 2. [Treat TMs as HMs in the bag](#2-treat-tms-as-hms-in-the-bag)
 3. [Don't allow TM selling and rebuying](#3-dont-allow-tm-selling-and-rebuying)
 4. [Don't replenish PP when TMs are used](#4-dont-replenish-pp-when-tms-are-used)
+5. [Correct the in-game references to the old TM behavior](#5-correct-the-in-game-references-to-the-old-tm-behavior)
 
 ## 1. Don't consume TMs on use
 Normally, the game checks if the item used was a TM or an HM, and consumes the item if it was a TM. We can just simply remove this check.
