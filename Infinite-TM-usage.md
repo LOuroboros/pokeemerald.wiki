@@ -167,7 +167,7 @@ To replicate this, open up `Task_PartyMenuReplaceMove` of [src/party_menu.c](../
 
 We remember the PP before replacing the move, and if it's lower than the new PP, we put the old PP back in the move slot.
 
-## 5. Correct the In Game references to the old TM behavior
+## 5. Correct the in-game references to the old TM behavior
 
 One more change can be made; the text in-game still references the way in which TMs used to work!
 
