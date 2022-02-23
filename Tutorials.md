@@ -112,6 +112,7 @@ Tutorials may use diff syntax to show edits:
 - **[Run Custom Scripts on Trainer Sight](Trainer-Scripts)**
 - **[Stair Warps](Stair-Warps)**
 - **[Using Affine Animations](https://www.pokecommunity.com/showthread.php?t=419851)**
+- **[Using Inja Templates](Inja-Templates)**
 
 ## External links
 - **[New Battle Transitions](https://www.pokecommunity.com/showpost.php?p=10085164&postcount=1)**
