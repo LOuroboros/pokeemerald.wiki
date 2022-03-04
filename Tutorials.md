@@ -29,6 +29,7 @@ Tutorials may use diff syntax to show edits:
 - **[Improving the WaitForVBlank function](Improving-the-WaitForVBlank-function)**
 - **[Make space for EWRAM Data for Summary screen](Make-space-for-EWRAM-Data-for-Summary-screen)**
 - **[Better Reflection System](Reflections)**
+- **[Improve the Loading of Battle Terrain](https://github.com/pret/pokeemerald/wiki/Improve-the-Loading-of-Battle-Terrain)**
 
 ## Editing content
 ### Basic
