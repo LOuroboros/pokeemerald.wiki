@@ -1,7 +1,7 @@
 WARNING: a bit of a long tutorial.
 
 When making a ROM hack, it's natural to want to add new battle terrain for battles. Emerald unfortunately handles loading these through big switch statements in functions.
-FRLG on the other hand, has a few a extra functions that handle the loading of these terrain by giving them the required battle terrain ID for example `BATTLE_TERRAIN_PLAIN`
+FRLG on the other hand, has a few extra functions that handle the loading of these terrain by giving them the required battle terrain ID for example `BATTLE_TERRAIN_PLAIN`
 at the cost of needing every single battle terrain in `sBattleTerrainTable`. These changes are done in [battle_bg.c](../blob/master/src/battle_bg.c).
 
 This will walk you through porting this behaviour over to Emerald. Firstly, we're going to look at some things from pokefirered.
@@ -70,7 +70,7 @@ static void LoadBattleTerrainEntryGfx(u16 terrain)
 // Gets the battle terrain value if conditions are met.
 // This could be a specific trainer class, battle type or wild Pokémon.
 // If no conditions are met or if the map scene isn't MAP_BATTLE_SCENE_NORMAL,
-// gets the battle terrain mapped to map scenes.
+// use the battle terrain mapped to map scenes.
 static u8 GetBattleTerrainOverride(void)
 {
     u8 battleScene;
@@ -103,7 +103,7 @@ static u8 GetBattleTerrainOverride(void)
 }
 ```
 
-We will basically taking advantage of these functions to get the battle terrain we are wanted to use. We will need to add some more BATTLE_TERRAIN_* values. In `include/constants/battle.h`,
+We will basically be taking advantage of these functions to get the battle terrain we are wanting to use. We will need to add some more BATTLE_TERRAIN_* values. In `include/constants/battle.h`,
 We should see these:
 ```c
 // Battle terrain defines for gBattleTerrain.
@@ -312,8 +312,7 @@ static const struct {
 };
 ```
 
-`GetBattleTerrainByMapScene`,`LoadBattleTerrainGfx` and `LoadBattleTerrainEntryGfx` mentioned above can be used as is. I recommend putting these below `sMapBattleSceneMapping`, but again,
-up to preference.
+`GetBattleTerrainByMapScene`,`LoadBattleTerrainGfx` and `LoadBattleTerrainEntryGfx` mentioned above can be used as is. I recommend putting these below `sMapBattleSceneMapping`, but again, up to preference.
 
 Now we need to add `GetBattleTerrainOverride` with our changes, this should look like this:
 ```c
