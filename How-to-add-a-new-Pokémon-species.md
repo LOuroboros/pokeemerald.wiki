@@ -364,28 +364,28 @@ The `_()` underscore function doesn't really exist - it's a convention borrowed 
 
 ## 3. Define its Pokédex entry
 First, we will need to add new index constants for its Pokédex entry. The index constants are divided into the Hoenn Pokédex, which contains all Pokémon native to the Hoenn region, and the national Pokédex containing all known Pokémon, which can be received after entering the hall of fame for the first time.
-Edit [include/constants/species.h](../blob/master/include/constants/species.h):
+Edit [include/constants/pokedex.h](../blob/master/include/constants/pokedex.h):
 ```diff
- // National Dex Index Defines
-
- #define NATIONAL_DEX_NONE           0
- #define NATIONAL_DEX_BULBASAUR      1
+// National Pokedex order
+enum {
+    NATIONAL_DEX_NONE,
+    // Kanto
+    NATIONAL_DEX_BULBASAUR,
  ...
- #define NATIONAL_DEX_DEOXYS         386
-+#define NATIONAL_DEX_MEWTHREE       387
+    NATIONAL_DEX_DEOXYS,
+    NATIONAL_DEX_MEWTHREE,
 
 -#define NATIONAL_DEX_COUNT          NATIONAL_DEX_DEOXYS
 +#define NATIONAL_DEX_COUNT          NATIONAL_DEX_MEWTHREE
  ...
- // Hoenn Dex Index Defines
- #define HOENN_DEX_NONE          0
- #define HOENN_DEX_TREECKO       1
+// Hoenn Pokedex order
+enum {
+    HOENN_DEX_NONE,
+    HOENN_DEX_TREECKO,
  ...
- #define HOENN_DEX_CELEBI        386
-+#define HOENN_DEX_MEWTHREE      387
- 
--#define HOENN_DEX_OLD_UNOWN_B   (HOENN_DEX_CELEBI + 1)
-+#define HOENN_DEX_OLD_UNOWN_B   (HOENN_DEX_MEWTHREE + 1)
+ #HOENN_DEX_CELEBI        
++#HOENN_DEX_MEWTHREE
+
 ```
 
 Edit [src/pokemon.c](../blob/master/src/pokemon.c):
