@@ -391,6 +391,7 @@ enum {
 ...
     HOENN_DEX_DEOXYS,
 +   HOENN_DEX_MEWTHREE,
+...
 };
 
 - #define HOENN_DEX_COUNT HOENN_DEX_DEOXYS
