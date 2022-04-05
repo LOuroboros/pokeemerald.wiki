@@ -135,6 +135,7 @@ Edit [src/pokemon.c](../blob/master/src/pokemon.c):
      [SPECIES_CHIMECHO - 1]    = ANIM_H_SLIDE_WOBBLE,
 +    [SPECIES_MEWTHREE - 1]    = ANIM_ANIM_GROW_VIBRATE,
 };
+```
 
 There are also [predifined animations](#available-back-animations) for the back sprites as well.
 Edit [src/pokemon_animation.c](../blob/master/src/pokemon_animation.c):
