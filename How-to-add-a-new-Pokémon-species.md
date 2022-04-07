@@ -133,7 +133,7 @@ Edit [src/pokemon.c](../blob/master/src/pokemon.c):
      [SPECIES_BULBASAUR - 1]   = ANIM_V_JUMPS_H_JUMPS,
      ...
      [SPECIES_CHIMECHO - 1]    = ANIM_H_SLIDE_WOBBLE,
-+    [SPECIES_MEWTHREE - 1]    = ANIM_ANIM_GROW_VIBRATE,
++    [SPECIES_MEWTHREE - 1]    = ANIM_GROW_VIBRATE,
 };
 ```
 
