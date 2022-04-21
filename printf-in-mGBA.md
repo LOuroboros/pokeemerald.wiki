@@ -6,6 +6,8 @@ This adds debug functionality to interact with the mGBA Debug Log. It will only 
 
 NOTE: Since linking libc libraries will usually bring you to library hell this printf includes a standalone version of `vsnprintf` called `mini_printf` which does not have any libc dependencies and should yield a smaller footprint. It does not support the full range of `printf` pretty formats.
 
+NOTE: You can also find the changes here: https://github.com/SBird1337/pokeemerald/tree/debug/mgba-print - You still need to make a call to `MgbaOpen` as explained in this tutorial.
+
 ## 1. Getting the printf and mgba Files
 
 Create the following files and directories:
