@@ -63,7 +63,7 @@ NOTE: `MgbaPrintEncoded` is only used to print `PokeString` formatted text (like
 
 This implementation supports 2 versions of Assertions.
 
-* `MGBA_ASSERT(expression)` will print an error to the MGBA Error log if `expression` is violated. It will then HALT the CPU!
+* `MGBA_ASSERT(expression)` will print an error to the MGBA Error log if `expression` is violated. It will then crash the game.
 * `MGBA_WARNING(expression)` will print a warning to the MGBA Warning log if `expression` is violated. It will then continue to gracefully operate the program.
 
 ## 6. Viewing the logs
