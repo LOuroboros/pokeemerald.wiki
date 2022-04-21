@@ -15,7 +15,7 @@ Create the following files and directories:
 * `include/mgba_printf/mini_printf.h`: https://gist.github.com/SBird1337/ccff38b13163f80eb05b7764f87e3b2d
 
 ## 2. Add the new files to the build.
-We need tell the linker about the new files we just added. Open `ld_script.txt`. Find the section that begins with `.text :`. At the end of this section, add the following:
+We need to tell the linker about the new files we just added. Open `ld_script.txt`. Find the section that begins with `.text :`. At the end of this section, add the following:
 ```c
 src/mgba_printf/mgba.o(.text);
 src/mgba_printf/mini_printf.o(.text);
