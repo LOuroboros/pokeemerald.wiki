@@ -1,172 +1,72 @@
-Credits to Petuh for this tutorial, and for Lunos for finding an archived version.  This feature and any updates should be directly pulled from Pyredrid's [mgba_printf](https://github.com/Pyredrid/pokeemerald/tree/mgba_printf) branch.  This tutorial is slightly out-of-date.
+Credits to SBird for this tutorial, Petuh for the original tutorial, and for Lunos for finding an archived version.
 
 TODO: rewrite to be in line with the standards of other tutorials. As of now, this is (almost) identical to Petuh's original post.
 
-This is for having an mGBA Debug printf function. Note that calling printf takes a lot of cycles and **should NOT be included in release builds**.
+This adds debug functionality to interact with the mGBA Debug Log. It will only work on mGBA, other emulators or real GBAs do not include this Hardware extension and are allowed to break! The implementation also needs a considerable amount of CPU Resources. It should be disabled on Release builds!
+
+NOTE: Since linking libc libraries will usually bring you to library hell this printf includes a standalone version of `vsnprintf` called `mini_printf` which does not have any libc dependencies and should yield a smaller footprint. It does not support the full range of `printf` pretty formats.
 
 ## 1. Getting the printf and mgba Files
-First, download [this](https://cdn.discordapp.com/attachments/744575017051881492/744961612200542288/mGBA_Debug_printf.zip). Place the .c files in `src/` and the .h files in `include/`. These files contain an implementation of printf and functions for communicating with mGBA.
+
+Create the following files and directories:
+* `src/mgba_printf/mgba.c`: https://gist.github.com/SBird1337/95d6faf92c394a3778d9e9a9fd920c45
+* `src/mgba_printf/mini_printf.c`: https://gist.github.com/SBird1337/ef5b2190b8fa9ca1e0038490697d0093
+* `include/mgba_printf/mgba.h`: https://gist.github.com/SBird1337/48e468e1c81d12e1e6f7e0443af343e2
+* `include/mgba_printf/mini_printf.h`: https://gist.github.com/SBird1337/ccff38b13163f80eb05b7764f87e3b2d
 
 ## 2. Add the new files to the build.
 We need tell the linker about the new files we just added. Open `ld_script.txt`. Find the section that begins with `.text :`. At the end of this section, add the following:
 ```c
-src/mgba.o(.text);
-src/printf.o(.text);
+src/mgba_printf/mgba.o(.text);
+src/mgba_printf/mini_printf.o(.text);
 ```
 
 Next find the section that begins with `.rodata :`. At the end of this section, add the following:
 ```c
-src/printf.o(.rodata);
+src/mgba_printf/mgba.o(.rodata);
 ```
 
 ## 3. Initialize mGBA logging
-In order to print anything to the debugger, we need to first initialize it. Open `src/main.c`. At the top, add `#include "mgba.h"`. Then edit the starting function to start mGBA logging:
+In order to print anything to the debugger, we need to first initialize it. Open `src/main.c`. At the top, add `#include "mgba_printf/mgba.h"`. Then edit the starting function to start mGBA logging:
 ```diff
- 
 void AgbMain()
 {
 ...
 
      ResetBgs();
      SetDefaultFontsPointer();
-+    mgba_open();
++    MgbaOpen();
      InitHeap(gHeap, HEAP_SIZE);
 ...
 ```
 
-## 4. Add the ability to print ASCII strings
-In order to print human-readable strings, we need to add a utility function to `gflib/string_util.h`. Open this file and add the following declaration at the end (above the `#endif`).
+## 4. Testing the code
+
+You can now print debug strings to the log using `MgbaPrintf` from anywhere inside your codebase. Just make sure to `#include "mgba_printf/mgba.h"` and e.g. call `MgbaPrintf(MGBA_LOG_INFO, "I am logging")` from anywhere inside a codefile. The library also includes a method to print `PokeString` encoded data. If you want to e.g. print the species **and** name of every wild Pokémon you encounter you can add the following lines to `src/wild_encounter.c`:
+
 ```diff
-...
-void ConvertInternationalString(u8 *s, u8 language);
-void StripExtCtrlCodes(u8 *str);
-+char *ConvertToAscii(const u8 *str);
-
-#endif // GUARD_STRING_UTIL_H
-
-```
-
-Now we need to add the implementation of `ConvertToAscii`. Open `gflib/string_util.c`. Add `#include "malloc.h"` to the top. Then, add the following C function to the end of the file:
-```c
-char *ConvertToAscii(const u8 *str)
+static void CreateWildMon(u16 species, u8 level)
 {
-    s32 i;
-    char * textBuffer = malloc(128);
-    for (i = 0; *str != EOS; i++, str++)
-    {
-        char modifiedCode = '?';
-		if (*str >= CHAR_a && *str <= CHAR_z)
-        {
-            modifiedCode = *str-(CHAR_a-'a'); // lower-case characters
-        }
-        else if (*str >= CHAR_A && *str <= CHAR_Z)
-        {
-            modifiedCode = *str-(CHAR_A-'A'); // upper-case characters
-        }
-        else if (*str >= CHAR_0 && *str <= CHAR_9)
-        {
-            modifiedCode = *str-(CHAR_0-'0'); // numbers
-        }
-        else if (*str == CHAR_SPACE)
-        {
-            modifiedCode = ' '; // space
-        }
-        else if (*str == CHAR_EXCL_MARK)
-        {
-            modifiedCode = '!'; // exclamation point
-        }
-        else if (*str == CHAR_QUESTION_MARK)
-        {
-            modifiedCode = '?'; // question mark
-        }
-        else if (*str == CHAR_PERIOD)
-        {
-            modifiedCode = '.'; // period
-        }
-        else if (*str == CHAR_DBL_QUOTE_LEFT || *str == CHAR_DBL_QUOTE_RIGHT)
-        {
-            modifiedCode = '"'; // double quote
-        }
-        else if (*str == CHAR_SGL_QUOTE_LEFT || *str == CHAR_SGL_QUOTE_RIGHT)
-        {
-            modifiedCode = '"'; // single quote
-        }
-        else if (*str == CHAR_CURRENCY)
-        {
-            modifiedCode = '$'; // currency mark (pokemonies in game, dollar sign in logs)
-        }
-        else if (*str == CHAR_COMMA)
-        {
-            modifiedCode = ','; // comma
-        }
-        else if (*str == CHAR_MULT_SIGN)
-        {
-            modifiedCode = '#'; // pound, hashtag, octothorpe, whatever
-        }
-        else if (*str == CHAR_SLASH)
-        {
-            modifiedCode = '/'; // slash
-        }
-        else if (*str == CHAR_LESS_THAN)
-        {
-            modifiedCode = '<'; // less than sign
-        }
-        else if (*str == CHAR_GREATER_THAN)
-        {
-            modifiedCode = '>'; // greater than sign
-        }
-        else if (*str == CHAR_PERCENT)
-        {
-            modifiedCode = '%'; // percentage
-        }
-        else if (*str == CHAR_LEFT_PAREN)
-        {
-            modifiedCode = '('; // opening parentheses
-        }
-        else if (*str == CHAR_RIGHT_PAREN)
-        {
-            modifiedCode = ')'; // closing parentheses
-        }
-        textBuffer[i] = modifiedCode;
-    }
-    textBuffer[i] = 0;
-    return textBuffer;
-}
-```
-
-## 5. Testing the code
-Printf is now functioning! Let's test it out. We'll add a print statement every time we encounter a wild pokemon.
-
-Open `wild_encounter.c`. You'll need to add the following include statements at the top.
-```c
-#include "printf.h"
-#include "mgba.h"
-```
-**Note that you'll have to add those includes to any file you want to call `mgba_printf` from!**
-
-Now let's edit the function that's called whenever a wild Pokémon is encountered. At the end of that function, add the `mgba_printf` call as below:
-```diff
- static void CreateWildMon(u16 species, u8 level)
- {
 ...
-+    mgba_printf(MGBA_LOG_DEBUG, "%d", species);
-     CreateMonWithNature(&gEnemyParty[0], species, level, 32, PickWildMonNature());
++   MgbaPrintf(MGBA_LOG_INFO, "%d", species); // Print the species id
++   MgbaPrintEncoded(MGBA_LOG_INFO, gSpeciesNames[species]); // Print the species name
+    CreateMonWithNature(&gEnemyParty[0], species, level, 32, PickWildMonNature());
 }
-
 ```
-This will print out the species number for the wild Pokémon about to be encountered. This is already useful, but we can do even better. Let's modify our statement to print the species name as well. We'll add two more includes to the top of the file:
+Make sure to `#include` both `"data.h"` (for `gSpeciesNames`) and `mgba_printf/mgba.h` (For the printf functions).
 
-```c
-#include "data.h"                 // for gSpeciesNames, which maps species number to species name.
-#include "../gflib/string_util.h" // for ConvertToAscii()
-```
-**Note that any time you want to call `ConvertToAscii` you'll need to `#include "../gflib/string_util.h"`!**
+NOTE: `MgbaPrintEncoded` is only used to print `PokeString` formatted text (like species names) - If you just want to print regular debug strings you can use `MgbaPrintf` as shown above.
 
-Now we'll change our `mgba_printf` call to the following:
+## 5. Assertions
 
-```c
-mgba_printf(MGBA_LOG_DEBUG, "%d %s", species, ConvertToAscii(gSpeciesNames[species]));
-```
+This implementation supports 2 versions of Assertions.
+
+* `MGBA_ASSERT(expression)` will print an error to the MGBA Error log if `expression` is violated. It will then HALT the CPU!
+* `MGBA_WARNING(expression)` will print a warning to the MGBA Warning log if `expression` is violated. It will then continue to gracefully operate the program.
 
 ## 6. Viewing the logs
-In order to view our logs, we'll need to use the [mGBA](https://mgba.io/) emulator. Open the log viewer by going to the "Tools" menu and selecting "View Logs...". Make sure the "Debug" checkbox is checked and you should see a message like this one when you encounter a wild Pokémon: `[DEBUG] GBA Debug: 286 POOCHYENA`.
+In order to view our logs, we'll need to use the [mGBA](https://mgba.io/) emulator. Open the log viewer by going to the "Tools" menu and selecting "View Logs...". Make sure the log level checkbox for your specific type of log (INFO, DEBUG, WARNING, ERROR) is checked and you should see a message like this one when you encounter a wild Pokémon:
+```
+[INFO] GBA Debug:	286
+[INFO] GBA Debug:	POOCHYENA
+```
