@@ -43,7 +43,7 @@ In `src/event_data.c`, add this at the top to the includes:
 Then, in the same file, in `GetVarPointer`, add this right before the last `else`:
 ```c
 else if (id >= 0xF000)
-  return &gAdditionalSaveData[(id - 0xF000) * 2];
+  return (u16*)&gAdditionalSaveData[(id - 0xF000) * 2];
 ```
 
 ...and in `GetFlagPointer`, again before the last `else`:
