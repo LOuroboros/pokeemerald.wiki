@@ -103,7 +103,7 @@ With 3 layers per metatile our data also grow, we need the game to handle 12 til
 With the state as is doors will break. Drawing doors also causes a call to `DrawMetatile` but the supplied array that contains the door animation tiles is too small for our new triple layer system. To mitigate this we already made an exception in `DrawMetatile` (See above) and need to change `DrawDoorMetatileAt` accordingly:
 
 ```diff
-- DrawMetatile(1, arr, offset);
+- DrawMetatile(METATILE_LAYER_TYPE_COVERED, arr, offset);
 + DrawMetatile(0xFF, arr, offset);
 ```
 
