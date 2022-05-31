@@ -32,11 +32,11 @@ In [src/fieldmap.c](https://github.com/pret/pokeemerald/blob/master/src/fieldmap
                                                                                                   \
     const struct MapLayout *mapLayout = gMapHeader.mapLayout;                                     \
                                                                                                   \
-    xprime = x - 7;                                                                               \
+    xprime = x - MAP_OFFSET;                                                                      \
     xprime += 8 * mapLayout->borderWidth;                                                         \
     xprime %= mapLayout->borderWidth;                                                             \
                                                                                                   \
-    yprime = y - 7;                                                                               \
+    yprime = y - MAP_OFFSET;                                                                      \
     yprime += 8 * mapLayout->borderHeight;                                                        \
     yprime %= mapLayout->borderHeight;                                                            \
                                                                                                   \
