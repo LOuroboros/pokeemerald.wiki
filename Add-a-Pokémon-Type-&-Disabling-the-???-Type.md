@@ -205,8 +205,8 @@ needs to be updated to reflect the additional value added to the list. Each line
 
 Next, we'll move to line 90 of "/include/battle_main.h". This line defines the number we just edited, so it needs to be updated to be the same number as well, or else the makefile won't work.
 
-```
- extern const u8 gTypeEffectiveness[339];
+```diff
++ extern const u8 gTypeEffectiveness[339];
 ```
 
 With that, a new Type has been successfully added to the game. This Type can now be added to moves and Pokémon via "/src/data/battle_moves.h" and "/src/data/pokemon/base_stats.h" as desired. For this tutorial, we'll make Treecko a Fairy/Grass-Type Pokémon, Zigzagoon a Dragon-Type Pokémon, and make Pound a Fairy move.
@@ -292,7 +292,7 @@ The first step starts in "/include/constants/pokemon.h", and there are two choic
 
 1) Removing the Type entirely, in which case **NUMBER_OF_MON_TYPES** should be reduced appropriately.
 
-```
+```diff
 // Pokemon types
 #define TYPE_NONE             255
 #define TYPE_NORMAL           0
@@ -361,7 +361,7 @@ Next, the following references can be outright deleted from the following locati
 The list starting at line 434 of "/src/battle_main.c" (can be replaced with another Type if desired)
 
 ```diff
-static const u8 sATypeMove_Table[NUMBER_OF_MON_TYPES][16] =
++static const u8 sATypeMove_Table[NUMBER_OF_MON_TYPES][16] =
 {
 ...
 -    [TYPE_MYSTERY]  = _("a ??? move"),
