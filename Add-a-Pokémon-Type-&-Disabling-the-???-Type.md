@@ -16,18 +16,21 @@ To start, place your new Type icon inside the "/graphics/types" folder. Open up 
 
 Before moving on, open the file "graphics_file_rules.mk", and scroll down to line 24, which reads:
 
-```types := normal fight flying poison ground rock bug ghost steel mystery fire water grass electric psychic ice dragon dark```
+```
+types := normal fight flying poison ground rock bug ghost steel mystery fire water grass electric psychic ice dragon dark
+```
 
 This file determines what graphics the makefile will recognise when the **make** command is run, while this line determines which Type icons are made. So we'll add our Type onto the end so the file will make a place.
 
-```types := normal fight flying poison ground rock bug ghost steel mystery fire water grass electric psychic ice dragon dark fairy```
+```diff
++ types := normal fight flying poison ground rock bug ghost steel mystery fire water grass electric psychic ice dragon dark fairy
+```
 
 # Adding a Type
 ## 1. Defining the Type
 We start in "/include/constants/pokemon.h", at the list starting on line 4. This list defines every Type in the game, so we're going to add our Type to the list (and make sure that **NUMBER_OF_MON_TYPES** is increased by the number of Types added, in this case 1). **NOTE:** If you won't be implementing the Physical/Special split code to your build, it is important to place your Type before **TYPE_MYSTERY** if that Type should be comprised of Physical moves, or after if should be Special. For this tutorial, we'll just place Fairy at the end of the list, ignoring Physical and Special status.
 
-```
-...
+```diff
 // Pokemon types
 #define TYPE_NONE             255
 #define TYPE_NORMAL           0
@@ -35,14 +38,15 @@ We start in "/include/constants/pokemon.h", at the list starting on line 4. This
 #define TYPE_FLYING           2
 ...
 #define TYPE_DARK             17
-#define TYPE_FAIRY            18
-#define NUMBER_OF_MON_TYPES   19
++#define TYPE_FAIRY            18
+-#define NUMBER_OF_MON_TYPES   18
++#define NUMBER_OF_MON_TYPES   19
 ```
 
 ## 2. Giving the Type its Properties
 We need to add our new Type to all the locations that the game accesses the Type table for, so we'll start inside "/src/battle_main.c" at the list that starts at line 435. This list shows the Type's name as it appears in-game, so we'll append our Type to the end.
 
-```
+```diff
 ...
 const u8 gTypeNames[NUMBER_OF_MON_TYPES][TYPE_NAME_LENGTH + 1] =
 {
@@ -52,12 +56,12 @@ const u8 gTypeNames[NUMBER_OF_MON_TYPES][TYPE_NAME_LENGTH + 1] =
 ...
     [TYPE_DRAGON] = _("DRAGON"),
     [TYPE_DARK] = _("DARK"),
-    [TYPE_FAIRY] = _("FAIRY"),
++    [TYPE_FAIRY] = _("FAIRY"),
 ```
 
 Next, we move to "src/pokedex.c", where we'll append our Type to the two lists that start at lines 1376 and 1411. This will allow the player to choose to sort their Pokédex by our new Type.
 
-```
+```diff
 static const struct SearchOptionText sDexSearchTypeOptions[NUMBER_OF_MON_TYPES + 1] = // + 2 for "None" and terminator, - 1 for Mystery
 {
     {gText_DexEmptyString, gText_DexSearchTypeNone},
@@ -67,7 +71,7 @@ static const struct SearchOptionText sDexSearchTypeOptions[NUMBER_OF_MON_TYPES +
 ...
     {gText_DexEmptyString, gTypeNames[TYPE_DRAGON]},
     {gText_DexEmptyString, gTypeNames[TYPE_DARK]},
-    {gText_DexEmptyString, gTypeNames[TYPE_FAIRY]},
++    {gText_DexEmptyString, gTypeNames[TYPE_FAIRY]},
     {},
 };
 ```
@@ -87,7 +91,7 @@ static const u8 sDexSearchTypeIds[NUMBER_OF_MON_TYPES] =
 ```
 
 And another addition to the list at line 1327 in "src/battle_messages.c" - **NOTE:** The number at the top of this code has increased by 1 here in comparison to the base code. This number must increase by however many lines are added.
-```
+```diff
 static const u8 sATypeMove_Table[NUMBER_OF_MON_TYPES][18] =
 {
     [TYPE_NORMAL]   = _("a NORMAL move"),
@@ -97,7 +101,7 @@ static const u8 sATypeMove_Table[NUMBER_OF_MON_TYPES][18] =
     [TYPE_ICE]      = _("an ICE move"),
     [TYPE_DRAGON]   = _("a DRAGON move"),
     [TYPE_DARK]     = _("a DARK move")
-    [TYPE_FAIRY]     = _("a FAIRY move")
++    [TYPE_FAIRY]     = _("a FAIRY move")
 };
 ```
 
@@ -105,7 +109,7 @@ static const u8 sATypeMove_Table[NUMBER_OF_MON_TYPES][18] =
 
 Finally, we'll add our type to "src/pokemon_summary_screen", so that our Type icon appears on the summary screen. These lists start from lines 750, 846, and 889.
 
-```
+```diff
 static const union AnimCmd sSpriteAnim_TypeNormal[] = {
     ANIMCMD_FRAME(TYPE_NORMAL * 8, 0, FALSE, FALSE),
     ANIMCMD_END
@@ -119,13 +123,13 @@ static const union AnimCmd sSpriteAnim_TypeDark[] = {
     ANIMCMD_FRAME(TYPE_DARK * 8, 0, FALSE, FALSE),
     ANIMCMD_END
 };
-static const union AnimCmd sSpriteAnim_TypeFairy[] = {
-    ANIMCMD_FRAME(TYPE_FAIRY * 8, 0, FALSE, FALSE),
-    ANIMCMD_END
++static const union AnimCmd sSpriteAnim_TypeFairy[] = {
++    ANIMCMD_FRAME(TYPE_FAIRY * 8, 0, FALSE, FALSE),
++    ANIMCMD_END
 };
 };
 ```
-```
+```diff
 static const union AnimCmd *const sSpriteAnimTable_MoveTypes[NUMBER_OF_MON_TYPES + CONTEST_CATEGORIES_COUNT] = {
     sSpriteAnim_TypeNormal,
     sSpriteAnim_TypeFighting,
@@ -133,12 +137,12 @@ static const union AnimCmd *const sSpriteAnimTable_MoveTypes[NUMBER_OF_MON_TYPES
 ...
     sSpriteAnim_TypeDragon,
     sSpriteAnim_TypeDark,
-    sSpriteAnim_TypeFairy,
++    sSpriteAnim_TypeFairy,
     sSpriteAnim_CategoryCool,
     sSpriteAnim_CategoryBeauty,
 ...
 ```
-```
+```diff
 static const u8 sMoveTypeToOamPaletteNum[NUMBER_OF_MON_TYPES + CONTEST_CATEGORIES_COUNT] =
 {
     [TYPE_NORMAL] = 13,
@@ -147,7 +151,7 @@ static const u8 sMoveTypeToOamPaletteNum[NUMBER_OF_MON_TYPES + CONTEST_CATEGORIE
 ...
     [TYPE_DRAGON] = 15,
     [TYPE_DARK] = 13,
-    [TYPE_FAIRY] = 14,
++    [TYPE_FAIRY] = 14,
     [NUMBER_OF_MON_TYPES + CONTEST_CATEGORY_COOL] = 13,
     [NUMBER_OF_MON_TYPES + CONTEST_CATEGORY_BEAUTY] = 14,
 ...
@@ -171,14 +175,14 @@ const u8 gTypeEffectiveness[339] =
 
 Each line is a separate Type match-up that has 3 values, written in the format "[Attacking Move Type], [Defending Pokemon Type], [Effectiveness]". So from the first line, we see that an attacking Normal move against a defending Rock Pokémon will not be effective. For our Type, we'll add that Fairy moves are Super Effective against Dragon Pokémon, which we'll append near the end of the list.
 
-```
+```diff
     TYPE_STEEL, TYPE_FIRE, TYPE_MUL_NOT_EFFECTIVE,
     TYPE_STEEL, TYPE_WATER, TYPE_MUL_NOT_EFFECTIVE,
     TYPE_STEEL, TYPE_ELECTRIC, TYPE_MUL_NOT_EFFECTIVE,
     TYPE_STEEL, TYPE_ICE, TYPE_MUL_SUPER_EFFECTIVE,
     TYPE_STEEL, TYPE_ROCK, TYPE_MUL_SUPER_EFFECTIVE,
     TYPE_STEEL, TYPE_STEEL, TYPE_MUL_NOT_EFFECTIVE,
-    TYPE_FAIRY, TYPE_DRAGON, TYPE_MUL_SUPER_EFFECTIVE,
++    TYPE_FAIRY, TYPE_DRAGON, TYPE_MUL_SUPER_EFFECTIVE,
     TYPE_FORESIGHT, TYPE_FORESIGHT, TYPE_MUL_NO_EFFECT,
     TYPE_NORMAL, TYPE_GHOST, TYPE_MUL_NO_EFFECT,
     TYPE_FIGHTING, TYPE_GHOST, TYPE_MUL_NO_EFFECT,
@@ -186,7 +190,7 @@ Each line is a separate Type match-up that has 3 values, written in the format "
 };
 ```
 
-**NOTE:** Whenever Type match-ups are edited, the number at the top of this list
+**NOTE:** Whenever Type match-ups are edited, the number at the top of this list (see below)
 
 ```
 const u8 gTypeEffectiveness[336] =
@@ -195,8 +199,8 @@ const u8 gTypeEffectiveness[336] =
 needs to be updated to reflect the additional value added to the list. Each line has 3 values, so this number in essence needs to be the number of lines in the list x 3. We've added 1 line, so we'll increase this number by 3.
 
 
-```
-const u8 gTypeEffectiveness[339] =
+```diff
++ const u8 gTypeEffectiveness[339] =
 ```
 
 Next, we'll move to line 90 of "/include/battle_main.h". This line defines the number we just edited, so it needs to be updated to be the same number as well, or else the makefile won't work.
@@ -207,12 +211,62 @@ Next, we'll move to line 90 of "/include/battle_main.h". This line defines the n
 
 With that, a new Type has been successfully added to the game. This Type can now be added to moves and Pokémon via "/src/data/battle_moves.h" and "/src/data/pokemon/base_stats.h" as desired. For this tutorial, we'll make Treecko a Fairy/Grass-Type Pokémon, Zigzagoon a Dragon-Type Pokémon, and make Pound a Fairy move.
 
+```diff
+    [SPECIES_TREECKO] =
+    {
+        .baseHP        = 40,
+        .baseAttack    = 45,
+        .baseDefense   = 35,
+        .baseSpeed     = 70,
+        .baseSpAttack  = 65,
+        .baseSpDefense = 55,
+        .type1 = TYPE_GRASS,
+-        .type2 = TYPE_GRASS,
++        .type2 = TYPE_FAIRY,
+        .catchRate = 45,
+        .expYield = 65,
+        .evYield_HP        = 0,
+        .evYield_Attack    = 0,
+        .evYield_Defense   = 0,
+        .evYield_Speed     = 1,
+        .evYield_SpAttack  = 0,
+        .evYield_SpDefense = 0,
+        .itemCommon = ITEM_NONE,
+        .itemRare   = ITEM_NONE,
+        .genderRatio = PERCENT_FEMALE(12.5),
+        .eggCycles = 20,
+        .friendship = 70,
+        .growthRate = GROWTH_MEDIUM_SLOW,
+        .eggGroup1 = EGG_GROUP_MONSTER,
+        .eggGroup2 = EGG_GROUP_DRAGON,
+        .abilities = {ABILITY_OVERGROW, ABILITY_NONE},
+        .safariZoneFleeRate = 0,
+        .bodyColor = BODY_COLOR_GREEN,
+        .noFlip = FALSE,
+    },
+```
+```diff
+    [MOVE_POUND] =
+    {
+        .effect = EFFECT_HIT,
+        .power = 40,
+-        .type = TYPE_NORMAL,
++        .type = TYPE_FAIRY,
+        .accuracy = 100,
+        .pp = 35,
+        .secondaryEffectChance = 0,
+        .target = MOVE_TARGET_SELECTED,
+        .priority = 0,
+        .flags = FLAG_MAKES_CONTACT | FLAG_PROTECT_AFFECTED | FLAG_MIRROR_MOVE_AFFECTED | FLAG_KINGS_ROCK_AFFECTED,
+    },
+```
+
 # Disabling the Mystery Type
 ## 1. Undefining the Type
-The ??? Type, references in the code as TYPE_MYSTERY, was a Pokémon Type that existed in the games up until Generation V. Disabling it in Generation III is a simple task, but how to do so is up to you.
+The ??? Type, referenced in the code as TYPE_MYSTERY, was a Pokémon Type that existed in the games up until Generation V. Disabling it in Generation III is a simple task, but how to do so is up to you.
 
 The first step starts in "/include/constants/pokemon.h", and there are two choices:
-```
+```diff
 // Pokemon types
 #define TYPE_NONE             255
 #define TYPE_NORMAL           0
@@ -224,15 +278,16 @@ The first step starts in "/include/constants/pokemon.h", and there are two choic
 #define TYPE_BUG              6
 #define TYPE_GHOST            7
 #define TYPE_STEEL            8
-#define TYPE_FIRE             9
-#define TYPE_WATER            10
-#define TYPE_GRASS            11
-#define TYPE_ELECTRIC         12
-#define TYPE_PSYCHIC          13
-#define TYPE_ICE              14
-#define TYPE_DRAGON           15
-#define TYPE_DARK             16
-#define NUMBER_OF_MON_TYPES   17
+-#define TYPE_MYSTERY          9
++#define TYPE_FIRE             9
++#define TYPE_WATER            10
++#define TYPE_GRASS            11
++#define TYPE_ELECTRIC         12
++#define TYPE_PSYCHIC          13
++#define TYPE_ICE              14
++#define TYPE_DRAGON           15
++#define TYPE_DARK             16
++#define NUMBER_OF_MON_TYPES   17
 ```
 
 1) Removing the Type entirely, in which case **NUMBER_OF_MON_TYPES** should be reduced appropriately.
@@ -249,16 +304,17 @@ The first step starts in "/include/constants/pokemon.h", and there are two choic
 #define TYPE_BUG              6
 #define TYPE_GHOST            7
 #define TYPE_STEEL            8
-#define TYPE_FIRE             9
-#define TYPE_WATER            10
-#define TYPE_GRASS            11
-#define TYPE_ELECTRIC         12
-#define TYPE_PSYCHIC          13
-#define TYPE_ICE              14
-#define TYPE_DRAGON           15
-#define TYPE_DARK             16
-#define TYPE_FAIRY            17
-#define NUMBER_OF_MON_TYPES   18
+-#define TYPE_MYSTERY          9
++#define TYPE_FIRE             9
++#define TYPE_WATER            10
++#define TYPE_GRASS            11
++#define TYPE_ELECTRIC         12
++#define TYPE_PSYCHIC          13
++#define TYPE_ICE              14
++#define TYPE_DRAGON           15
++#define TYPE_DARK             16
++#define TYPE_FAIRY            17
++#define NUMBER_OF_MON_TYPES   18
 ```
 
 Or 2) replace **TYPE_MYSTERY** with a new Type entirely and keeping **NUMBER_OF_MON_TYPES** the same, in which case this part of the tutorial can be used in tandem with the first part.
@@ -280,12 +336,13 @@ Now the game defines anything *before* **TYPE_FIRE** as Physical, and anything *
 ## 2. Removing References
 Now that we've undefined **TYPE_MYSTERY**, we just need to remove the instances where it appears in the game's code. First, we'll edit the move Curse so that it's always a Ghost-Type move, as it became from Generation V onwards.
 
-```
+```diff
     [MOVE_CURSE] =
     {
         .effect = EFFECT_CURSE,
         .power = 0,
-        .type = TYPE_GHOST,
+-        .type = TYPE_MYSTERY,
++        .type = TYPE_GHOST,
         .accuracy = 0,
         .pp = 10,
         .secondaryEffectChance = 0,
@@ -297,32 +354,32 @@ Now that we've undefined **TYPE_MYSTERY**, we just need to remove the instances 
 
 Next, the following references can be outright deleted from the following locations:
 
-```
-    [TYPE_MYSTERY] = _("???"),
+```diff
+-    [TYPE_MYSTERY] = _("???"),
 ```
 
 The list starting at line 434 of "/src/battle_main.c" (can be replaced with another Type if desired)
 
-```
+```diff
 static const u8 sATypeMove_Table[NUMBER_OF_MON_TYPES][16] =
 {
 ...
-    [TYPE_MYSTERY]  = _("a ??? move"),
+-    [TYPE_MYSTERY]  = _("a ??? move"),
 ```
 
 The list starting at line 1327 of "/src/battle_message.c" (can be replaced with another Type if desired) - **NOTE:** The number at the top has been decreased by 1 compared to the base code. This number must be decreased by 1 if you remove **TYPE_MYSTERY**, or replace it with another Type.
 
-```
-static const union AnimCmd sSpriteAnim_TypeMystery[] = {
-    ANIMCMD_FRAME(TYPE_MYSTERY * 8, 0, FALSE, FALSE),
-    ANIMCMD_END
+```diff
+-static const union AnimCmd sSpriteAnim_TypeMystery[] = {
+-    ANIMCMD_FRAME(TYPE_MYSTERY * 8, 0, FALSE, FALSE),
+-    ANIMCMD_END
 };
 ```
+```diff
+-    sSpriteAnim_TypeMystery,
 ```
-    sSpriteAnim_TypeMystery,
-```
-```
-    [TYPE_MYSTERY] = 15,
+```diff
+-    [TYPE_MYSTERY] = 15,
 ```
 
 The three lists starting at lines 750, 842, and 884 of "/src/battle_main.c" (can be replaced with another Type if desired)
@@ -337,7 +394,7 @@ The three lists starting at lines 750, 842, and 884 of "/src/battle_main.c" (can
         }
 ```
 
-And finally, two instances of this snippet of code at lines 7318 and 7345 in "/src/battle_script_commands.c"
+And lastly, two instances of this snippet of code at lines 7318 and 7345 in "/src/battle_script_commands.c". This code was used to change the Type of the move Curse depending on whether the user's Type is Ghost Pokémon, but now since Curse is always a Ghost move, it is no longer needed.
 
 ```
 static void Cmd_hiddenpowercalc(void)
