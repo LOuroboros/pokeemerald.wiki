@@ -10,6 +10,7 @@ For this tutorial, we will be adding the Fairy type from Generation VI, and for 
 * [Disabling the Mystery Type](#disabling-the-mystery-type)
   * [1. Undefining the Type](#1-undefining-the-type)
   * [2. Removing References](#2-removing-references)
+* [Conclusion](#conclusion)
 
 ## 0. Groundwork
 To start, place your new Type icon inside the "/graphics/types" folder. Open up your command terminal (what you used to [install](https://github.com/pret/pokeemerald/blob/master/INSTALL.md) your build onto your computer), and use the command **touch** followed by the exact path to that Type icon (e.g. /mnt/c/Users/[You]/Desktop/pokeemerald/graphics/types/Fairy.png). This will update the timestamp on the file, which will have the pokeemerald makefile re-implement the image into the game when the **make** command is run. You should run the **touch** command each time you make an edit to the icon, to ensure it's updated. If it isn't, run the **make clean** command.
@@ -196,14 +197,14 @@ Each line is a separate Type match-up that has 3 values, written in the format "
 const u8 gTypeEffectiveness[336] =
 ```
 
-needs to be updated to reflect the additional value added to the list. Each line has 3 values, so this number in essence needs to be the number of lines in the list x 3. We've added 1 line, so we'll increase this number by 3.
+needs to be updated to reflect the additional values added to the list. Each line has 3 values, so this number in essence needs to be the number of lines in the list x 3. We've added 1 line, so we'll increase this number by 3.
 
 
 ```diff
 + const u8 gTypeEffectiveness[339] =
 ```
 
-Next, we'll move to line 90 of "/include/battle_main.h". This line defines the number we just edited, so it needs to be updated to be the same number as well, or else the makefile won't work.
+We'll make this same change to line 90 of "/include/battle_main.h". This line defines the list we just edited in the game's code, so this number needs to be the same or else the code won't run.
 
 ```diff
 + extern const u8 gTypeEffectiveness[339];
@@ -421,3 +422,4 @@ Finally, there is one more code that relies on **TYPE_MYSTERY**, being the code 
 # Conclusion
 And that's the end of the tutorial. Now you can apply this to add whatever Types to the game you want.
 ![FairyFinish](https://user-images.githubusercontent.com/73269648/176081110-cc0d6261-7e1b-4c3f-a6f7-2924800b9d5c.png)
+(**NOTE:** As mentioned above, Zigzagoon was changed to a Dragon-Type Pokémon for demonstration purposes.)
