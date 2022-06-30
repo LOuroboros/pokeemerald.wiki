@@ -11,7 +11,7 @@ Tutorials may use diff syntax to show edits:
   - **_Advanced_**: These tutorials overhaul systems, and may require advanced knowledge.
 
 ## Index
-- **[Fixes to vanilla code](#fixes-to-vanilla)**
+- **[Fixes to vanilla code](#fixes-to-vanilla-code)**
 - **[Editing content](#editing-content)**
 - **[Removing features](#removing-content)**
 - **[Features from other generations](#features-from-other-generations)**
