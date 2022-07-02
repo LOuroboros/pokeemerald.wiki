@@ -76,7 +76,7 @@ static const struct SearchOptionText sDexSearchTypeOptions[NUMBER_OF_MON_TYPES +
     {},
 };
 ```
-```
+```diff
 static const u8 sDexSearchTypeIds[NUMBER_OF_MON_TYPES] =
 {
     TYPE_NONE,
@@ -87,7 +87,7 @@ static const u8 sDexSearchTypeIds[NUMBER_OF_MON_TYPES] =
     TYPE_ICE,
     TYPE_DRAGON,
     TYPE_DARK,
-    TYPE_FAIRY,
++    TYPE_FAIRY,
 };
 ```
 
@@ -385,6 +385,16 @@ The list starting at line 1327 of "/src/battle_message.c" (can be replaced with 
 
 The three lists starting at lines 750, 842, and 884 of "/src/battle_main.c" (can be replaced with another Type if desired)
 
+```diff
+    if (summary->isEgg)
+    {
+-        SetTypeSpritePosAndPal(TYPE_MYSTERY, 120, 48, SPRITE_ARR_ID_TYPE);
+        SetSpriteInvisibility(SPRITE_ARR_ID_TYPE + 1, TRUE);
+    }
+```
+
+Line 3786 of "src/pokemon_summary_screen.c", which prints the ??? icon from appearing on the Egg summary screen. Alternatively, you can replace **TYPE_MYSTERY** with **TYPE_NORMAL** to have Eggs be shown as Normal type.
+
 ```
         if (moveType == TYPE_MYSTERY)
         {
@@ -421,6 +431,8 @@ Finally, there is one more code that relies on **TYPE_MYSTERY**, being the code 
  
      gBattlescriptCurrInstr++;
 ```
+
+# Other
 
 # Conclusion
 And that's the end of the tutorial. Now you can apply this to add whatever Types to the game you want.
