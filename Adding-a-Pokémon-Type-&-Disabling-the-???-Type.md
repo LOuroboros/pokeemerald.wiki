@@ -410,13 +410,16 @@ static void Cmd_hiddenpowercalc(void)
 }
 ```
 
-Finally, there is one more code that relies on **TYPE_MYSTERY**, being the code that determines the base power and Type of the move Hidden Power, at line 8775 of "src/battle_script_commands.c". Hidden Power is currently programmed to never be Normal or ??? Type. To reduce the scope so that it only excludes Normal, we'll change this code to:
+Finally, there is one more code that relies on **TYPE_MYSTERY**, being the code that determines the base power and Type of the move Hidden Power, at line 8775 of "src/battle_script_commands.c". Hidden Power is currently programmed to never be Normal or ??? Type. To reduce the scope so that it only excludes Normal, we'll change this code:
 
-```
-    gBattleStruct->dynamicMoveType = ((NUMBER_OF_MON_TYPES - 2) * typeBits) / 63 + 1;
-    gBattleStruct->dynamicMoveType |= F_DYNAMIC_TYPE_1 | F_DYNAMIC_TYPE_2;
-
-    gBattlescriptCurrInstr++;
+```diff
+-    gBattleStruct->dynamicMoveType = ((NUMBER_OF_MON_TYPES - 3) * typeBits) / 63 + 1;
+-    if (gBattleStruct->dynamicMoveType >= TYPE_MYSTERY)
+-        gBattleStruct->dynamicMoveType++;
++    gBattleStruct->dynamicMoveType = ((NUMBER_OF_MON_TYPES - 2) * typeBits) / 63 + 1;
+     gBattleStruct->dynamicMoveType |= F_DYNAMIC_TYPE_1 | F_DYNAMIC_TYPE_2;
+ 
+     gBattlescriptCurrInstr++;
 ```
 
 # Conclusion
