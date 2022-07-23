@@ -81,6 +81,7 @@ Tutorials may use diff syntax to show edits:
 - **[Adding New Menu/Text Border Themes](https://github.com/pret/pokeemerald/wiki/New-Custom-Menu-Border-Themes-(Basic))**
 - **[Adding a Pokémon Type & Disabling the ??? Type](https://github.com/pret/pokeemerald/wiki/Adding-a-Pok%C3%A9mon-Type-&-Disabling-the-%3F%3F%3F-Type)**
 - **[Adding a New Trainer Class](Adding-a-New-Trainer-Class)**
+- **[Adding a New Trainer Image](Adding-a-New-Trainer-Front-Picture)**
 ### Intermediate
 - **[How to add a new ability](How-to-add-a-new-ability)**
 - **[Adding new overworlds](Adding-new-overworlds)**
