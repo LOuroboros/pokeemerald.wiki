@@ -41,6 +41,7 @@ Tutorials may use diff syntax to show edits:
 - **[FRLG/DP+ White Out Money Calculation](Better-White-Out-Money-Calculation)**
 - **[How to Create a New Regular Trainer Battle](https://github.com/pret/pokeemerald/wiki/How-to-create-a-new-regular-trainer-battle)**
 - **[Remove Warp Fadescreen with a Flag](Remove-Warp-Fadescreen)**
+- **[Useful scripting commands](Useful-Scripting-Specials)**
 ### Intermediate
 - **[Editing Battle Backgrounds](https://www.pokecommunity.com/showthread.php?t=419571)**
 
