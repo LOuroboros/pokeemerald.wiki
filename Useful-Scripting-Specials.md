@@ -2,6 +2,8 @@
 
 This page will add some new scripting commands that may be useful for developing more advanced scripts.
 
+All specials need to be added to the table in `data/specials.inc` following other special definitions
+
 ### 1. getobjectposition
 
 credits to ghoulslash
@@ -50,12 +52,39 @@ void GetObjectPosition(void)
 }
 ```
 
-3. Finally, add our new special to the specials table in `data/specials.inc`
 
-`def_special GetObjectPosition`
-
-## 2. checkobjectat
+### 2. checkobjectat
 
 credits to ghoulslash
 
 Checks in any object is at a given position
+
+1. scripting macro
+```c
+@ checks if there is any object at a given position
+.macro checkobjectat x:req, y:req
+setorcopyvar VAR_0x8005, \x
+setorcopyvar VAR_0x8006, \y
+specialvar VAR_RESULT, CheckObjectAtXY
+.endm
+```
+
+2. code
+```c
+// special to check if there is any object at a given position
+u16 CheckObjectAtXY(void)
+{
+    u16 x = gSpecialVar_0x8005 + 7;
+    u16 y = gSpecialVar_0x8006 + 7;
+    u32 i;
+    
+    for (i = 0; i < OBJECT_EVENTS_COUNT; i++)
+    {        
+        if (gObjectEvents[i].active && gObjectEvents[i].currentCoords.x == x && gObjectEvents[i].currentCoords.y == y)
+            return TRUE;
+    }
+    return FALSE;
+}
+```
+
+
