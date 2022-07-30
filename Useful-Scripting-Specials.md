@@ -86,5 +86,3 @@ u16 CheckObjectAtXY(void)
     return FALSE;
 }
 ```
-
-
