@@ -33,7 +33,7 @@ void GetObjectPosition(void)
     if (!useTemplate)
     {
         /* current position */
-        const u16 objId = GetObjectEventIdByLocalIdIncludeInactive(localId);
+        const u16 objId = GetObjectEventIdByLocalId(localId);
         const struct ObjectEvent *objEvent = &gObjectEvents[objId];
         *x = objEvent->currentCoords.x - 7; // subtract out camera size
         *y = objEvent->currentCoords.y - 7;
@@ -53,3 +53,9 @@ void GetObjectPosition(void)
 3. Finally, add our new special to the specials table in `data/specials.inc`
 
 `def_special GetObjectPosition`
+
+## 2. checkobjectat
+
+credits to ghoulslash
+
+Checks in any object is at a given position
