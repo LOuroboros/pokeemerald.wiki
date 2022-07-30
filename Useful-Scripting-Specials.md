@@ -2,7 +2,7 @@
 
 This page will add some new scripting commands that may be useful for developing more advanced scripts.
 
-### getobjectposition
+### 1. getobjectposition
 
 credits to ghoulslash
 
