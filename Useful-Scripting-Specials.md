@@ -5,9 +5,12 @@ This page will add some new scripting commands that may be useful for developing
 All specials need to be added to the table in `data/specials.inc` following other special definitions
 
 Table of Contents:
-- [Get Object Position](#1.-getobjectposition)
+- [Get An Object's Position](#getobjectposition)
+- [Check an Object at a Position](#checkobjectat)
+- [Get Seen/Caught Mon](#getseenmon-and-getcaughtmon)
+- [Set Seen/Caught Mon](#setseenmon-and-setcaughtmon)
 
-### 1. getobjectposition
+### getobjectposition
 
 credits to ghoulslash
 
@@ -56,7 +59,7 @@ void GetObjectPosition(void)
 ```
 
 
-### 2. checkobjectat
+### checkobjectat
 
 credits to ghoulslash
 
@@ -90,7 +93,7 @@ u16 CheckObjectAtXY(void)
 }
 ```
 
-### 3. getseenmon and getcaughtmon
+### getseenmon and getcaughtmon
 
 Credits to Lunos.
 
@@ -136,7 +139,7 @@ To use them, simply type either `getseenmon` or `getcaughtmon` in your script, f
 
 The result *(either `TRUE` or `FALSE`)* will be stored in `VAR_RESULT`.
 
-### 4. setseenmon and setcaughtmon
+### setseenmon and setcaughtmon
 
 Credits to Lunos.
 
