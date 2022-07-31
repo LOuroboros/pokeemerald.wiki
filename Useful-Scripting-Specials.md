@@ -4,6 +4,9 @@ This page will add some new scripting commands that may be useful for developing
 
 All specials need to be added to the table in `data/specials.inc` following other special definitions
 
+Table of Contents:
+- [Get Object Position](#1.-getobjectposition)
+
 ### 1. getobjectposition
 
 credits to ghoulslash
