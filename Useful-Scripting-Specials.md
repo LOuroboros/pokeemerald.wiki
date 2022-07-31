@@ -4,7 +4,7 @@ This page will add some new scripting commands that may be useful for developing
 
 All specials need to be added to the table in `data/specials.inc` following other special definitions
 
-Table of Contents:
+**Table of Contents:**
 - [Get An Object's Position](#getobjectposition)
 - [Check an Object at a Position](#checkobjectat)
 - [Get Seen/Caught Mon](#getseenmon-and-getcaughtmon)
