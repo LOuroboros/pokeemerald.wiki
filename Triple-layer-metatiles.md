@@ -191,7 +191,7 @@ This will handle drawing triple layers, except when the element on the mapgrid w
 static bool8 IsMetatileLayerEmpty(const u16 *src)
 {
     u32 i = 0;
-    for(i = 0; i < 4; ++i)
+    for (i = 0; i < 4; ++i)
     {
         if ((src[i] & 0x3FF) != 0)
             return FALSE;
