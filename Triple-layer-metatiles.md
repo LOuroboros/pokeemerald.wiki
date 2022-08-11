@@ -39,7 +39,7 @@ The first function we tackle is `DrawMetatile` which is responsible for renderin
 ```C
 static void DrawMetatile(s32 metatileLayerType, u16 *tiles, u16 offset)
 {
-    if(metatileLayerType == 0xFF)
+    if (metatileLayerType == 0xFF)
     {
         // A door metatile shall be drawn, we use covered behavior
         // Draw metatile's bottom layer to the bottom background layer.
@@ -147,7 +147,7 @@ This will get the size of the metatiles correct and will also update the `metati
      u16 offset2 = y * 64;
 -
 -    switch (metatileLayerType)
-+    if(metatileLayerType == 0)
++    if (metatileLayerType == 0)
      {
 -    case 0:
 -        BuyMenuDrawMapMetatileLayer(sShopData->tilemapBuffers[3], offset1, offset2, src);
@@ -166,17 +166,17 @@ This will get the size of the metatiles correct and will also update the `metati
 +    }
 +    else
 +    {
-+        if(IsMetatileLayerEmpty(src))
++        if (IsMetatileLayerEmpty(src))
 +        {
 +            BuyMenuDrawMapMetatileLayer(sShopData->tilemapBuffers[2], offset1, offset2, src + 4);
 +            BuyMenuDrawMapMetatileLayer(sShopData->tilemapBuffers[3], offset1, offset2, src + 8);
 +        }
-+        else if(IsMetatileLayerEmpty(src + 4))
++        else if (IsMetatileLayerEmpty(src + 4))
 +        {
 +            BuyMenuDrawMapMetatileLayer(sShopData->tilemapBuffers[2], offset1, offset2, src);
 +            BuyMenuDrawMapMetatileLayer(sShopData->tilemapBuffers[3], offset1, offset2, src + 8);
 +        }
-+        else if(IsMetatileLayerEmpty(src + 8))
++        else if (IsMetatileLayerEmpty(src + 8))
 +        {
 +            BuyMenuDrawMapMetatileLayer(sShopData->tilemapBuffers[2], offset1, offset2, src);
 +            BuyMenuDrawMapMetatileLayer(sShopData->tilemapBuffers[3], offset1, offset2, src + 4);
@@ -193,7 +193,7 @@ static bool8 IsMetatileLayerEmpty(const u16 *src)
     u32 i = 0;
     for(i = 0; i < 4; ++i)
     {
-        if((src[i] & 0x3FF) != 0)
+        if ((src[i] & 0x3FF) != 0)
             return FALSE;
     }
     return TRUE;
