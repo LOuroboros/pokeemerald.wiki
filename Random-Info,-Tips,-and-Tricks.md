@@ -45,7 +45,8 @@ Every map has a scripting header, which can contain a number of scripts that can
 - The various types of map scripts are documented in [constants/map_scripts.h](../blob/master/include/constants/map_scripts.h).
 - It's most common to do metatile changes to the map during `ON_LOAD` or rarely `ON_RESUME`, as the tiles haven't yet been drawn when these scripts are called. Other times you will likely need to make the special script call to `DrawWholeMapView` in order to redraw the map.
 - The `ON_RETURN_TO_FIELD` script is used to set up transient field effects which are not part of the tilemap or object list, such as the rotation gates in Fortree Gym.
-- Every script on a map header (except the ones in `FRAME_TABLE`) is run in the "immediate script context", which is to say it is run like a function call, and the game won't continue as long as the script is running. This means if you call any of the wait* functions in these scripts, you will just hardlock the game. If you want a cutscene to run upon map load, you need to put the script in the map's `FRAME_TABLE`.
+- Every script on a map header (except the ones in `FRAME_TABLE`) is run in the "immediate script context", which is to say it is run like a function call, and the game won't continue as long as the script is running. This means if you call any of the `wait*` script commands in these scripts, you will just hardlock the game, as nothing else is running until your script finishes, and your script is waiting. 
+    - If you want a cutscene to run upon map load, you need to put the script in the map's `FRAME_TABLE`. It will then run at the first possible opportunity, just before control would be given back to the player.
 
 ## Video
 ### VRAM
