@@ -10,6 +10,7 @@ All specials need to be added to the table in `data/specials.inc` following othe
 - [Get Seen/Caught Mon](#getseenmon-and-getcaughtmon)
 - [Set Seen/Caught Mon](#setseenmon-and-setcaughtmon)
 - [Set Mon Ball](#setmonball)
+- [Check For Species](#checkforspecies)
 
 ### getobjectposition
 
@@ -212,3 +213,68 @@ void SetMonBall(void)
 ```
 
 To use it, simply type `setmonball` in your script followed by the desired Poké Ball Item ID. For example, `setmonball ITEM_PREMIER_BALL`.
+
+### checkforspecies
+
+Credits to Lunos.
+
+This command will let you check if the Player has a specific species in their party, either silently or through the usage of the `special ChoosePartyMon`.
+
+1. First, our scripting macro:
+
+```c
+    OPEN_PARTY_SCREEN = FALSE
+    NO_PARTY_SCREEN = TRUE
+
+    @ Check if the Player has \speciesId in their party.
+    .macro checkforspecies speciesId:req, silent:req, script:req
+    .if \silent == OPEN_PARTY_SCREEN
+        special ChoosePartyMon
+        waitstate
+        specialvar VAR_RESULT, ScriptGetPartyMonSpecies
+        goto_if_eq VAR_RESULT, \speciesId, \script
+    .else
+        setvar VAR_TEMP_1, \speciesId
+        specialvar VAR_RESULT, CheckPartyForMon
+        goto_if_eq VAR_RESULT, TRUE, \script
+    .endif
+    .endm
+```
+
+2. Next, a special function that will allow us to silently check the entire party for our species, in case we want to do that.
+
+```c
+bool8 CheckPartyForMon(void)
+{
+    int i;
+    for (i = 0; i < CalculatePlayerPartyCount(); i++)
+    {
+        if (GetMonData(&gPlayerParty[i], MON_DATA_SPECIES) == VarGet(VAR_TEMP_1))
+            return TRUE;
+    }
+    return FALSE;
+}
+```
+
+Using this macro is very easy, you just need to call it in a script and provide a [species constant](https://github.com/pret/pokeemerald/blob/master/include/constants/species.h), a mode *(silent or not)* and a script to jump to if it turns out that the Player does have the specified species. If they don't, the script you used this macro in will keep running like normal.
+
+Here's a quick example of its usage:
+
+```
+Route101_EventScript_RouteSign::
+    checkforspecies SPECIES_TORCHIC, NO_PARTY_SCREEN, Route101_EventScript_RouteSign_HasTorchic
+    msgbox Route101_EventScript_Text_NoTorchic, MSGBOX_DEFAULT
+    release
+    end
+
+Route101_EventScript_RouteSign_HasTorchic::
+    msgbox Route101_EventScript_Text_HasTorchic, MSGBOX_DEFAULT
+    release
+    end
+
+Route101_EventScript_Text_NoTorchic:
+    .string "You don't have a TORCHIC.$"
+
+Route101_EventScript_Text_HasTorchic:
+    .string "You have a TORCHIC!$"
+```
