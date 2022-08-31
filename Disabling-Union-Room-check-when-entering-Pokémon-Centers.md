@@ -15,17 +15,15 @@ After that, go to [data/scripts/pkmn_center_nurse.inc](../../blob/master/data/sc
 
 ```diff
 EventScript_PkmnCenterNurse_HealPkmn::
-    incrementgamestat GAME_STAT_USED_POKECENTER
-    compare VAR_0x8004, 0
-    call_if_eq EventScript_PkmnCenterNurse_IllTakeYourPkmn
-    compare VAR_0x8004, 1
-    call_if_eq EventScript_PkmnCenterNurse_IllTakeYourPkmn2
-    waitmessage
-    call EventScript_PkmnCenterNurse_TakeAndHealPkmn
-    goto_if_unset FLAG_POKERUS_EXPLAINED, EventScript_PkmnCenterNurse_CheckPokerus
+	incrementgamestat GAME_STAT_USED_POKECENTER
+	call_if_eq VAR_0x8004, 0, EventScript_PkmnCenterNurse_IllTakeYourPkmn
+	call_if_eq VAR_0x8004, 1, EventScript_PkmnCenterNurse_IllTakeYourPkmn2
+	waitmessage
+	call EventScript_PkmnCenterNurse_TakeAndHealPkmn
+	goto_if_unset FLAG_POKERUS_EXPLAINED, EventScript_PkmnCenterNurse_CheckPokerus
 -   goto EventScript_PkmnCenterNurse_CheckTrainerHillAndUnionRoom
 +   goto EventScript_PkmnCenterNurse_ReturnPkmn
-    end
+	end
 ```
 ```diff
 EventScript_PkmnCenterNurse_CheckPokerus::
