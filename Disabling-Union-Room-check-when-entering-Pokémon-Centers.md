@@ -45,5 +45,7 @@ EventScript_PkmnCenterNurse_CheckPokerus::
 	end
 ```
 
+Naturally, the `end` is not required in this instance either, since you know that you'll end up jumping to one out of two scripts no matter what, but it's still good practice to include it.
+
 And that's it!
 
