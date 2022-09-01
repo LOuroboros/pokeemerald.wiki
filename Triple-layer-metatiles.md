@@ -103,8 +103,8 @@ With 3 layers per metatile our data also grow, we need the game to handle 12 til
 With the state as is doors will break. Drawing doors also causes a call to `DrawMetatile` but the supplied array that contains the door animation tiles is too small for our new triple layer system. To mitigate this we already made an exception in `DrawMetatile` (See above) and need to change `DrawDoorMetatileAt` accordingly:
 
 ```diff
-- DrawMetatile(METATILE_LAYER_TYPE_COVERED, arr, offset);
-+ DrawMetatile(0xFF, arr, offset);
+- DrawMetatile(METATILE_LAYER_TYPE_COVERED, tiles, offset);
++ DrawMetatile(0xFF, tiles, offset);
 ```
 
 This causes the game to use the normal rendering behavior when using handling door animations.
@@ -149,16 +149,16 @@ This will get the size of the metatiles correct and will also update the `metati
 -    switch (metatileLayerType)
 +    if (metatileLayerType == 0)
      {
--    case 0:
+-    case METATILE_LAYER_TYPE_NORMAL:
 -        BuyMenuDrawMapMetatileLayer(sShopData->tilemapBuffers[3], offset1, offset2, src);
 -        BuyMenuDrawMapMetatileLayer(sShopData->tilemapBuffers[1], offset1, offset2, src + 4);
 -        break;
--    case 1:
+-    case METATILE_LAYER_TYPE_COVERED:
 -        BuyMenuDrawMapMetatileLayer(sShopData->tilemapBuffers[2], offset1, offset2, src);
 +        BuyMenuDrawMapMetatileLayer(sShopData->tilemapBuffers[2], offset1, offset2, src + 0);
          BuyMenuDrawMapMetatileLayer(sShopData->tilemapBuffers[3], offset1, offset2, src + 4);
 -        break;
--    case 2:
+-    case METATILE_LAYER_TYPE_SPLIT:
 -        BuyMenuDrawMapMetatileLayer(sShopData->tilemapBuffers[2], offset1, offset2, src);
 -        BuyMenuDrawMapMetatileLayer(sShopData->tilemapBuffers[1], offset1, offset2, src + 4);
 -        break;
