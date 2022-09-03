@@ -22,7 +22,7 @@ Tutorials may use diff syntax to show edits:
 
 ## How the Game Works
 These documents are an overview as to how various systems in the game work.
-- **[The Game Loop](Overview:-The-Game-Loop)** - Covers the main game loop, main callbacks, sprite callbacks, and tasks.
+- **[The Game Loop](Overview%3A-The-Game-Loop)** - Covers the main game loop, main callbacks, sprite callbacks, and tasks.
 - (TODO)
 
 ## Fixes to vanilla code
