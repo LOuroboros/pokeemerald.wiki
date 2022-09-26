@@ -99,6 +99,7 @@ These documents are an overview as to how various systems in the game work.
 
 ## Miscellaneous
 ### Basic
+- **[Debugging using printf](Debugging-using-printf)**
 - **[Version Identification](https://github.com/pret/pokeemerald/wiki/Adding-Support-for-Connectivity-with-Other-Hacks-Whilst-Maintaining-Connectivity-with-Vanilla)**
 - **[Speedy Pokecenter Healing](https://github.com/pret/pokeemerald/wiki/Speedy-Nurse-Joy)**
 - **[Battle music changes depending on the map the player is in](https://github.com/pret/pokeemerald/wiki/Map-Based-Trainer-Battle-Music)**
@@ -115,7 +116,6 @@ These documents are an overview as to how various systems in the game work.
 - **[Uniquely Shuffle Arrays](Uniquely-Shuffle-Array)**
 - **[Trigger Map Scripts By Flag](Trigger-Map-Scripts-By-Flag)**
 ### Intermediate
-- **[printf in mGBA](printf-in-mGBA)**
 - **[Implementing the “textcolor” script command from FRLG and give object events their own text colour](https://github.com/pret/pokeemerald/wiki/Implementing-the-“textcolor”-script-command-from-FRLG-and-give-object-events-their-own-text-colour)**
 - **[Implementing ipatix's High Quality Audio Mixer](Implementing-ipatix's-High-Quality-Audio-Mixer)**
 ### Advanced
