@@ -99,6 +99,7 @@ These documents are an overview as to how various systems in the game work.
 
 ## Miscellaneous
 ### Basic
+- **[Set Up Item Balls on a Map Without Needing New Scripts](https://github.com/pret/pokeemerald/wiki/Set-Up-Item-Balls-on-a-Map-Without-Needing-New-Scripts)**
 - **[Debugging using printf](Debugging-using-printf)**
 - **[Version Identification](https://github.com/pret/pokeemerald/wiki/Adding-Support-for-Connectivity-with-Other-Hacks-Whilst-Maintaining-Connectivity-with-Vanilla)**
 - **[Speedy Pokecenter Healing](https://github.com/pret/pokeemerald/wiki/Speedy-Nurse-Joy)**
