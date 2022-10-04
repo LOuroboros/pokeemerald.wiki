@@ -15,6 +15,7 @@ Please visit each page, wiki, post, etc. to see information on how to credit eac
 - [free_saveblock](#free_saveblock)
 - [dexnav](#dexnav)
 - [dynamic-ow-pals](#dynamic-ow-pals)
+- [Day Night Systems](#Day-Night-Systems)
 
 ## How to apply a feature branch
 
@@ -145,3 +146,19 @@ Maintainers: ExpoSeed
 Adds a system to load and unload overworld palettes based on what is on screen, instead of keeping all overworld palettes loaded at once. This enables you to be much more flexible about overworld palettes.
 
 Credits: Slawter666, Xhyzi, ShantyTown, ExpoSeed, UltimaSoul, ShinyDragonHunter
+
+## Day Night Systems
+Multiple people have implemented day night systems, and with various levels of fidelity and complexity.
+
+### [Sierraffinity's DNS](https://github.com/Sierraffinity/pokeemerald/tree/daynight)
+(TODO: Add gif of player character waiting for nightfall in Rustboro)  
+Originally implemented for Crystal Dust, this system features hourly lighting changes (similar to Crystal), expanded encounter tables for nighttime encounters, and per-tileset palette overrides for window lighting. It only affects the overworld.
+
+### [Samu/Xhyzi's DNS](https://github.com/Xhyzi/pokeemerald/tree/day-and-night)
+(TODO: Add gif of player character waiting for nightfall in Rustboro)  
+This system features gradual fading between times of day, high customizability, and good documentation. It is the simplest to use, able to just be dropped in with minimal code changes. However it only does tinting changes, no changes to the encounter system, and the final effect may not be as high fidelity as the other implementations. Affects both overworld and battle.
+
+### [Merrp's DNS](https://github.com/aarant/pokeemerald/tree/lighting)
+(TODO: Add gif of player character waiting for nightfall in Rustboro)  
+This system is the highest fidelity of these three, with semi-transparent shadows under every overworld object, inter-frame blending for glowing light effects, and per-color overriding for window lights. However, it is also the most complex system, and is still in active development.  
+Note: ***THIS IS NOT A CLEAN FEATURE BRANCH*** which includes *only* the Day-Night system like the other two; this branch also includes HGSS-style pokemon followers and a dynamic overworld palette system, among many other minor changes and tweaks to hundreds of source files. Merge at your own risk.
