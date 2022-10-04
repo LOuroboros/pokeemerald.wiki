@@ -4,10 +4,7 @@ Please visit each page, wiki, post, etc. to see information on how to credit eac
 
 ## Table of Contents
 - [How to apply a feature branch](#how-to-apply-a-feature-branch)
-- [battle_engine](#battle_engine)
-- [pokemon_expansion](#pokemon_expansion)
-- [item_expansion](#item_expansion)
-- [pokeemerald Expansion master](#pokeemerald-Expansion-master)
+- [pokeemerald Expansion](#pokeemerald-Expansion)
 - [follow_me](#follow_me)
 - [sideways_stairs](#sideways_stairs)
 - [BetterBag](#BetterBag)
@@ -25,66 +22,38 @@ Please visit each page, wiki, post, etc. to see information on how to credit eac
 
 2. Pull the specific branch you want: `git pull <remote name you gave earlier> <branch_name>`
 
-## [battle_engine](https://github.com/rh-hideout/pokeemerald-expansion/tree/battle_engine)
-
+## [pokeemerald Expansion](https://github.com/rh-hideout/pokeemerald-expansion)
 Maintainers: ROM Hacking Hideout
+
+More of a hack base than a "feature branch". The Expansion overhauls and expands pokeemerald with many modern features, including:
 
 ![](https://i.imgur.com/U9tD5cj.png) ![](https://i.imgur.com/E5X0m2E.png) ![](https://i.imgur.com/PTgAJ8C.png) ![](https://i.imgur.com/guBzZoX.png) ![](https://i.imgur.com/Yj155aM.png) ![](https://i.imgur.com/CcKcIV8.png) ![](https://i.imgur.com/kP9wl66.png) ![](https://i.imgur.com/eazR0zb.png)
-
-An overhaul and upgrade of pokeemerald's battle engine with newer gen features and mechanics, such as:
-- Physical/Special Split
-- New and Updated Move Effects, Abilities and Item Effects
-- Fairy Type
-- Mega Evolution
-- Double Wild Battles
-- Smarter AI
-- Ability pop-up messages
-- A wealth of configuration options
-- Mid-battle trainer messages
-- Custom multi-battles
-- And more!
-
-For more information see [pokeemerald Expansion's wiki](https://github.com/rh-hideout/pokeemerald-expansion/wiki).
-
-## [pokemon_expansion](https://github.com/rh-hideout/pokeemerald-expansion/tree/pokemon_expansion)
-
-Maintainers: ROM Hacking Hideout
+- An overhaul and upgrade of pokeemerald's battle engine with newer gen features and mechanics, such as:
+    - Physical/Special Split
+    - New and Updated Move Effects, Abilities and Item Effects
+    - Fairy Type, Mega Evolution
+    - Double Wild Battles, Custom multi-battles, Smarter AI
+    - Ability pop-up messages
+    - Mid-battle trainer messages
+    - And more!
 
 ![](https://i.imgur.com/zPNDXqh.png) ![](https://i.imgur.com/cGJIMIJ.png) ![](https://i.imgur.com/0AoERyV.png) ![](https://i.imgur.com/fBd3jik.png) ![](https://i.imgur.com/vsj3XOT.png) ![](https://i.imgur.com/zcZXuhi.gif)
-
-Pokemon from future games backported to pokeemerald. Features include:
-- Most Pokemon have two frames of animation
-- 6 colors in icon palettes instead of 3
-- Base stats and evolution data, including new evolution methods
-- Hidden abilities
-- Updated Pokedex and entries
-- Cries for Pokemon
-- Gen 7 movesets
-- TM/HM and Move Tutor compatibility
-- Some Forms
-- Configuration options
-
-For more information see [pokeemerald Expansion's wiki](https://github.com/rh-hideout/pokeemerald-expansion/wiki).
-
-## [item_expansion](https://github.com/rh-hideout/pokeemerald-expansion/tree/item_expansion)
-Maintainers: ROM Hacking Hideout
+- Pokemon from future games backported to pokeemerald. 
+    - Most Pokemon have two frames of animation
+    - 6 colors in icon palettes instead of 3
+    - Base stats, forms, and evolution data, including new evolution methods
+    - Hidden abilities
+    - Updated Pokedex, entries, Cries for Pokemon
+    - TM/HM and Move Tutor compatibility
 
 ![](https://i.imgur.com/sxNXtgR.png) ![](https://i.imgur.com/NlIZoDe.png) ![](https://i.imgur.com/8sfldUl.png) ![](https://i.imgur.com/Cwf0Qpq.png) ![](https://i.imgur.com/wGOIfyG.png) ![](https://i.imgur.com/2FMsjNc.png) ![](https://i.imgur.com/mdGJoH9.png) ![](https://i.imgur.com/IR2ylIo.png)
+- Most items from future games backported to pokeemerald.
+    - All new berries
+    - All new Poke Balls, including throw animations, descriptions, pics, catch rates, etc.
+    - Evolution stones and Gen 7 potions
+- Many many many Configuration options for all of the above
 
-Items from future games backported to pokeemerald. Features include:
-- Most items from future games
-- All new berries
-- All new Poke Balls, including throw animations, descriptions, pics, catch rates, etc.
-- Battle item data (their effect is implemented in battle_engine)
-- Evolution stones and Gen 7 potions
-- Configuration options
-
-For more information see [pokeemerald Expansion's wiki](https://github.com/rh-hideout/pokeemerald-expansion/wiki).
-
-## [pokeemerald Expansion master](https://github.com/rh-hideout/pokeemerald-expansion/tree/master)
-Maintainers: ROM Hacking Hideout
-
-Combines `battle_engine`, `pokemon_expansion`, and `item_expansion` into a single convenient branch, reducing the amount of character building merge conflicts you have to deal with.
+Note: previously had three separate branches (`battle_engine`, `pokemon_expansion`, and `item_expansion`), but recently shifted to working only on the combined master branch and implemented a semvar versioning scheme.
 
 For more information see [pokeemerald Expansion's wiki](https://github.com/rh-hideout/pokeemerald-expansion/wiki).
 
