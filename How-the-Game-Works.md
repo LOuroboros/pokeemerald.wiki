@@ -2,4 +2,6 @@ What follows is a series of articles talking about how parts of the vanilla Poke
 
 ## Overview:
 - **[The Game Loop](Overview%3A-The-Game-Loop)** - Introduction to the main game loop, main callbacks, sprite callbacks, and tasks.
+- **[The Task System](Overview%3A-The-Task-System)** - More in depth about tasks and how they're used.
+- (TODO)
 
