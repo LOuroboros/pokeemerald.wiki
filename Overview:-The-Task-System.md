@@ -46,7 +46,7 @@ static void Task_ExampleTask(u8 taskId)
     
     // Or you can make a pointer to the task data
     s16 *data = gTasks[taskId].data;
-    sState = 0; // This is actually using the pointer: data[1] = 0;
+    tState = 0; // This is actually using the pointer: data[1] = 0;
 }
 
 #undef tState
