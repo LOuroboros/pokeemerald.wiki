@@ -19,15 +19,15 @@ for (;;)
     ReadKeys();
 
     if (gSoftResetDisabled == FALSE
-     && (gMain.heldKeysRaw & A_BUTTON)
-     && (gMain.heldKeysRaw & B_START_SELECT) == B_START_SELECT)
+     && JOY_HELD_RAW(A_BUTTON)
+     && JOY_HELD_RAW(B_START_SELECT) == B_START_SELECT)
     {
         rfu_REQ_stopMode();
         rfu_waitREQComplete();
         DoSoftReset();
     }
 
-    if (sub_8087634() == 1)
+    if (Overworld_SendKeysToLinkIsRunning() == TRUE)
     {
         gLinkTransferringData = TRUE;
         UpdateLinkAndCallCallbacks();
@@ -38,7 +38,7 @@ for (;;)
         gLinkTransferringData = FALSE;
         UpdateLinkAndCallCallbacks();
 
-        if (sub_80875C8() == 1)
+        if (Overworld_RecvKeysFromLinkIsRunning() == TRUE)
         {
             gMain.newKeys = 0;
             ClearSpriteCopyRequests();
@@ -53,7 +53,7 @@ for (;;)
     WaitForVBlank();
 }
 ```
-Some of these functions are undocumented, but they are link-related.  Ignoring those, it boils down to this high-level flow.
+Ignoring link-related functions, it boils down to this high-level flow.
 ```c
 while (1)
 {
