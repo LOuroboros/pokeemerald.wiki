@@ -80,7 +80,7 @@ gTasks[gTasks[taskId].tTaskId_ShowMons].tState = 1; // Set one of the data field
 gTasks[gTasks[taskId].tTaskId_ShowMons].tMainTaskId = taskId; // Assign a "pointer" back to our task, so it can access our fields
 ```
 
-Finally, once a task has completed, it can delete itself with `DeleteTask`:
+Finally, once a task has completed, it can delete itself with `DestroyTask`:
 
 ```c
 DestroyTask(taskId);
