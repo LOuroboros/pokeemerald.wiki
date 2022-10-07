@@ -11,7 +11,6 @@ Tutorials may use diff syntax to show edits:
   - **_Advanced_**: These tutorials overhaul systems, and may require advanced knowledge.
 
 ## Index
-- **[How the Game Works](#how-the-game-works)**
 - **[Fixes to vanilla code](#fixes-to-vanilla-code)**
 - **[Editing content](#editing-content)**
 - **[Removing features](#removing-content)**
@@ -19,11 +18,6 @@ Tutorials may use diff syntax to show edits:
 - **[Adding new content](#adding-new-content)**
 - **[Miscellaneous](#miscellaneous)**
 - **[External links](#external-links)**
-
-## How the Game Works
-These documents are an overview as to how various systems in the game work.
-- **[The Game Loop](Overview%3A-The-Game-Loop)** - Covers the main game loop, main callbacks, sprite callbacks, and tasks.
-- (TODO)
 
 ## Fixes to vanilla code
 - **[Surf Dismount Ground Effects](Surfing-Dismount-Ground-Effects)**
