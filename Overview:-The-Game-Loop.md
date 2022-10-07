@@ -1,11 +1,4 @@
-(Originally by huderlem)  
-This document is part 1 of a series.  It is not meant to be a guide for how to program the Game Boy Advance.  Rather, it assumes you have programming knowledge, and tries to provide light on some areas of the Gen 3 game engine.  I recommend Tonc for a whirlwind tour of general GBA programming.
-https://www.coranac.com/tonc/text/toc.htm
-
-Topics Include:
-* Main Game Loop
-  * Callbacks
-  * VBlank Interrupt
+(Article originally by huderlem)
 
 ## Main Game Loop
 Many games have what is called a "game loop", which is the main control flow for updating the game's state.  It looks something like this at a high level:
