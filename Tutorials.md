@@ -96,7 +96,6 @@ Title | <span title='⭐: Simply removing and adding particular lines OR pulling
 📄 [Fix Snow Weather](https://github.com/pret/pokeemerald/wiki/Fix-Snow-Weather) | ⭐ |   | 🐛 |   |   |   | 🌎 | 🎨 |   |  
 📄 [Keep the Camera from Making Waves](https://github.com/pret/pokeemerald/wiki/Keep-the-Camera-from-Making-Waves) | ⭐ |   | 🐛 |   |   |   | 🌎 | 🎨 |   |  
 📄 [Better Reflection System](https://github.com/pret/pokeemerald/wiki/Reflections) | ⭐ |   | 🐛 |   |   |   | 🌎 | 🎨 |   |  
-📙 [[Pokefirered] Snow Weather fix ported](https://www.pokecommunity.com/showpost.php?p=10320869) | ⭐ |   | 🐛 |   |   |   | 🌎 | 🎨 |   |  
 📙 [Force load offscreen object events with a flag](https://www.pokecommunity.com/showpost.php?p=10410338) | ⭐ |   | 🐛 |   |   |   | 🌎 | 🎨 |   |  
 📙 [Fix critical bug with wild land Pokemon encounter ratio](https://www.pokecommunity.com/showpost.php?p=10376011) | ⭐ |   | 🐛 |   |   |   | 🌎 |   | ⚔ |  
 📙 [Restoring the Shred Split Battle Transition](https://www.pokecommunity.com/showpost.php?p=10449556) | ⭐ |   | 🐛 |   |   |   |   | 🎨 | ⚔ |  
@@ -122,16 +121,13 @@ Title | <span title='⭐: Simply removing and adding particular lines OR pulling
 📙 [Make reusable TMs unsellable](https://www.pokecommunity.com/showpost.php?p=10209376) | ⭐ | 5 |   | 📋 | 🎒 |   |   |   | ⚔ |  
 📄 [Repeated Medicine Use](https://github.com/pret/pokeemerald/wiki/Repeated-Field-Medicine-Use) | ⭐⭐ | 7 |   | 📋 | 🎒 |   |   |   | ⚔ |  
 📙 [Nature Mints](https://www.pokecommunity.com/showpost.php?p=10245635&postcount=191) | ⭐ | 8 |   | 📋 | 🎒 |   |   |   | ⚔ |  
-📙 [[Pokéfirered] Remove FRLG item use animation screen](https://www.pokecommunity.com/showpost.php?p=10335920) | ⭐ | 1 |   | 📋 | 🎒 |   |   |   |   |  
 📄 [Remove the extra save confirmation](https://github.com/pret/pokeemerald/wiki/Remove-the-extra-save-confirmation) | ⭐ | 5 |   | 📋 | 🎒 |   |   |   |   |  
 📙 [Shops with Single Items to Buy](https://www.pokecommunity.com/showpost.php?p=10133566&postcount=55) | ⭐⭐ | 5 |   | 📋 | 🎒 |   |   |   |   |  
 📙 [Move Item](https://www.pokecommunity.com/showpost.php?p=10120157) | ⭐ | 7 |   | 📋 | 🎒 |   |   |   |   |  
 📙 [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(Alternate Method)](https://www.pokecommunity.com/showpost.php?p=10517557) | ⭐ | 7 |   | 📋 | 🎒 |   |   |   |   |  
 📙 [Bag Sorting](https://www.pokecommunity.com/showpost.php?p=10167488&postcount=84) | ⭐ |   |   | 📋 | 🎒 |   |   |   |   |  
-📙 [[Pokefirered] Bag Sort Ported](https://www.pokecommunity.com/showpost.php?p=10320837) | ⭐ |   |   | 📋 | 🎒 |   |   |   |   |  
 📙 [Special that lets the Player choose an item from the bag](https://www.pokecommunity.com/showpost.php?p=10463639) | ⭐ |   |   | 📋 | 🎒 |   |   |   |   |  
 📙 [Coin Pokémarts](https://www.pokecommunity.com/showpost.php?p=10196356&postcount=139) | ⭐⭐ |   |   | 📋 | 🎒 |   |   |   |   |  
-📙 [[pokefirered] Skip Controls Intro, First Battle Tutorial, Viridian Old Man, Flashbacks](https://www.pokecommunity.com/showpost.php?p=10320876) | ⭐ |   |   | 📋 |   | 📝 | 🌎 |   | ⚔ |  
 📙 [Increase Text Speed Beyond Fast](https://www.pokecommunity.com/showpost.php?p=10400198) | ⭐ |   |   | 📋 |   | 📝 |   | 🎨 |   |  
 📙 [Use Fly/Flash from party menu if Pokémon is compatible](https://www.pokecommunity.com/showpost.php?p=10420068) | ⭐ |   |   | 📋 |   | 📝 |   |   |   |  
 📙 [Allow specifying multi-choice options in scripts](https://www.pokecommunity.com/showpost.php?p=10158928) | ⭐⭐ |   |   | 📋 |   | 📝 |   |   |   |  
@@ -146,16 +142,13 @@ Title | <span title='⭐: Simply removing and adding particular lines OR pulling
 📙 [Scrolling Multichoice Boxes for Scripts CHECK UPDATE](https://www.pokecommunity.com/showpost.php?p=9988938&postcount=12) | ⭐⭐⭐ |   |   | 📋 |   |   | 🌎 |   |   |  
 📙 [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(Alternate Method)](https://www.pokecommunity.com/showpost.php?p=10172069&postcount=95) | ⭐⭐⭐ |   |   | 📋 |   |   | 🌎 |   |   |  
 📙 [Disable Pokémon Animations](https://www.pokecommunity.com/showpost.php?p=10239948&postcount=189) | ⭐ | 4 |   | 📋 |   |   |   | 🎨 | ⚔ |  
-📙 [[Pokefirered] Nature Coloured Stats](https://www.pokecommunity.com/showpost.php?p=10529826) | ⭐ | 4 |   | 📋 |   |   |   | 🎨 | ⚔ |  
 📄 [Spinda Second Frame Spot Addition](https://github.com/pret/pokeemerald/wiki/Spinda-Second-Frame-Spot-Addition) | ⭐⭐ | 4 |   | 📋 |   |   |   | 🎨 | ⚔ |  
-📙 [[Pokefirered] IV Rankings On the Summary Screen](https://www.pokecommunity.com/showpost.php?p=10529804) | ⭐ | 7 |   | 📋 |   |   |   | 🎨 | ⚔ |  
 📙 [Improving the Pace of Battles](https://www.pokecommunity.com/showpost.php?p=10266925) | ⭐ |   |   | 📋 |   |   |   | 🎨 | ⚔ |  
 📙 [Hidden Power type in summary screen](https://www.pokecommunity.com/showpost.php?p=10269132) | ⭐ |   |   | 📋 |   |   |   | 🎨 | ⚔ |  
 📙 [Improved scrolling options menu with instant text, HP and EXP bar speeds and a metric unit option!](https://www.pokecommunity.com/showpost.php?p=10275248) | ⭐ |   |   | 📋 |   |   |   | 🎨 | ⚔ |  
 📄 [Colored stats by nature in summary screen](https://github.com/pret/pokeemerald/wiki/Colored-stats-by-nature-in-summary-screen) | ⭐ | 4 |   | 📋 |   |   |   | 🎨 |   |  
 📙 [DS-Style Party Screens](https://www.pokecommunity.com/showpost.php?p=10218092&postcount=173) | ⭐ |   |   | 📋 |   |   |   | 🎨 |   |  
 📙 [Make text speed-up like holding the A/B buttons automatically](https://www.pokecommunity.com/showpost.php?p=10266385) | ⭐ |   |   | 📋 |   |   |   | 🎨 |   |  
-📙 [[pokefirered] Upper To Lowercase Swap When Naming](https://www.pokecommunity.com/showpost.php?p=10461987) | ⭐ |   |   | 📋 |   |   |   | 🎨 |   |  
 📙 [Make text autoscroll](https://www.pokecommunity.com/showpost.php?p=10266389) | ⭐⭐ |   |   | 📋 |   |   |   | 🎨 |   |  
 📄 [Adding New Menu/Text Border Themes](https://github.com/pret/pokeemerald/wiki/New-Custom-Menu-Border-Themes-(Basic)) | ⭐⭐ |   |   | 📋 |   |   |   | 🎨 |   |  
 📙 [Add a New Wallpaper to the Pokemon Storage Box](https://www.pokecommunity.com/showpost.php?p=10528227) | ⭐⭐⭐ |   |   | 📋 |   |   |   | 🎨 |   |  
@@ -191,7 +184,6 @@ Title | <span title='⭐: Simply removing and adding particular lines OR pulling
 📙 [Editing the Save Screen](https://www.pokecommunity.com/showpost.php?p=10248117&postcount=195) | ⭐⭐ |   |   | 📋 |   |   |   |   |   |  
 📙 [Swapping Order of Genders in the Intro](https://www.pokecommunity.com/showpost.php?p=10217558&postcount=171) | ⭐⭐ |   |   | 📋 |   |   |   |   |   |  
 📙 [Preset Playable Character Name](https://www.pokecommunity.com/showpost.php?p=10371002) | ⭐⭐ |   |   | 📋 |   |   |   |   |   |  
-📙 [Emerald Style Gender Select Intro, in [FireRed]](https://www.pokecommunity.com/showpost.php?p=10374094) | ⭐⭐ |   |   | 📋 |   |   |   |   |   |  
 📙 [UI Helper](https://www.pokecommunity.com/showpost.php?p=10441093) | ⭐⭐ |   |   | 📋 |   |   |   |   |   |  
 [⬆️](#list)
 
@@ -229,7 +221,6 @@ Title | <span title='⭐: Simply removing and adding particular lines OR pulling
 📄 [Shuckle makes Berry Juice](https://github.com/pret/pokeemerald/wiki/Shuckle-makes-Berry-Juice) | ⭐ | 2 |   |   | 🎒 |   |   |   |   |  
 📙 [Increase bag item capacity](https://www.pokecommunity.com/showpost.php?p=10523495) | ⭐ | 4 |   |   | 🎒 |   |   |   |   |  
 📄 [Changing the Money Limit](https://github.com/pret/pokeemerald/wiki/Increase-money-limit) | ⭐ | 5 |   |   | 🎒 |   |   |   |   |  
-📙 [[Pokefirered] Money Limit Ported](https://www.pokecommunity.com/showpost.php?p=10320889) | ⭐ | 5 |   |   | 🎒 |   |   |   |   |  
 📄 [LGPE-Style Bonus Premier Balls](https://github.com/pret/pokeemerald/wiki/LGPE-Style-Bonus-Premier-Balls) | ⭐ | 8 |   |   | 🎒 |   |   |   |   |  
 📙 [New PokéBalls with Unique Images](https://www.pokecommunity.com/showpost.php?p=9998013&postcount=18) | ⭐ |   |   |   | 🎒 |   |   |   |   |  
 📙 [Editing Player PC Items](https://www.pokecommunity.com/showpost.php?p=9962254&postcount=2) | ⭐ |   |   |   | 🎒 |   |   |   |   |  
@@ -274,7 +265,6 @@ Title | <span title='⭐: Simply removing and adding particular lines OR pulling
 📙 [Use variables with setmonmove](https://www.pokecommunity.com/showpost.php?p=10237041) | ⭐ |   |   |   |   | 📝 |   |   |   |  
 📙 [Only change nicknames of self caught mons!](https://www.pokecommunity.com/showpost.php?p=10376476) | ⭐ |   |   |   |   | 📝 |   |   |   |  
 📙 [Text shortcut to print a Pokémon's nickname](https://www.pokecommunity.com/showpost.php?p=10498042) | ⭐ |   |   |   |   | 📝 |   |   |   |  
-📙 [Useful Scripting Specials+ [Pokefirered]](https://www.pokecommunity.com/showpost.php?p=10532381) | ⭐ |   |   |   |   | 📝 |   |   |   |  
 📄 [Useful scripting commands](https://github.com/pret/pokeemerald/wiki/Useful-Scripting-Specials) | ⭐ |   |   |   |   | 📝 |   |   |   |  
 📄 [Dynamic Trade Names](https://github.com/pret/pokeemerald/wiki/Dynamic-Trade-Names) | ⭐ |   |   |   |   | 📝 |   |   |   |  
 [⬆️](#list)
@@ -318,7 +308,6 @@ Title | <span title='⭐: Simply removing and adding particular lines OR pulling
 📄 [Allow running indoors](https://github.com/pret/pokeemerald/wiki/Allow-running-indoors) | ⭐ | 4 |   |   |   |   | 🌎 |   |   |  
 📄 [Pokecenters disregard eggs](https://github.com/pret/pokeemerald/wiki/Pokecenters-Disregard-Eggs) | ⭐ | 4 |   |   |   |   | 🌎 |   |   |  
 📙 [Auto-Run](https://www.pokecommunity.com/showpost.php?p=10161076&postcount=72) | ⭐ | 4 |   |   |   |   | 🌎 |   |   |  
-📙 [[Pokefirered] Auto-Run Ported](https://www.pokecommunity.com/showpost.php?p=10320873) | ⭐ | 4 |   |   |   |   | 🌎 |   |   |  
 📙 [Removing Badge Checks for HMs](https://www.pokecommunity.com/showpost.php?p=10036664) | ⭐ | 5 |   |   |   |   | 🌎 |   |   |  
 📙 [Flying Taxis](https://www.pokecommunity.com/showpost.php?p=10262538) | ⭐ | 8 |   |   |   |   | 🌎 |   |   |  
 📙 [Fast Surfing](https://www.pokecommunity.com/showpost.php?p=10137446&postcount=59) | ⭐ |   |   |   |   |   | 🌎 |   |   |  
@@ -374,7 +363,6 @@ Title | <span title='⭐: Simply removing and adding particular lines OR pulling
 📙 [Inherit Nature when Holding an Everstone](https://www.pokecommunity.com/showpost.php?p=10159052&postcount=68) | ⭐ | 5 |   |   |   |   |   |   | ⚔ |  
 📙 [Gen 6-style Exp. Share](https://www.pokecommunity.com/showpost.php?p=10060538&postcount=26) | ⭐ | 6 |   |   |   |   |   |   | ⚔ |  
 📙 [Obtain exp. points per catch [EM/FR]](https://www.pokecommunity.com/showpost.php?p=10209772) | ⭐ | 6 |   |   |   |   |   |   | ⚔ |  
-📙 [Evolution moves [FireRed]](https://www.pokecommunity.com/showpost.php?p=10364471) | ⭐ | 7 |   |   |   |   |   |   | ⚔ |  
 📙 [Gen. 8 Synchronize](https://www.pokecommunity.com/showpost.php?p=10097171) | ⭐ | 8 |   |   |   |   |   |   | ⚔ |  
 📙 [Forced Battle Style](https://www.pokecommunity.com/showpost.php?p=9997226&postcount=17) | ⭐ |   |   |   |   |   |   |   | ⚔ |  
 📙 [Managing Trainer Rematches](https://www.pokecommunity.com/showpost.php?p=10210036&postcount=151) | ⭐ |   |   |   |   |   |   |   | ⚔ |  
@@ -388,7 +376,6 @@ Title | <span title='⭐: Simply removing and adding particular lines OR pulling
 📙 [Create Pokémon with Three Perfect IVs](https://www.pokecommunity.com/showpost.php?p=10410959) | ⭐ |   |   |   |   |   |   |   | ⚔ |  
 📙 [Inherit moves from both parents](https://www.pokecommunity.com/showpost.php?p=10416415) | ⭐ |   |   |   |   |   |   |   | ⚔ |  
 📙 [pokeemerald: Perfect IVs while breeding](https://www.pokecommunity.com/showpost.php?p=10449489) | ⭐ |   |   |   |   |   |   |   | ⚔ |  
-📙 [[Firered] Remove the Low Health Beep](https://www.pokecommunity.com/showpost.php?p=10453039) | ⭐ |   |   |   |   |   |   |   | ⚔ |  
 📙 [REMOVING LEVEL FROM COMBAT STATISTICS EMERALD](https://www.pokecommunity.com/showpost.php?p=10521173) | ⭐ |   |   |   |   |   |   |   | ⚔ |  
 📄 [Create Shiny Pokemon with a Flag](https://github.com/pret/pokeemerald/wiki/Shiny-Creation-With-a-Flag) | ⭐ |   |   |   |   |   |   |   | ⚔ |  
 📙 [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(Alternate Method)](https://www.pokecommunity.com/showpost.php?p=10372364) | ⭐ |   |   |   |   |   |   |   | ⚔ |  
@@ -409,8 +396,6 @@ Title | <span title='⭐: Simply removing and adding particular lines OR pulling
 📙 [Delete save file](https://www.pokecommunity.com/showpost.php?p=10264952) | ⭐ |   |   |   |   |   |   |   |   | 💻
 📙 [Remove Pokemon Data Encryption](https://www.pokecommunity.com/showpost.php?p=10114674) | ⭐ |   |   |   |   |   |   |   |   | 💻
 📙 [Saveblock Cleansing](https://www.pokecommunity.com/showpost.php?p=10168472) | ⭐ |   |   |   |   |   |   |   |   | 💻
-📙 [[pokefirered] Remove redundant move grammar tables](https://www.pokecommunity.com/showpost.php?p=10320878) | ⭐ |   |   |   |   |   |   |   |   | 💻
-📙 [[pokefirered] Native Real-Time Clock](https://www.pokecommunity.com/showpost.php?p=10391167) | ⭐ |   |   |   |   |   |   |   |   | 💻
 📙 [Faster Soft Resets](https://www.pokecommunity.com/showpost.php?p=10414167) | ⭐ |   |   |   |   |   |   |   |   | 💻
 📄 [Version Identification](https://github.com/pret/pokeemerald/wiki/Adding-Support-for-Connectivity-with-Other-Hacks-Whilst-Maintaining-Connectivity-with-Vanilla) | ⭐ |   |   |   |   |   |   |   |   | 💻
 📄 [Enable trade with FRLG without beating the game](https://github.com/pret/pokeemerald/wiki/Enable-trade-with-FRLG-without-beating-the-game) | ⭐ |   |   |   |   |   |   |   |   | 💻
