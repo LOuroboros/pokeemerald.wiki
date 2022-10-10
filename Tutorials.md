@@ -40,7 +40,7 @@ This is a collection of handy modifications for [pokeemerald](https://github.com
 
 This is intended to be a more sustainable version of the indexes that [Avara](https://www.pokecommunity.com/showthread.php?p=9962099#post9962099) and [Anon822](https://www.pokecommunity.com/showpost.php?p=10354961) maintained. Thank you both for all of your hard work!
 
-If you would like to add a tutorial to this page, simply click the edit button in the top-right corner of the page. Furthur instructions will be visible there.
+**If you would like to add a tutorial to this page**, simply click the edit button in the top-right corner of the page. Further instructions will be visible there.
 
 ## Reading this list
 - Difficulty
@@ -59,7 +59,7 @@ If you would like to add a tutorial to this page, simply click the edit button i
 
 A feature may have more than one way to implement it, in which case there will be an alternate tutorial called out under it.
 
-Links with 📄 in front are to wiki pages, while links with 📙 in front are to pokecommunity pages. (Wiki articles can be maintained by anyone, while pokecommunity pages must be updated by the person posting.) Links with 🗂️ are to feature branches which implement the fix.
+Links with 📄 in front are to wiki pages, while links with 📙 in front are to pokecommunity pages. (Wiki articles can be maintained by anyone, while pokecommunity pages must be updated by the person posting; We hope to get everything on the wiki in the end.)
 
 ## Tutorial syntax
 Tutorials may use diff syntax to show edits:
