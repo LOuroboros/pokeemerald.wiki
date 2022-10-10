@@ -94,7 +94,6 @@ Title | <span title='⭐: Simply removing and adding particular lines OR pulling
 📄 [Implement Missing Text Function RESET_SIZE](https://github.com/pret/pokeemerald/wiki/Implement-Missing-Text-Function-RESET_SIZE) | ⭐ |   | 🐛 |   |   | 📝 | 🌎 |   |   |  
 📄 [Surf Dismount Ground Effects](https://github.com/pret/pokeemerald/wiki/Surfing-Dismount-Ground-Effects) | ⭐ |   | 🐛 |   |   |   | 🌎 | 🎨 |   |  
 📄 [Fix Snow Weather](https://github.com/pret/pokeemerald/wiki/Fix-Snow-Weather) | ⭐ |   | 🐛 |   |   |   | 🌎 | 🎨 |   |  
-🗂️ [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(Feature Branch)](https://github.com/ghoulslash/pokeemerald/tree/snow_fix) | ⭐ |   | 🐛 |   |   |   | 🌎 | 🎨 |   |  
 📄 [Keep the Camera from Making Waves](https://github.com/pret/pokeemerald/wiki/Keep-the-Camera-from-Making-Waves) | ⭐ |   | 🐛 |   |   |   | 🌎 | 🎨 |   |  
 📄 [Better Reflection System](https://github.com/pret/pokeemerald/wiki/Reflections) | ⭐ |   | 🐛 |   |   |   | 🌎 | 🎨 |   |  
 📙 [[Pokefirered] Snow Weather fix ported](https://www.pokecommunity.com/showpost.php?p=10320869) | ⭐ |   | 🐛 |   |   |   | 🌎 | 🎨 |   |  
