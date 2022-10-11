@@ -379,7 +379,6 @@ Title|<span title='⭐: Simply removing and adding particular lines OR pulling i
 📙 [pokeemerald: Perfect IVs while breeding](https://www.pokecommunity.com/showpost.php?p=10449489)|⭐| | | | | | | |⚔| | 
 📙 [REMOVING LEVEL FROM COMBAT STATISTICS EMERALD](https://www.pokecommunity.com/showpost.php?p=10521173)|⭐| | | | | | | |⚔| | 
 📄 [Create Shiny Pokemon with a Flag](https://github.com/pret/pokeemerald/wiki/Shiny-Creation-With-a-Flag)|⭐| | | | | | | |⚔| | 
-📙 [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(Alternate Method)](https://www.pokecommunity.com/showpost.php?p=10372364)|⭐| | | | | | | |⚔| | 
 📄 [Change Starter Pokémon](https://github.com/pret/pokeemerald/wiki/Change-Starter-Pok%C3%A9mon)|⭐| | | | | | | |⚔| | 
 📙 [Adding EVs to Trainers](https://www.pokecommunity.com/showpost.php?p=10135792&postcount=57)|⭐⭐| | | | | | | |⚔| | 
 📙 [Improved Editing Trainer Parties](https://www.pokecommunity.com/showpost.php?p=10260418&postcount=200)|⭐⭐| | | | | | | |⚔| | 
