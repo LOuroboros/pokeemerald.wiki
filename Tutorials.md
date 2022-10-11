@@ -284,7 +284,6 @@ Title|<span title='⭐: Simply removing and adding particular lines OR pulling i
 📙 [Sideways Stairs](https://www.pokecommunity.com/showpost.php?p=10183669&postcount=121)|⭐| | | | | |🌎|🎨| | | 
 📙 [Adding Footprints](https://www.pokecommunity.com/showpost.php?p=10410294)|⭐| | | | | |🌎|🎨| | | 
 📄 [Remove Warp Fadescreen with a Flag](https://github.com/pret/pokeemerald/wiki/Remove-Warp-Fadescreen)|⭐| | | | | |🌎|🎨| | | 
-📙 [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(Alternate Method)](https://www.pokecommunity.com/showpost.php?p=10372092)|⭐| | | | | |🌎|🎨| | | 
 📄 [Spawn an invisible Player](https://github.com/pret/pokeemerald/wiki/Spawn-Invisible-Player)|⭐| | | | | |🌎|🎨| | | 
 📄 [Adding new overworlds](https://github.com/pret/pokeemerald/wiki/Adding-new-overworlds)|⭐⭐| | | | | |🌎|🎨| | | 
 📙 [Surviving Poison Outside of Battle with 1HP](https://www.pokecommunity.com/showpost.php?p=10068565&postcount=32)|⭐|4| | | | |🌎| |⚔| | 
