@@ -86,24 +86,25 @@ Tutorials may use diff syntax to show edits:
 ### Bugs
 Fixes a bug in Pokémon Emerald.
 
-Title|<span title='⭐: Simply removing and adding particular lines OR pulling in a feature branch. ⭐⭐: Require a little more understanding of ROM hacking and pokeemerald to use successfully. ⭐⭐⭐: Can be complex and difficult to implement, should be reserved for more experienced developers.'>Difficulty</span>|<span title='Originally came from Generation _ of the main series Pokémon games.'>Gen</span>|<span title='Fixes a bug in Pokémon Emerald.'>Bug</span>|<span title='User interface of the game, such as menus, dropdowns, options, selections, etc.'>UI</span>|<span title='Anything involving items.'>Item</span>|<span title='Anything involving scripting.'>Script</span>|<span title='Anything involving the overworld.'>OW</span>|<span title='Look, feel, or display of the game. Has no bearing aside from visual.'>Gfx</span>|<span title='Anything involving battles, such as stats, attacks, encounters, etc.'>Battle</span>|<span title='GBA hardware or background functionality, such as RNG seeds or palette loading.'>Code</span>|<span title="This feature is included in RHH's pokeemerald-expansion">RHH</span>
---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:
-📄 [Faster HP Drain](https://github.com/pret/pokeemerald/wiki/Faster-HP-Drain)|⭐|5|🐛|📋| | | |🎨|⚔| |🧬
-📄 [Make space for EWRAM Data for Summary screen](https://github.com/pret/pokeemerald/wiki/Make-space-for-EWRAM-Data-for-Summary-screen)|⭐| |🐛|📋| | | | | |💻| 
-📄 [Not showing dex entries until getting the Pokédex](https://github.com/pret/pokeemerald/wiki/Not-showing-dex-entries-until-getting-the-Pok%C3%A9dex)|⭐| |🐛|📋| | | | | | | 
-📙 [Wrong Save Type Error Screen](https://www.pokecommunity.com/showpost.php?p=10449518)|⭐| |🐛|📋| | | | | | | 
-📄 [Implement Missing Text Function RESET_SIZE](https://github.com/pret/pokeemerald/wiki/Implement-Missing-Text-Function-RESET_SIZE)|⭐| |🐛| | |📝|🌎| | | | 
-📄 [Surf Dismount Ground Effects](https://github.com/pret/pokeemerald/wiki/Surfing-Dismount-Ground-Effects)|⭐| |🐛| | | |🌎|🎨| | | 
-📄 [Fix Snow Weather](https://github.com/pret/pokeemerald/wiki/Fix-Snow-Weather)|⭐| |🐛| | | |🌎|🎨| | | 
-📄 [Keep the Camera from Making Waves](https://github.com/pret/pokeemerald/wiki/Keep-the-Camera-from-Making-Waves)|⭐| |🐛| | | |🌎|🎨| | | 
-📄 [Better Reflection System](https://github.com/pret/pokeemerald/wiki/Reflections)|⭐| |🐛| | | |🌎|🎨| | | 
-📙 [Force load offscreen object events with a flag](https://www.pokecommunity.com/showpost.php?p=10410338)|⭐| |🐛| | | |🌎|🎨| | | 
-📙 [Fix critical bug with wild land Pokemon encounter ratio](https://www.pokecommunity.com/showpost.php?p=10376011)|⭐| |🐛| | | |🌎| |⚔| | 
-📙 [Restoring the Shred Split Battle Transition](https://www.pokecommunity.com/showpost.php?p=10449556)|⭐| |🐛| | | | |🎨|⚔| | 
-📄 [Improve the Loading of Battle Terrain](https://github.com/pret/pokeemerald/wiki/Improve-the-Loading-of-Battle-Terrain)|⭐⭐| |🐛| | | | |🎨|⚔| | 
-📄 [Improving the WaitForVBlank function](https://github.com/pret/pokeemerald/wiki/Improving-the-WaitForVBlank-function)|⭐| |🐛| | | | |🎨| |💻| 
-📙 [Fixing Battle Factory opponent IV Glitch](https://www.pokecommunity.com/showpost.php?p=10188758)|⭐| |🐛| | | | | |⚔| | 
-📙 [Seeding the RNG properly on startup](https://www.pokecommunity.com/showpost.php?p=10211666&postcount=155)|⭐| |🐛| | | | | | |💻| 
+
+Title|<span title="⭐: Simply removing and adding particular lines OR pulling in a feature branch.⭐⭐: Require a little more understanding of ROM hacking and pokeemerald to use successfully. ⭐⭐⭐: Can be complex and difficult to implement, should be reserved for more experienced developers.">Difficulty</span>|<span>Tags</span>
+--|:-:|:-:
+📄 [Faster HP Drain](https://github.com/pret/pokeemerald/wiki/Faster-HP-Drain)|⭐|<span title="Bugfix">🐛</span> <span title="UI">📋</span> <span title="GFX">🎨</span> <span title="Battle">⚔</span> <span title="RHH">🧬</span>
+📄 [Make space for EWRAM Data for Summary screen](https://github.com/pret/pokeemerald/wiki/Make-space-for-EWRAM-Data-for-Summary-screen)|⭐|🐛 📋 💻 
+📄 [Not showing dex entries until getting the Pokédex](https://github.com/pret/pokeemerald/wiki/Not-showing-dex-entries-until-getting-the-Pok%C3%A9dex)|⭐|🐛 📋 
+📙 [Wrong Save Type Error Screen](https://www.pokecommunity.com/showpost.php?p=10449518)|⭐|🐛 📋 
+📄 [Implement Missing Text Function RESET_SIZE](https://github.com/pret/pokeemerald/wiki/Implement-Missing-Text-Function-RESET_SIZE)|⭐|🐛 📝 🌎 
+📄 [Surf Dismount Ground Effects](https://github.com/pret/pokeemerald/wiki/Surfing-Dismount-Ground-Effects)|⭐|🐛 🌎 🎨
+📄 [Fix Snow Weather](https://github.com/pret/pokeemerald/wiki/Fix-Snow-Weather)|⭐|🐛 🌎 🎨
+📄 [Keep the Camera from Making Waves](https://github.com/pret/pokeemerald/wiki/Keep-the-Camera-from-Making-Waves)|⭐|🐛 🌎 🎨
+📄 [Better Reflection System](https://github.com/pret/pokeemerald/wiki/Reflections)|⭐|🐛 🌎 🎨
+📙 [Force load offscreen object events with a flag](https://www.pokecommunity.com/showpost.php?p=10410338)|⭐|🐛 🌎 🎨
+📙 [Fix critical bug with wild land Pokemon encounter ratio](https://www.pokecommunity.com/showpost.php?p=10376011)|⭐|🐛 🌎 ⚔
+📙 [Restoring the Shred Split Battle Transition](https://www.pokecommunity.com/showpost.php?p=10449556)|⭐|🐛 🎨 ⚔
+📄 [Improve the Loading of Battle Terrain](https://github.com/pret/pokeemerald/wiki/Improve-the-Loading-of-Battle-Terrain)|⭐⭐|🐛 🎨 ⚔
+📄 [Improving the WaitForVBlank function](https://github.com/pret/pokeemerald/wiki/Improving-the-WaitForVBlank-function)|⭐|🐛 🎨 💻 
+📙 [Fixing Battle Factory opponent IV Glitch](https://www.pokecommunity.com/showpost.php?p=10188758)|⭐|🐛 ⚔
+📙 [Seeding the RNG properly on startup](https://www.pokecommunity.com/showpost.php?p=10211666&postcount=155)|⭐|🐛 💻
 [⬆️ Back to the top](#list)
 
 ### UI
