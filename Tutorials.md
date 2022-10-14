@@ -110,9 +110,6 @@ Title|<span title="⭐: Simply removing and adding particular lines OR pulling i
 ### UI
 User interface of the game, such as menus, dropdowns, options, selections, etc.
 
-[Example Table Row](https://url.com)|⭐⭐⭐|<span title="Bugfix">🐛</span><span title="UI">📋</span><span title="Items">🎒</span><span title="Script">📝</span><span title="Overworld">🌎</span>🎨<span title="Battle">⚔</span><span title="RHH">💻</span><span title="RHH">🧬</span>
-
-
 Title|<span title="⭐: Simply removing and adding particular lines OR pulling in a feature branch.⭐⭐: Require a little more understanding of ROM hacking and pokeemerald to use successfully. ⭐⭐⭐: Can be complex and difficult to implement, should be reserved for more experienced developers.">Difficulty</span>|<span>Tags</span>
 --|:-:|:-:
 📙 [Debug Menu](https://www.pokecommunity.com/showpost.php?p=10220970&postcount=175)|⭐|<span title="UI">📋</span><span title="Items">🎒</span><span title="Script">📝</span><span title="Overworld">🌎</span><span title="Battle">⚔</span><span title="RHH">🧬</span>
