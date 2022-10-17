@@ -102,7 +102,7 @@ Title|<span title="⭐: Simply removing and adding particular lines OR pulling i
 📙 [Fix critical bug with wild land Pokemon encounter ratio](https://www.pokecommunity.com/showpost.php?p=10376011)|⭐|<span title="Bugfix">🐛</span> <span title="Overworld">🌎</span> <span title="Battle">⚔</span>
 📙 [Restoring the Shred Split Battle Transition](https://www.pokecommunity.com/showpost.php?p=10449556)|⭐|<span title="Bugfix">🐛</span> <span title="GFX">🎨</span> <span title="Battle">⚔</span>
 📄 [Improve the Loading of Battle Terrain](https://github.com/pret/pokeemerald/wiki/Improve-the-Loading-of-Battle-Terrain)|⭐⭐|<span title="Bugfix">🐛</span> <span title="GFX">🎨</span> <span title="Battle">⚔</span>
-📄 [Improving the WaitForVBlank function](https://github.com/pret/pokeemerald/wiki/Improving-the-WaitForVBlank-function)|⭐|<span title="Bugfix">🐛</span> <span title="GFX">🎨</span> <span title="Code">💻</span>
+📄 [Improving the WaitForVBlank function](https://github.com/pret/pokeemerald/wiki/Improving-the-WaitForVBlank-function)|⭐|<span title="Bugfix">🐛</span> <span title="GFX">🎨</span> <span title="Code">💻</span> <span title="RHH">🧬</span>
 📙 [Fixing Battle Factory opponent IV Glitch](https://www.pokecommunity.com/showpost.php?p=10188758)|⭐|<span title="Bugfix">🐛</span> <span title="Battle">⚔</span>
 📙 [Seeding the RNG properly on startup](https://www.pokecommunity.com/showpost.php?p=10211666&postcount=155)|⭐|<span title="Bugfix">🐛</span> <span title="Code">💻</span>
 [⬆️ Back to the top](#list)
