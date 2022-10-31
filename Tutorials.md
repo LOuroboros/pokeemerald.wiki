@@ -346,7 +346,8 @@ Title|<span title="⭐: Simply removing and adding particular lines OR pulling i
 📙 [Change the title screen music](https://www.pokecommunity.com/showpost.php?p=10173627)|⭐|<span title="GFX">🎨</span> 
 📙 [Remove the "Green Flash" screen of the opening's background when the pokemon logo appears](https://www.pokecommunity.com/showpost.php?p=10529424)|⭐|<span title="GFX">🎨</span> 
 📙 [Skipping the Rayquaza Intro](https://www.pokecommunity.com/showpost.php?p=10170833&postcount=92)|⭐|<span title="GFX">🎨</span> 
-📙 [Using Affine Animations](https://www.pokecommunity.com/showthread.php?t=419851)|⭐⭐⭐|<span title="GFX">🎨</span> 
+📙 [Using Affine Animations](https://www.pokecommunity.com/showthread.php?t=419851)|⭐⭐⭐|<span title="GFX">🎨</span>  
+📙 [ Print the Icons of the Player's Party Pokemon on the Back Side of the Trainer Card](https://www.pokecommunity.com/showpost.php?p=10566704&postcount=416)|⭐|<span title="GFX">🎨</span> 
 [⬆️ Back to the top](#list)
 
 ### Battling
