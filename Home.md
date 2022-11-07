@@ -1,5 +1,8 @@
 Welcome to the pokeemerald wiki!
 
+## Custom
+- **[My Personal Setup of Ubuntu on WSL2, Pokeemerald and Porymap for Linux on Windows 10](My-Personal-Setup-of-Ubuntu-on-WSL2,-Pokeemerald-and-Porymap-for-Linux-on-Windows-10)**
+
 ## FAQ
 - **[Why should I use this over binary hacking?](Why-should-I-use-this-over-binary-hacking)**
 - **["x" isn't working as it should!](https://github.com/pret/pokeemerald/wiki/Something-doesn't-work-I-need-help--etc.)**
