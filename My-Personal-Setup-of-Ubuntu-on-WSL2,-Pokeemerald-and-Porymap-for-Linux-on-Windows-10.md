@@ -15,7 +15,7 @@ If you decide to follow it, do it at your own risk.
 
 ***Note**: You don't want the package for arm64 architectures for obvious reasons. Pick the x64 package, i.e. `wsl_update_x64_8b248da7042adb19e7c5100712ecb5e509b3ab5f.cab`.*
 
-3) Download the latest .appx package of Ubuntu directly from the [Ubuntu Wiki](https://wiki.ubuntu.com/WSL#Installing_Ubuntu_on_WSL_by_sideloading_the_.appx). What I do is to download the .appx package of the latest version of Ubuntu, then open it with 7zip, then I grab all the files inside `CanonicalGroupLimited.UbuntuonWindows_2004.2021.825.0.AppxBundle\Ubuntu_2004.2021.825.0_x64.appx` and move them to a folder of my choice, normally `C:\Users\%USERNAME%\Documents\Ubuntu`.
+3) Download the latest .appx package of Ubuntu directly from [Microsoft's Learn page](https://learn.microsoft.com/en-us/windows/wsl/install-manual#downloading-distributions). What I do is to download the .appx package of the latest version of Ubuntu, then open it with 7zip, then I grab all the files inside `CanonicalGroupLimited.UbuntuonWindows_2004.2021.825.0.AppxBundle\Ubuntu_2004.2021.825.0_x64.appx` and move them to a folder of my choice, normally `C:\Users\%USERNAME%\Documents\Ubuntu`.
 
 *Yes, I don't use Windows' Documents folder for documents alone. Sue me.*
 
