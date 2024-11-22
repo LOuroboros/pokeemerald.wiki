@@ -23,6 +23,8 @@ If you decide to follow it, do it at your own risk.
 
 5) Once the system initializes, use `sudo apt update -y && sudo apt upgrade -y` to update all the packages in the system.
 
+**NOTE**: If for some reason you get an error that ends in "E: Sub-process /usr/bin/dpkg returned an error code (1)", [check this](https://superuser.com/a/1804301).
+
 6) Once the process ends, type in `sudo do-release-upgrade` to update your copy of Ubuntu to the latest Long-Term Support version, which at the time of writing is Ubuntu v22.04.1 specifically.
 
 And when that ends, you'll be back in your Linux filesystem now with an up-to-date copy of Ubuntu 22.04.1, and WSL too.
