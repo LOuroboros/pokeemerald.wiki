@@ -21,7 +21,7 @@ If you decide to follow it, do it at your own risk.
 
 4) Open the ubuntu.exe file and go through the usual set up of adding a username and a password.
 
-5) Once the system initializes, use `sudo apt update && sudo apt upgrade` to update all the packages in the system. At some points you'll be prompted to confirm the changes by inputting "Y".
+5) Once the system initializes, use `sudo apt update -y && sudo apt upgrade -y` to update all the packages in the system.
 
 6) Once the process ends, type in `sudo do-release-upgrade` to update your copy of Ubuntu to the latest Long-Term Support version, which at the time of writing is Ubuntu v22.04.1 specifically.
 
