@@ -37,13 +37,13 @@ Now that we have a nice copy of Ubuntu 22.04.1 LTS running, it's time to set up 
 
 1) type `wget https://apt.devkitpro.org/install-devkitpro-pacman && sudo bash install-devkitpro-pacman`. This will install [devkitPro Pacman](https://devkitpro.org/wiki/devkitPro_pacman).
 
-2) Once dkp-pacman is installed, type `sudo dkp-pacman -S gba-dev` to install the GBA Development Package of devkitPro which contains devkitARM, a necessary toolset to use the decomps.
+2) Once dkp-pacman is installed, type `sudo dkp-pacman -S gba-dev -y` to install the GBA Development Package of devkitPro which contains devkitARM, a necessary toolset to use the decomps.
 
 *The above is a blatant lie, you can skip this and later on install the `binutils-arm-none-eabi` package. I just don't because it's not compatible with copies of Pokeemerald that lack [this PR](https://github.com/pret/pokeemerald/pull/1460), where as devkitARM works with both, old and new copies alike.*
 
 3) Once installed, either type in `source /etc/profile.d/devkit-env.sh` or just restart WSL by typing in `exit` and then doing a Win Key + R -> wsl.
 
-4) Now it's type to install the other packages, so type in `sudo apt install build-essential git libpng-dev`.
+4) Now it's type to install the other packages, so type in `sudo apt install -y build-essential git libpng-dev`.
 
 5) Now it's time to clone and build agbcc, so `git clone https://github.com/pret/agbcc`, `cd agbcc` and then `./build.sh`.
 
